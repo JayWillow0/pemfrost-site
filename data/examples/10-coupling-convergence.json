@@ -1,0 +1,311 @@
+{
+  "slug": "10-coupling-convergence",
+  "meta": {
+    "slug": "10-coupling-convergence",
+    "level": "L4",
+    "level_label_en": "L4 · Coupling & Benchmarks",
+    "level_label_zh": "L4 · 耦合与基准验证",
+    "title_en": "Coupling Time-Step Convergence & Offline-vs-Online Divergence",
+    "short_title_en": "10 · Convergence & Divergence",
+    "title_zh": "耦合步长收敛性与离线/在线偏离边界",
+    "short_title_zh": "10 · 耦合收敛与偏离机制",
+    "summary_en": "Quantify coupling-interval convergence and wall-time trade-offs (explicit vs Picard) and identify exact physical regimes where offline homogenized lookup tables diverge from live online coupling.",
+    "summary_zh": "定量分析显式与 Picard 耦合的时间步长收敛性与耗时-精度权衡，揭示离线查表模型相对在线双向耦合发生显著偏离的物理边界。",
+    "extra": "pemfrost[all]",
+    "runtime": "sweep",
+    "mode": "cached_artifact",
+    "weight": 100,
+    "thumbnail": "fig13_offline_online_divergence.webp",
+    "math": true,
+    "artifacts": [
+      {
+        "source": "runs/viz/12_coupling_convergence.png",
+        "target": "fig12_coupling_convergence.webp",
+        "caption_en": "Figure 12 — Coupling time-step convergence and computational cost-accuracy Pareto frontier comparing explicit_event and picard_tight modes.",
+        "caption_zh": "图 12 — 显式事件耦合与 Picard 紧耦合的时间步长收敛性及计算耗时-精度权衡曲线。"
+      },
+      {
+        "source": "runs/viz/13_offline_vs_online_divergence.png",
+        "target": "fig13_offline_online_divergence.webp",
+        "caption_en": "Figure 13 — Regime map illustrating where path-independent offline homogenized lookup tables depart from path-dependent online two-way coupling.",
+        "caption_zh": "图 13 — 路径无关的离线均质化查表闭合与路径依赖在线双向耦合产生显著偏离的工况与物理机制分析。"
+      }
+    ],
+    "csv_tables": [
+      {
+        "id": "conv_metrics",
+        "source": "runs/viz/12_coupling_convergence_metrics.csv",
+        "title_en": "Coupling Time-Step Convergence Table (12_coupling_convergence_metrics.csv)",
+        "title_zh": "耦合步长收敛性指标表（12_coupling_convergence_metrics.csv）",
+        "max_rows": 20
+      },
+      {
+        "id": "div_metrics",
+        "source": "runs/viz/13_offline_vs_online_divergence_metrics.csv",
+        "title_en": "Offline vs Online Divergence Metrics (13_offline_vs_online_divergence_metrics.csv)",
+        "title_zh": "离线与在线耦合偏离指标表（13_offline_vs_online_divergence_metrics.csv）",
+        "max_rows": 20
+      }
+    ]
+  },
+  "notebook_download": "examples/10-coupling-convergence/10-coupling-convergence.ipynb",
+  "script_download": "examples/10-coupling-convergence/10-coupling-convergence.py",
+  "thumbnail_src": "examples/10-coupling-convergence/fig13_offline_online_divergence.webp",
+  "artifact_hashes": {
+    "fig12_coupling_convergence.webp": "ab77e4c1119a035a",
+    "fig13_offline_online_divergence.webp": "82ec518e41580b04",
+    "conv_metrics": "b237404b4fcc31af",
+    "div_metrics": "11b2cd79cf81b3ea"
+  },
+  "cells": {
+    "c1": {
+      "id": "c1",
+      "index": 1,
+      "code": "# Reproduces Figure 12 & metrics CSV:\n#   .venv/bin/python examples/plot_coupling_convergence.py --out runs/viz\nprint(\"Evaluated coupling intervals dt_c across explicit_event and picard_tight modes.\")",
+      "stdout": "Evaluated coupling intervals dt_c across explicit_event and picard_tight modes.",
+      "table": {
+        "headers": [
+          "study",
+          "mode",
+          "param",
+          "rmse_mv",
+          "stop_s",
+          "pnm_calls",
+          "wall_s"
+        ],
+        "rows": [
+          [
+            "dt_convergence",
+            "explicit_event",
+            "0.5",
+            "1.772",
+            "88.91",
+            "157",
+            "4.565"
+          ],
+          [
+            "dt_convergence",
+            "picard_tight",
+            "0.5",
+            "0.1118",
+            "88.98",
+            "374",
+            "9.03"
+          ],
+          [
+            "dt_convergence",
+            "explicit_event",
+            "1",
+            "2.73",
+            "88.85",
+            "81",
+            "2.82"
+          ],
+          [
+            "dt_convergence",
+            "picard_tight",
+            "1",
+            "0.2853",
+            "89.01",
+            "203",
+            "5.488"
+          ],
+          [
+            "dt_convergence",
+            "explicit_event",
+            "2",
+            "2.717",
+            "88.69",
+            "46",
+            "1.974"
+          ],
+          [
+            "dt_convergence",
+            "picard_tight",
+            "2",
+            "0.3838",
+            "89.05",
+            "136",
+            "4.329"
+          ],
+          [
+            "dt_convergence",
+            "explicit_event",
+            "4",
+            "2.909",
+            "88.6",
+            "34",
+            "1.627"
+          ],
+          [
+            "dt_convergence",
+            "picard_tight",
+            "4",
+            "0.3236",
+            "89.12",
+            "91",
+            "3.19"
+          ],
+          [
+            "pareto_explicit",
+            "explicit_event",
+            "0.005",
+            "2.73",
+            "88.85",
+            "81",
+            "2.903"
+          ],
+          [
+            "pareto_explicit",
+            "explicit_event",
+            "0.015",
+            "3.025",
+            "88.76",
+            "51",
+            "2.296"
+          ],
+          [
+            "pareto_explicit",
+            "explicit_event",
+            "0.04",
+            "4.402",
+            "88.5",
+            "29",
+            "1.988"
+          ],
+          [
+            "pareto_explicit",
+            "explicit_event",
+            "0.08",
+            "6.501",
+            "87.9",
+            "16",
+            "1.809"
+          ]
+        ],
+        "truncated": false,
+        "title_en": "Coupling Time-Step Convergence Table (12_coupling_convergence_metrics.csv)",
+        "title_zh": "耦合步长收敛性指标表（12_coupling_convergence_metrics.csv）",
+        "source_rel": "runs/viz/12_coupling_convergence_metrics.csv"
+      },
+      "figures": [
+        {
+          "src": "examples/10-coupling-convergence/fig12_coupling_convergence.webp",
+          "width": 1800,
+          "height": 1239,
+          "caption_en": "Figure 12 — Coupling time-step convergence and computational cost-accuracy Pareto frontier comparing explicit_event and picard_tight modes.",
+          "caption_zh": "图 12 — 显式事件耦合与 Picard 紧耦合的时间步长收敛性及计算耗时-精度权衡曲线。",
+          "source_rel": "runs/viz/12_coupling_convergence.png"
+        }
+      ]
+    },
+    "c2": {
+      "id": "c2",
+      "index": 2,
+      "code": "# Reproduces Figure 13 & metrics CSV:\n#   .venv/bin/python examples/plot_offline_vs_online_divergence.py --out runs/viz\nprint(\"Quantified offline-bridge vs online-Picard divergence across cold-start regimes.\")",
+      "stdout": "Quantified offline-bridge vs online-Picard divergence across cold-start regimes.",
+      "table": {
+        "headers": [
+          "case",
+          "t_offline_s",
+          "status_offline",
+          "t_online_s",
+          "status_online",
+          "dt_online_minus_offline_s",
+          "voltage_rmse_mv",
+          "max_voltage_diff_mv",
+          "max_ccl_ice_gradient",
+          "mode_flip"
+        ],
+        "rows": [
+          [
+            "step_010_030_z4",
+            "50.23",
+            "event:voltage_cutoff",
+            "42",
+            "event:voltage_cutoff",
+            "-8.23",
+            "7.87",
+            "53.35",
+            "0.1367",
+            "False"
+          ],
+          [
+            "step_005_025_z4",
+            "63.36",
+            "event:pore_blockage",
+            "53.75",
+            "event:voltage_cutoff",
+            "-9.62",
+            "10.72",
+            "112.4",
+            "0.0301",
+            "True"
+          ],
+          [
+            "const_010_z6",
+            "88.6",
+            "event:pore_blockage",
+            "88.87",
+            "event:pore_blockage",
+            "0.27",
+            "15.55",
+            "112.3",
+            "0.5217",
+            "False"
+          ],
+          [
+            "step_005_025_z6",
+            "61.11",
+            "event:voltage_cutoff",
+            "62.18",
+            "event:voltage_cutoff",
+            "1.08",
+            "14.53",
+            "42.43",
+            "0.0279",
+            "False"
+          ],
+          [
+            "thermal_m8c_z6",
+            "74.96",
+            "event:voltage_cutoff",
+            "76.37",
+            "event:pore_blockage",
+            "1.41",
+            "30.77",
+            "268.4",
+            "0.5825",
+            "True"
+          ],
+          [
+            "ramp_005_035_z6",
+            "48.79",
+            "event:voltage_cutoff",
+            "49.59",
+            "event:voltage_cutoff",
+            "0.8",
+            "12.73",
+            "47.37",
+            "0.1339",
+            "False"
+          ]
+        ],
+        "truncated": false,
+        "title_en": "Offline vs Online Divergence Metrics (13_offline_vs_online_divergence_metrics.csv)",
+        "title_zh": "离线与在线耦合偏离指标表（13_offline_vs_online_divergence_metrics.csv）",
+        "source_rel": "runs/viz/13_offline_vs_online_divergence_metrics.csv"
+      },
+      "figures": [
+        {
+          "src": "examples/10-coupling-convergence/fig13_offline_online_divergence.webp",
+          "width": 1800,
+          "height": 1299,
+          "caption_en": "Figure 13 — Regime map illustrating where path-independent offline homogenized lookup tables depart from path-dependent online two-way coupling.",
+          "caption_zh": "图 13 — 路径无关的离线均质化查表闭合与路径依赖在线双向耦合产生显著偏离的工况与物理机制分析。",
+          "source_rel": "runs/viz/13_offline_vs_online_divergence.png"
+        }
+      ]
+    }
+  }
+}

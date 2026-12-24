@@ -1,0 +1,32 @@
+slug: 08-literature-benchmarks
+level: L4
+level_label_en: L4 · Coupling & Benchmarks
+level_label_zh: L4 · 耦合与基准验证
+title_en: 'Literature Benchmarks: Huo (2019) & Tajiri (2007) Validation'
+short_title_en: 08 · Literature Benchmarks
+title_zh: 文献实验基准对比：Huo (2019) 与 Tajiri (2007)
+short_title_zh: 08 · 文献基准对比
+summary_en: Compare direct-prediction and transparently calibrated macro presets against
+  digitized Huo (2019) and Tajiri (2007) sub-zero cold-start curves with automated
+  RMSE tables.
+summary_zh: 将直接预测预设与显式记录自由度的标定预设同数字化 Huo (2019) 及 Tajiri (2007) 冷启动曲线进行定量对标并输出 RMSE
+  指标表。
+extra: pemfrost[macro,viz]
+runtime: ~21 s
+mode: cached_artifact
+weight: 80
+thumbnail: fig06_huo_tajiri.webp
+math: true
+artifacts:
+- source: runs/viz/06_macro_huo_tajiri_comparison.png
+  target: fig06_huo_tajiri.webp
+  caption_en: Figure 06 — Voltage trajectories of direct-prediction and calibrated
+    presets versus digitized Huo (2019) Fig. 4a/5a and Tajiri (2007) Fig. 9 cold-start
+    curves.
+  caption_zh: 图 06 — 直接预测与标定预设相对数字化 Huo (2019) 图 4a/5a 与 Tajiri (2007) 图 9 冷启动电压曲线的对比。
+csv_tables:
+- id: rmse_metrics
+  source: runs/viz/06_macro_huo_tajiri_comparison_metrics.csv
+  title_en: Benchmark RMSE & Shutdown-Time Metrics (runs/viz/06_macro_huo_tajiri_comparison_metrics.csv)
+  title_zh: 文献基准 RMSE 与停机时间对比指标表（06_macro_huo_tajiri_comparison_metrics.csv）
+  max_rows: 20

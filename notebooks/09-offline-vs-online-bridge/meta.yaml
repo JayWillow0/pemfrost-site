@@ -1,0 +1,36 @@
+slug: 09-offline-vs-online-bridge
+level: L4
+level_label_en: L4 · Coupling & Benchmarks
+level_label_zh: L4 · 耦合与基准验证
+title_en: Offline Homogenization Bridge vs Online Two-Way Coupling
+short_title_en: 09 · Offline vs Online Coupling
+title_zh: 离线均质化桥接与在线双向耦合对比
+short_title_zh: 09 · 离线与在线双向耦合
+summary_en: Compare four multiscale coupling fidelity levels — uncoupled macro, offline
+  PAVA/PCHIP lookup bridge, online explicit-event coupling, and online in-step Picard
+  coupling — with 3D micro snapshots.
+summary_zh: 在同一冷启动算例下系统对比四级耦合精度：纯宏观、离线均质化查表桥接、在线显式事件耦合与在线步内 Picard 紧耦合，并展示 3D 微观演化云图。
+extra: pemfrost[all]
+runtime: ~20 s
+mode: cached_artifact
+weight: 90
+thumbnail: fig07_online_comparison.webp
+math: true
+artifacts:
+- source: runs/viz/07_online_coupled_comparison.png
+  target: fig07_online_comparison.webp
+  caption_en: Figure 07 — Four-way comparison of uncoupled macro, offline homogenized
+    bridge, online explicit-event coupling, and online in-step Picard tight coupling.
+  caption_zh: 图 07 — 纯宏观、离线均质化桥接、在线显式事件耦合与在线步内 Picard 紧耦合四级方案电压与结冰轨迹对比。
+- source: runs/viz/08_online_coupled_micro_evolution.png
+  target: fig08_online_micro.webp
+  caption_en: Figure 08 — Synchronized 3D CL+MPL pore-network cloud-map snapshots
+    at 0 s, 60 s, 75 s, and terminal shutdown captured inside the online two-way coupled
+    run.
+  caption_zh: 图 08 — 在线双向耦合过程中在 0 s、60 s、75 s 与终止时刻同步捕获的三维 CL+MPL 孔隙网络云图快照。
+csv_tables:
+- id: online_metrics
+  source: runs/viz/07_online_coupled_comparison_metrics.csv
+  title_en: Four-Level Coupling Comparison Metrics (07_online_coupled_comparison_metrics.csv)
+  title_zh: 四级跨尺度耦合定量对比表（07_online_coupled_comparison_metrics.csv）
+  max_rows: 20

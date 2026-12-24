@@ -1,0 +1,29 @@
+slug: 07-dynamic-pnm
+level: L3
+level_label_en: L3 · Microscale PNM
+level_label_zh: L3 · 微观孔隙网络
+title_en: Transient Dynamic Pore-Network Cold Start
+short_title_en: 07 · Dynamic PNM Evolution
+title_zh: 瞬态动态孔隙网络冷启动演化
+short_title_zh: 07 · 瞬态动态孔隙网络
+summary_en: Simulate pore-resolved transient water production, supercooled capillary
+  transport, Gibbs–Thomson freezing, and coupled O₂ reaction–diffusion using run_dynamic_pnm.
+summary_zh: 使用 run_dynamic_pnm 模拟孔隙尺度瞬态生成水、过冷毛细流动、Gibbs–Thomson 结冰成核与耦合 O₂ 反应-扩散演化。
+extra: pemfrost[viz]
+runtime: ~4 s
+mode: cached_artifact
+weight: 70
+thumbnail: fig04_dynamic_evolution.webp
+math: true
+artifacts:
+- source: runs/viz/04_dynamic_cl_mpl_evolution.png
+  target: fig04_dynamic_evolution.webp
+  caption_en: Figure 04 — Transient 3D pure-tube CL+MPL evolution snapshots captured
+    during dynamic cold-start pore-network integration.
+  caption_zh: 图 04 — 瞬态动态孔隙网络冷启动过程中多个时刻的三维纯管网演化云图。
+- source: runs/viz/05_dynamic_mechanistic_curves.png
+  target: fig05_dynamic_mechanistic.webp
+  caption_en: 'Figure 05 — Dynamic pore-network trajectories: water-phase inventories,
+    supercooled-to-ice transition, effective O₂ transport decay, and conservation
+    audit.'
+  caption_zh: 图 05 — 动态孔隙网络时序机理曲线：各相水存量、过冷水向冰相转变、有效 O₂ 传输衰减与全局水/氧守恒审计。

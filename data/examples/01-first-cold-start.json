@@ -1,0 +1,51 @@
+{
+  "slug": "01-first-cold-start",
+  "meta": {
+    "slug": "01-first-cold-start",
+    "level": "L1",
+    "level_label_en": "L1 · Quickstart",
+    "level_label_zh": "L1 · 入门基础",
+    "title_en": "First 1D MEA Cold-Start Simulation",
+    "short_title_en": "01 · First 1D Cold Start",
+    "title_zh": "第一次 1D MEA 冷启动仿真",
+    "short_title_zh": "01 · 首次 1D 冷启动",
+    "summary_en": "Run a sub-zero (-20 °C) galvanostatic cold start with solve_macro, inspect termination classification and scalars, and plot cell voltage, temperature, and cathode CL ice evolution.",
+    "summary_zh": "使用 solve_macro 运行 -20 °C 恒流冷启动仿真，读取终止事件分类、电压/温度标量与阴极催化层结冰演化曲线。",
+    "extra": "pemfrost[macro,viz]",
+    "runtime": "~2 s",
+    "mode": "execute",
+    "weight": 10,
+    "thumbnail": "fig_first_cold_start.webp",
+    "math": true
+  },
+  "notebook_download": "examples/01-first-cold-start/01-first-cold-start.ipynb",
+  "script_download": "examples/01-first-cold-start/01-first-cold-start.py",
+  "thumbnail_src": "examples/01-first-cold-start/fig_first_cold_start.webp",
+  "artifact_hashes": {},
+  "cells": {
+    "c1": {
+      "id": "c1",
+      "index": 1,
+      "code": "import numpy as np\nfrom pemfrost.macro import solve_macro\n\nres = solve_macro(\n    \"tajiri2007_supercooled\",\n    t_end_s=30.0,\n    overrides={\n        \"macro.t_init\": 253.15,\n        \"macro.t_ambient\": 253.15,\n        \"macro.lambda_init\": 6.0,\n    },\n)\n\nterm = res.termination\nv = res.scalars[\"voltage_v\"]\nprint(f\"Protocol       : {res.manifest.model_protocol}\")\nprint(f\"Termination    : {term.status} ({term.classification}) at t = {term.time_s:.2f} s\")\nprint(f\"Saved steps    : {len(res.times_s)}  (wall time: {res.wall_time_s:.2f} s)\")\nprint(f\"Cell voltage   : {v[0]:.4f} V -> {v[-1]:.4f} V\")\nprint(f\"Peak CCL ice   : {float(np.max(res.scalars['max_ccl_ice'])):.4f}\")\nprint(f\"Mean temp rise : {res.scalars['mean_temp_k'][-1] - res.scalars['mean_temp_k'][0]:+.2f} K\")",
+      "stdout": "Protocol       : macro-v1-sc\nTermination    : event:voltage_cutoff (physical) at t = 27.38 s\nSaved steps    : 14  (wall time: 0.97 s)\nCell voltage   : 0.7562 V -> 0.3000 V\nPeak CCL ice   : 0.9309\nMean temp rise : +2.28 K",
+      "table": null,
+      "figures": []
+    },
+    "c2": {
+      "id": "c2",
+      "index": 2,
+      "code": "import matplotlib.pyplot as plt\n\nt = res.times_s\nfig, axes = plt.subplots(1, 3, figsize=(10.5, 3.2), dpi=160)\n\naxes[0].plot(t, res.scalars[\"voltage_v\"], color=\"#0B5CAB\", lw=2.0)\naxes[0].axhline(0.30, color=\"#94A3B8\", ls=\"--\", lw=1.0, label=\"Cutoff 0.30 V\")\naxes[0].set_xlabel(\"Time [s]\")\naxes[0].set_ylabel(\"Cell voltage [V]\")\naxes[0].set_title(\"a  Cell Voltage\", loc=\"left\", fontweight=\"bold\")\naxes[0].legend(frameon=False, fontsize=8)\n\naxes[1].plot(t, res.scalars[\"mean_temp_k\"] - 273.15, color=\"#D97706\", lw=2.0, label=\"Mean MEA\")\naxes[1].plot(t, res.scalars[\"min_cl_temp_k\"] - 273.15, color=\"#0F766E\", lw=1.6, ls=\"--\", label=\"Min CL\")\naxes[1].set_xlabel(\"Time [s]\")\naxes[1].set_ylabel(\"Temperature [°C]\")\naxes[1].set_title(\"b  Thermal Response\", loc=\"left\", fontweight=\"bold\")\naxes[1].legend(frameon=False, fontsize=8)\n\naxes[2].plot(t, res.scalars[\"max_ccl_ice\"], color=\"#2563EB\", lw=2.0, label=\"Ice $s_i$\")\naxes[2].plot(t, res.scalars[\"max_ccl_liquid\"], color=\"#06B6D4\", lw=1.8, ls=\"--\", label=\"Supercooled $s_l$\")\naxes[2].set_xlabel(\"Time [s]\")\naxes[2].set_ylabel(\"Peak CCL saturation [-]\")\naxes[2].set_title(\"c  Cathode CL Water Phases\", loc=\"left\", fontweight=\"bold\")\naxes[2].legend(frameon=False, fontsize=8)\n\nfor ax in axes:\n    ax.spines[\"top\"].set_visible(False)\n    ax.spines[\"right\"].set_visible(False)\n    ax.grid(alpha=0.25, lw=0.6)\n\nfig.tight_layout()\nplt.show()",
+      "stdout": "",
+      "table": null,
+      "figures": [
+        {
+          "src": "examples/01-first-cold-start/fig_first_cold_start.webp",
+          "width": 1664,
+          "height": 496,
+          "caption_en": "1D MEA cold start at -20 °C and 1000 A/m²: (a) cell voltage terminating at the 0.30 V physical cutoff, (b) thermal response, and (c) cathode CL ice and supercooled liquid saturations.",
+          "caption_zh": "-20 °C、1000 A/m² 条件下 1D MEA 冷启动仿真结果：(a) 电压演化与 0.30 V 物理截止事件，(b) MEA 平均温度与催化层最低温度，(c) 阴极催化层冰饱和度与过冷液态水饱和度演化。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+slug: 03-protocols-and-solver
+level: L1
+level_label_en: L1 · Quickstart
+level_label_zh: L1 · 入门基础
+title_en: Load Protocols, SolverOptions & Custom Events
+short_title_en: 03 · Protocols & SolverOptions
+title_zh: 工况协议、求解器参数与自定义事件
+short_title_zh: 03 · 工况与求解器设置
+summary_en: Configure ConstantCurrent and PiecewiseProfile load ramps, tune SUNDIALS
+  IDAS tolerances via SolverOptions, attach a non-terminal EventSpec monitor, and
+  audit conservation budgets.
+summary_zh: 配置恒流与分段斜坡加载协议，使用 SolverOptions 调整 IDAS 求解器容差与步长，挂载自定义非终止监测事件并输出五相守恒残差表。
+extra: pemfrost[macro,viz]
+runtime: ~3 s
+mode: execute
+weight: 30
+thumbnail: fig_protocols_solver.webp
+math: true

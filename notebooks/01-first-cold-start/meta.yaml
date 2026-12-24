@@ -1,0 +1,18 @@
+slug: 01-first-cold-start
+level: L1
+level_label_en: L1 · Quickstart
+level_label_zh: L1 · 入门基础
+title_en: First 1D MEA Cold-Start Simulation
+short_title_en: 01 · First 1D Cold Start
+title_zh: 第一次 1D MEA 冷启动仿真
+short_title_zh: 01 · 首次 1D 冷启动
+summary_en: Run a sub-zero (-20 °C) galvanostatic cold start with solve_macro, inspect
+  termination classification and scalars, and plot cell voltage, temperature, and
+  cathode CL ice evolution.
+summary_zh: 使用 solve_macro 运行 -20 °C 恒流冷启动仿真，读取终止事件分类、电压/温度标量与阴极催化层结冰演化曲线。
+extra: pemfrost[macro,viz]
+runtime: ~2 s
+mode: execute
+weight: 10
+thumbnail: fig_first_cold_start.webp
+math: true

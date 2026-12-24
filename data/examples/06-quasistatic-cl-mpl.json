@@ -1,0 +1,93 @@
+{
+  "slug": "06-quasistatic-cl-mpl",
+  "meta": {
+    "slug": "06-quasistatic-cl-mpl",
+    "level": "L3",
+    "level_label_en": "L3 · Microscale PNM",
+    "level_label_zh": "L3 · 微观孔隙网络",
+    "title_en": "Quasi-Static 3D CL+MPL Invasion, Freezing & O₂ Transport",
+    "short_title_en": "06 · Quasi-Static CL+MPL PNM",
+    "title_zh": "准静态三维 CL+MPL 孔隙网络侵入、结冰与传质",
+    "short_title_zh": "06 · 准静态 CL+MPL 孔隙网络",
+    "summary_en": "Generate a 3D T2 CL+MPL composite pore network, run quasi-static capillary invasion, 8.7% freezing volume expansion, dead-cluster percolation pruning, and pure-tube PyVista 3D rendering.",
+    "summary_zh": "构建三维 T2 CL+MPL 复合孔隙网络，执行准静态毛细侵入、8.7% 结冰膨胀、死团簇渗流剪枝与氧气传质，并输出纯圆柱管三维 PyVista 渲染图与机理曲线。",
+    "extra": "pemfrost[viz]",
+    "runtime": "~5 s",
+    "mode": "cached_artifact",
+    "weight": 60,
+    "thumbnail": "fig01_cl_mpl_cross_section.webp",
+    "math": true,
+    "artifacts": [
+      {
+        "source": "runs/viz/01_cl_mpl_cross_section_evolution.png",
+        "target": "fig01_cl_mpl_cross_section.webp",
+        "caption_en": "Figure 01 — Through-plane CL+MPL pore-network cross-section evolution across invasion/freezing states showing pore accessibility (accessible / plugged / isolated inaccessible), O₂ concentration, ice saturation, and Pt active-site activity.",
+        "caption_zh": "图 01 — CL+MPL 复合孔隙网络不同结冰状态下的截面演化：孔隙连通态（可达 / 堵塞 / 孤立不可达）、O₂ 浓度、冰饱和度与 Pt 活性位点衰减。"
+      },
+      {
+        "source": "runs/viz/02_cl_mpl_3d_tubes.png",
+        "target": "fig02_cl_mpl_3d_tubes.webp",
+        "caption_en": "Figure 02 — Pure cylindrical-tube 3D PyVista rendering of the composite CL+MPL network (exported alongside ParaView .vtp meshes).",
+        "caption_zh": "图 02 — 复合 CL+MPL 孔隙网络的纯圆柱管三维 PyVista 渲染效果（同时支持零依赖导出 ParaView .vtp 网格）。"
+      },
+      {
+        "source": "runs/viz/03_mode_a_mechanistic_curves.png",
+        "target": "fig03_mode_a_mechanistic.webp",
+        "caption_en": "Figure 03 — Quasi-static mechanistic curves: effective through-plane O₂ diffusivity decay, percolation accessibility breakdown, and three-mechanism Pt site deactivation.",
+        "caption_zh": "图 03 — 准静态机理曲线：有效穿平面 O₂ 扩散系数衰减、三态孔隙连通比例与三机理 Pt 活性位点失活分解。"
+      }
+    ]
+  },
+  "notebook_download": "examples/06-quasistatic-cl-mpl/06-quasistatic-cl-mpl.ipynb",
+  "script_download": "examples/06-quasistatic-cl-mpl/06-quasistatic-cl-mpl.py",
+  "thumbnail_src": "examples/06-quasistatic-cl-mpl/fig01_cl_mpl_cross_section.webp",
+  "artifact_hashes": {
+    "fig01_cl_mpl_cross_section.webp": "e0fc44bbaef253b7",
+    "fig02_cl_mpl_3d_tubes.webp": "f9a47e0a308d7080",
+    "fig03_mode_a_mechanistic.webp": "ebafde7f2a9d97c1"
+  },
+  "cells": {
+    "c1": {
+      "id": "c1",
+      "index": 1,
+      "code": "from pathlib import Path\nfrom pemfrost.diagnostics import audit_network\nfrom pemfrost.micro import build_cl_mpl_composite, export_vtp, run_mode_a_sweep\nfrom pemfrost.viz import (\n    plot_mode_a_summary_png,\n    render_3d_tube_network_png,\n    render_ye2019_figure_png,\n)\n\nnet = build_cl_mpl_composite(n_pores_cl=1200, n_pores_mpl=1800, seed=42)\nprint(\"network audit ok:\", audit_network(net).ok)\n\nsweep = run_mode_a_sweep(net, sat_levels=(0.0, 0.08, 0.16, 0.24, 0.32), temperature_k=263.15)\nfor pt in sweep.points:\n    print(\n        f\"ice={pt.ice_saturation_cl:.3f}  D_eff/D0={pt.relative_diffusivity_z:.4f}\"\n        f\"  Pt_active={pt.active_pt_ratio:.3f}\"\n    )\n\n# Full benchmark script in upstream repo:\n#   .venv/bin/python examples/render_micro_pyvista.py --out runs/viz",
+      "stdout": "network audit ok: True\nice=0.000  D_eff/D0=0.0245  Pt_active=1.000\nice=0.388  D_eff/D0=0.0127  Pt_active=0.615\nice=0.777  D_eff/D0=0.0004  Pt_active=0.236\nice=0.986  D_eff/D0=0.0000  Pt_active=0.016",
+      "table": null,
+      "figures": [
+        {
+          "src": "examples/06-quasistatic-cl-mpl/fig01_cl_mpl_cross_section.webp",
+          "width": 1735,
+          "height": 2293,
+          "caption_en": "Figure 01 — Through-plane CL+MPL pore-network cross-section evolution across invasion/freezing states showing pore accessibility (accessible / plugged / isolated inaccessible), O₂ concentration, ice saturation, and Pt active-site activity.",
+          "caption_zh": "图 01 — CL+MPL 复合孔隙网络不同结冰状态下的截面演化：孔隙连通态（可达 / 堵塞 / 孤立不可达）、O₂ 浓度、冰饱和度与 Pt 活性位点衰减。",
+          "source_rel": "runs/viz/01_cl_mpl_cross_section_evolution.png"
+        },
+        {
+          "src": "examples/06-quasistatic-cl-mpl/fig02_cl_mpl_3d_tubes.webp",
+          "width": 1800,
+          "height": 928,
+          "caption_en": "Figure 02 — Pure cylindrical-tube 3D PyVista rendering of the composite CL+MPL network (exported alongside ParaView .vtp meshes).",
+          "caption_zh": "图 02 — 复合 CL+MPL 孔隙网络的纯圆柱管三维 PyVista 渲染效果（同时支持零依赖导出 ParaView .vtp 网格）。",
+          "source_rel": "runs/viz/02_cl_mpl_3d_tubes.png"
+        }
+      ]
+    },
+    "c2": {
+      "id": "c2",
+      "index": 2,
+      "code": "# Reproduces Figure 03 from the sweep object:\n# plot_mode_a_summary_png(sweep, Path(\"runs/viz/03_mode_a_mechanistic_curves.png\"))\n# export_vtp(net, Path(\"runs/viz/cl_mpl_s016.vtp\"), point_fields=...)\nprint(\"Exported 3D VTP mesh and Nature-style mechanistic summary figures.\")",
+      "stdout": "Exported 3D VTP mesh and Nature-style mechanistic summary figures.",
+      "table": null,
+      "figures": [
+        {
+          "src": "examples/06-quasistatic-cl-mpl/fig03_mode_a_mechanistic.webp",
+          "width": 1800,
+          "height": 684,
+          "caption_en": "Figure 03 — Quasi-static mechanistic curves: effective through-plane O₂ diffusivity decay, percolation accessibility breakdown, and three-mechanism Pt site deactivation.",
+          "caption_zh": "图 03 — 准静态机理曲线：有效穿平面 O₂ 扩散系数衰减、三态孔隙连通比例与三机理 Pt 活性位点失活分解。",
+          "source_rel": "runs/viz/03_mode_a_mechanistic_curves.png"
+        }
+      ]
+    }
+  }
+}

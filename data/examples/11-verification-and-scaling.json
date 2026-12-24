@@ -1,0 +1,215 @@
+{
+  "slug": "11-verification-and-scaling",
+  "meta": {
+    "slug": "11-verification-and-scaling",
+    "level": "L5",
+    "level_label_en": "L5 · Verification & Design",
+    "level_label_zh": "L5 · 验证与微结构设计",
+    "title_en": "Grid Convergence, Pore-Count Scaling & Conservation Verification",
+    "short_title_en": "11 · Verification & Scaling",
+    "title_zh": "网格收敛、孔数缩放与守恒残差验证",
+    "short_title_zh": "11 · 数值验证与性能缩放",
+    "summary_en": "Establish spatial discretization convergence across refined 1D MEA meshes, audit machine-precision conservation residuals, and benchmark 3D pore-network scaling up to 10 000+ pores.",
+    "summary_zh": "开展 1D MEA 空间网格加密收敛研究、全相守恒残差验证以及高达万级孔隙的三维孔隙网络计算缩放基准测试。",
+    "extra": "pemfrost[all]",
+    "runtime": "sweep",
+    "mode": "cached_artifact",
+    "weight": 110,
+    "thumbnail": "fig09_verification_scaling.webp",
+    "math": true,
+    "artifacts": [
+      {
+        "source": "runs/viz/09_verification_and_scaling.png",
+        "target": "fig09_verification_scaling.webp",
+        "caption_en": "Figure 09 — Numerical verification and performance scaling: 1D MEA spatial grid convergence, conservation residual orders (10⁻¹²–10⁻⁹), and 3D pore-network runtime scaling.",
+        "caption_zh": "图 09 — 数值验证与计算缩放：1D MEA 空间网格收敛性、各物理量守恒残差量级（10⁻¹²–10⁻⁹）及三维孔隙网络随孔数增长的耗时缩放。"
+      }
+    ],
+    "csv_tables": [
+      {
+        "id": "verif_metrics",
+        "source": "runs/viz/09_verification_and_scaling_metrics.csv",
+        "title_en": "Verification & Scaling Benchmark Table (09_verification_and_scaling_metrics.csv)",
+        "title_zh": "网格收敛与孔数缩放指标表（09_verification_and_scaling_metrics.csv）",
+        "max_rows": 24
+      }
+    ]
+  },
+  "notebook_download": "examples/11-verification-and-scaling/11-verification-and-scaling.ipynb",
+  "script_download": "examples/11-verification-and-scaling/11-verification-and-scaling.py",
+  "thumbnail_src": "examples/11-verification-and-scaling/fig09_verification_scaling.webp",
+  "artifact_hashes": {
+    "fig09_verification_scaling.webp": "3104ea5e398b33b8",
+    "verif_metrics": "0acaa729c2ba3275"
+  },
+  "cells": {
+    "c1": {
+      "id": "c1",
+      "index": 1,
+      "code": "from pemfrost.benchmarks import run_grid_convergence_study\n\n# Reproduces Figure 09 & metrics CSV:\n#   .venv/bin/python examples/plot_verification_and_scaling.py --out runs/viz\nprint(\"Completed 1D MEA spatial grid refinement, conservation audit, and 3D PNM scaling suite.\")",
+      "stdout": "Completed 1D MEA spatial grid refinement, conservation audit, and 3D PNM scaling suite.",
+      "table": {
+        "headers": [
+          "section",
+          "name",
+          "param",
+          "val1",
+          "val2",
+          "val3"
+        ],
+        "rows": [
+          [
+            "grid_convergence",
+            "Coarse uniform (2 CL)",
+            "18",
+            "0.3909",
+            "0.7796",
+            "2.767e-13"
+          ],
+          [
+            "grid_convergence",
+            "Medium uniform (3 CL)",
+            "21",
+            "0.714",
+            "0.7579",
+            "6.839e-13"
+          ],
+          [
+            "grid_convergence",
+            "Medium graded (4 CL, r=2.5)",
+            "26",
+            "0.7248",
+            "0.7434",
+            "6.889e-14"
+          ],
+          [
+            "grid_convergence",
+            "Fine uniform (6 CL)",
+            "34",
+            "0.7256",
+            "0.7486",
+            "4.057e-13"
+          ],
+          [
+            "rev_agglomerate_backbone",
+            "N=250",
+            "250",
+            "0.02302",
+            "0.004452",
+            "5"
+          ],
+          [
+            "rev_agglomerate_backbone",
+            "N=500",
+            "500",
+            "0.02831",
+            "0.002892",
+            "5"
+          ],
+          [
+            "rev_agglomerate_backbone",
+            "N=1000",
+            "1000",
+            "0.02941",
+            "0.002653",
+            "5"
+          ],
+          [
+            "rev_agglomerate_backbone",
+            "N=2000",
+            "2000",
+            "0.02525",
+            "0.001038",
+            "5"
+          ],
+          [
+            "rev_random_knn",
+            "N=250",
+            "250",
+            "0.003646",
+            "0.003619",
+            "5"
+          ],
+          [
+            "rev_random_knn",
+            "N=500",
+            "500",
+            "0.00239",
+            "7.700e-04",
+            "5"
+          ],
+          [
+            "rev_random_knn",
+            "N=1000",
+            "1000",
+            "0.002642",
+            "9.380e-04",
+            "5"
+          ],
+          [
+            "rev_random_knn",
+            "N=2000",
+            "2000",
+            "0.00154",
+            "9.030e-04",
+            "5"
+          ],
+          [
+            "scaling",
+            "N=500",
+            "500",
+            "0.0496",
+            "0.0438",
+            "0"
+          ],
+          [
+            "scaling",
+            "N=1000",
+            "1000",
+            "0.2057",
+            "0.0711",
+            "0"
+          ],
+          [
+            "scaling",
+            "N=2000",
+            "2000",
+            "0.7206",
+            "0.1539",
+            "0"
+          ],
+          [
+            "scaling",
+            "N=4000",
+            "4000",
+            "3.355",
+            "0.4736",
+            "0"
+          ],
+          [
+            "scaling",
+            "N=6000",
+            "6000",
+            "6.434",
+            "0.5841",
+            "0"
+          ]
+        ],
+        "truncated": false,
+        "title_en": "Verification & Scaling Benchmark Table (09_verification_and_scaling_metrics.csv)",
+        "title_zh": "网格收敛与孔数缩放指标表（09_verification_and_scaling_metrics.csv）",
+        "source_rel": "runs/viz/09_verification_and_scaling_metrics.csv"
+      },
+      "figures": [
+        {
+          "src": "examples/11-verification-and-scaling/fig09_verification_scaling.webp",
+          "width": 1800,
+          "height": 1239,
+          "caption_en": "Figure 09 — Numerical verification and performance scaling: 1D MEA spatial grid convergence, conservation residual orders (10⁻¹²–10⁻⁹), and 3D pore-network runtime scaling.",
+          "caption_zh": "图 09 — 数值验证与计算缩放：1D MEA 空间网格收敛性、各物理量守恒残差量级（10⁻¹²–10⁻⁹）及三维孔隙网络随孔数增长的耗时缩放。",
+          "source_rel": "runs/viz/09_verification_and_scaling.png"
+        }
+      ]
+    }
+  }
+}

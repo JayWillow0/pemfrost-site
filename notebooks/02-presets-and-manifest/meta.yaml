@@ -1,0 +1,18 @@
+slug: 02-presets-and-manifest
+level: L1
+level_label_en: L1 · Quickstart
+level_label_zh: L1 · 入门基础
+title_en: Presets, Overrides & RunManifest Provenance
+short_title_en: 02 · Presets & RunManifest
+title_zh: 内置预设、参数覆写与 RunManifest 溯源
+short_title_zh: 02 · 预设与可复现清单
+summary_en: Inspect direct-prediction vs calibrated presets, override operating parameters
+  cleanly without mutating presets, compare trajectories, and audit SHA-256 RunManifest
+  provenance.
+summary_zh: 对比直接预测预设与标定预设，演示不污染原始预设的参数覆写，比较不同预设的冷启动电压轨线并检查 SHA-256 可复现清单。
+extra: pemfrost[macro,viz]
+runtime: ~4 s
+mode: execute
+weight: 20
+thumbnail: fig_preset_comparison.webp
+math: true

@@ -1,0 +1,18 @@
+slug: 05-conservation-and-fields
+level: L2
+level_label_en: L2 · Custom Physics
+level_label_zh: L2 · 自定义本构
+title_en: Conservation Auditing & Spatiotemporal MEA Field Visualization
+short_title_en: 05 · Conservation & Fields
+title_zh: 守恒残差审计与 MEA 时空场可视化
+short_title_zh: 05 · 守恒审计与空间场
+summary_en: Audit discrete water, energy, charge, and gas-species conservation residuals
+  and plot 2D through-plane spatiotemporal maps of temperature, ice saturation, and
+  membrane water content.
+summary_zh: 审计水、能量、电荷与气体组分五相守恒残差，并提取 11 层 MEA 穿平面温度、冰饱和度与膜含水量的二维时空演化云图。
+extra: pemfrost[macro,viz]
+runtime: ~2 s
+mode: execute
+weight: 50
+thumbnail: fig_spatiotemporal_fields.webp
+math: true

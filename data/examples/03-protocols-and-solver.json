@@ -1,0 +1,51 @@
+{
+  "slug": "03-protocols-and-solver",
+  "meta": {
+    "slug": "03-protocols-and-solver",
+    "level": "L1",
+    "level_label_en": "L1 · Quickstart",
+    "level_label_zh": "L1 · 入门基础",
+    "title_en": "Load Protocols, SolverOptions & Custom Events",
+    "short_title_en": "03 · Protocols & SolverOptions",
+    "title_zh": "工况协议、求解器参数与自定义事件",
+    "short_title_zh": "03 · 工况与求解器设置",
+    "summary_en": "Configure ConstantCurrent and PiecewiseProfile load ramps, tune SUNDIALS IDAS tolerances via SolverOptions, attach a non-terminal EventSpec monitor, and audit conservation budgets.",
+    "summary_zh": "配置恒流与分段斜坡加载协议，使用 SolverOptions 调整 IDAS 求解器容差与步长，挂载自定义非终止监测事件并输出五相守恒残差表。",
+    "extra": "pemfrost[macro,viz]",
+    "runtime": "~3 s",
+    "mode": "execute",
+    "weight": 30,
+    "thumbnail": "fig_protocols_solver.webp",
+    "math": true
+  },
+  "notebook_download": "examples/03-protocols-and-solver/03-protocols-and-solver.ipynb",
+  "script_download": "examples/03-protocols-and-solver/03-protocols-and-solver.py",
+  "thumbnail_src": "examples/03-protocols-and-solver/fig_protocols_solver.webp",
+  "artifact_hashes": {},
+  "cells": {
+    "c1": {
+      "id": "c1",
+      "index": 1,
+      "code": "from pemfrost.diagnostics import format_budget_table\nfrom pemfrost.macro import (\n    ConstantCurrent,\n    EventSpec,\n    PiecewiseProfile,\n    SolverOptions,\n    default_events,\n    solve_macro,\n)\n\noverrides = {\"macro.t_init\": 253.15, \"macro.t_ambient\": 253.15, \"macro.lambda_init\": 6.0}\nsolver_opts = SolverOptions(reltol=1.0e-8, abstol=1.0e-10, dt_initial_s=0.5, dt_max_s=1.0)\n\nevents = [\n    *default_events(voltage_cutoff_v=0.30, pore_blockage_sat=0.98),\n    EventSpec(\n        name=\"voltage_drop_watch\",\n        classification=\"physical\",\n        description=\"Non-terminal monitor triggered if cell voltage drops below 0.65 V.\",\n        indicator=lambda d: float(d[\"voltage_v\"] - 0.65),\n        terminal=False,\n    ),\n]\n\nres_const = solve_macro(\n    \"tajiri2007_supercooled\",\n    protocol=ConstantCurrent(current_density_a_per_m2=1000.0),\n    t_end_s=15.0,\n    overrides=overrides,\n    solver_options=solver_opts,\n    events=events,\n)\n\nres_ramp = solve_macro(\n    \"tajiri2007_supercooled\",\n    protocol=PiecewiseProfile(times_s=(0.0, 4.0, 15.0), values=(400.0, 1200.0, 1200.0), mode=\"current\"),\n    t_end_s=15.0,\n    overrides=overrides,\n    solver_options=solver_opts,\n    events=events,\n)\n\nfor name, r in ((\"ConstantCurrent (1000 A/m^2)\", res_const), (\"PiecewiseProfile (400->1200)\", res_ramp)):\n    print(f\"=== {name} ===\")\n    print(f\"  Stop: {r.termination.status} ({r.termination.classification}) at t = {r.termination.time_s:.2f} s\")\n    print(format_budget_table(r.budget))",
+      "stdout": "=== ConstantCurrent (1000 A/m^2) ===\n  Stop: completed (physical) at t = 15.00 s\n| Quantity | Relative Residual |\n|---|---|\n| Total water (5 phases) | `5.375e-11` |\n| Total energy (enthalpy) | `5.451e-11` |\n| Charge (anode vs cathode) | `2.410e-10` |\n| Gas species `h2` | `2.875e-08` |\n| Gas species `n2` | `2.721e-08` |\n| Gas species `o2` | `2.161e-08` |\n=== PiecewiseProfile (400->1200) ===\n  Stop: completed (physical) at t = 15.00 s\n| Quantity | Relative Residual |\n|---|---|\n| Total water (5 phases) | `1.983e-10` |\n| Total energy (enthalpy) | `1.405e-10` |\n| Charge (anode vs cathode) | `8.423e-10` |\n| Gas species `h2` | `1.358e-07` |\n| Gas species `n2` | `1.140e-07` |\n| Gas species `o2` | `1.149e-07` |",
+      "table": null,
+      "figures": []
+    },
+    "c2": {
+      "id": "c2",
+      "index": 2,
+      "code": "import matplotlib.pyplot as plt\n\nfig, axes = plt.subplots(1, 3, figsize=(10.5, 3.2), dpi=160)\n\nfor label, r, col, ls in (\n    (\"Constant 1000 A/m²\", res_const, \"#0B5CAB\", \"-\"),\n    (\"Ramp 400→1200 A/m²\", res_ramp, \"#0F766E\", \"--\"),\n):\n    axes[0].plot(r.times_s, r.scalars[\"current_a_per_m2\"], color=col, ls=ls, lw=2.0, label=label)\n    axes[1].plot(r.times_s, r.scalars[\"voltage_v\"], color=col, ls=ls, lw=2.0, label=label)\n    axes[2].plot(r.times_s, r.scalars[\"mean_temp_k\"] - 273.15, color=col, ls=ls, lw=2.0, label=label)\n\naxes[0].set_ylabel(\"Current density [A/m²]\")\naxes[0].set_title(\"a  Applied Load Protocol\", loc=\"left\", fontweight=\"bold\")\naxes[0].legend(frameon=False, fontsize=8)\n\naxes[1].set_ylabel(\"Cell voltage [V]\")\naxes[1].set_title(\"b  Cell Voltage\", loc=\"left\", fontweight=\"bold\")\n\naxes[2].set_ylabel(\"Mean MEA temperature [°C]\")\naxes[2].set_title(\"c  Self-Heating Trajectory\", loc=\"left\", fontweight=\"bold\")\n\nfor ax in axes:\n    ax.set_xlabel(\"Time [s]\")\n    ax.spines[\"top\"].set_visible(False)\n    ax.spines[\"right\"].set_visible(False)\n    ax.grid(alpha=0.25, lw=0.6)\n\nfig.tight_layout()\nplt.show()",
+      "stdout": "",
+      "table": null,
+      "figures": [
+        {
+          "src": "examples/03-protocols-and-solver/fig_protocols_solver.webp",
+          "width": 1664,
+          "height": 496,
+          "caption_en": "Comparison of galvanostatic ConstantCurrent (1000 A/m²) and PiecewiseProfile current ramp (400 to 1200 A/m²) under identical SolverOptions and EventSpec monitors.",
+          "caption_zh": "相同 SolverOptions 与 EventSpec 下恒流 1000 A/m² 与 400→1200 A/m² 分段斜坡加载协议的电流、电压与自加热温升对比。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+slug: 10-coupling-convergence
+level: L4
+level_label_en: L4 · Coupling & Benchmarks
+level_label_zh: L4 · 耦合与基准验证
+title_en: Coupling Time-Step Convergence & Offline-vs-Online Divergence
+short_title_en: 10 · Convergence & Divergence
+title_zh: 耦合步长收敛性与离线/在线偏离边界
+short_title_zh: 10 · 耦合收敛与偏离机制
+summary_en: Quantify coupling-interval convergence and wall-time trade-offs (explicit
+  vs Picard) and identify exact physical regimes where offline homogenized lookup
+  tables diverge from live online coupling.
+summary_zh: 定量分析显式与 Picard 耦合的时间步长收敛性与耗时-精度权衡，揭示离线查表模型相对在线双向耦合发生显著偏离的物理边界。
+extra: pemfrost[all]
+runtime: sweep
+mode: cached_artifact
+weight: 100
+thumbnail: fig13_offline_online_divergence.webp
+math: true
+artifacts:
+- source: runs/viz/12_coupling_convergence.png
+  target: fig12_coupling_convergence.webp
+  caption_en: Figure 12 — Coupling time-step convergence and computational cost-accuracy
+    Pareto frontier comparing explicit_event and picard_tight modes.
+  caption_zh: 图 12 — 显式事件耦合与 Picard 紧耦合的时间步长收敛性及计算耗时-精度权衡曲线。
+- source: runs/viz/13_offline_vs_online_divergence.png
+  target: fig13_offline_online_divergence.webp
+  caption_en: Figure 13 — Regime map illustrating where path-independent offline homogenized
+    lookup tables depart from path-dependent online two-way coupling.
+  caption_zh: 图 13 — 路径无关的离线均质化查表闭合与路径依赖在线双向耦合产生显著偏离的工况与物理机制分析。
+csv_tables:
+- id: conv_metrics
+  source: runs/viz/12_coupling_convergence_metrics.csv
+  title_en: Coupling Time-Step Convergence Table (12_coupling_convergence_metrics.csv)
+  title_zh: 耦合步长收敛性指标表（12_coupling_convergence_metrics.csv）
+  max_rows: 20
+- id: div_metrics
+  source: runs/viz/13_offline_vs_online_divergence_metrics.csv
+  title_en: Offline vs Online Divergence Metrics (13_offline_vs_online_divergence_metrics.csv)
+  title_zh: 离线与在线耦合偏离指标表（13_offline_vs_online_divergence_metrics.csv）
+  max_rows: 20

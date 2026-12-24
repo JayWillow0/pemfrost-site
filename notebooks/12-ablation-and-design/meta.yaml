@@ -1,0 +1,42 @@
+slug: 12-ablation-and-design
+level: L5
+level_label_en: L5 · Verification & Design
+level_label_zh: L5 · 验证与微结构设计
+title_en: Macro Physics Ablation & Coupled Microstructure Design Maps
+short_title_en: 12 · Ablation & Microstructure Design
+title_zh: 宏观物理机理消融与耦合微结构设计图谱
+short_title_zh: 12 · 机理消融与微结构设计
+summary_en: Isolate individual cold-start mechanisms (nucleation, gas transport, product-water
+  routing, thermal closures) via controlled 7-case ablation and map CL microstructure
+  design space (coordination number, porosity, bimodal topology).
+summary_zh: 通过 7 组受控消融实验定量剥离成核、气相传质、生成水分配与热闭合贡献，并基于在线耦合绘制催化层配位数、孔隙率与双峰拓扑结构设计图谱。
+extra: pemfrost[all]
+runtime: sweep
+mode: cached_artifact
+weight: 120
+thumbnail: fig10_microstructure_design.webp
+math: true
+artifacts:
+- source: runs/viz/11_macro_physics_ablation.png
+  target: fig11_physics_ablation.webp
+  caption_en: Figure 11 — Controlled 7-case macro physics ablation isolating nucleation
+    trigger, gas-transport closure, product-water routing, and thermal conductivity
+    effects.
+  caption_zh: 图 11 — 7 组受控宏观物理消融实验：定量分离过冷成核、气相传质闭合、生成水路径与导热模型对冷启动寿命的贡献。
+- source: runs/viz/10_coupled_microstructure_design.png
+  target: fig10_microstructure_design.webp
+  caption_en: Figure 10 — Online-coupled cathode catalyst-layer microstructure design
+    maps across coordination number, porosity, bimodal topology, and operating current
+    density.
+  caption_zh: 图 10 — 基于在线双向耦合的阴极催化层微结构设计图谱：配位数、孔隙率、团聚体双峰拓扑与负载电流的协同影响。
+csv_tables:
+- id: ablation_metrics
+  source: runs/viz/11_macro_physics_ablation_metrics.csv
+  title_en: Macro Physics Ablation Metrics (11_macro_physics_ablation_metrics.csv)
+  title_zh: 宏观物理机理消融指标表（11_macro_physics_ablation_metrics.csv）
+  max_rows: 20
+- id: design_metrics
+  source: runs/viz/10_coupled_microstructure_design_metrics.csv
+  title_en: Coupled Microstructure Design Map Metrics (10_coupled_microstructure_design_metrics.csv)
+  title_zh: 耦合微结构优化设计指标表（10_coupled_microstructure_design_metrics.csv）
+  max_rows: 24

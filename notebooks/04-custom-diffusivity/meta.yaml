@@ -1,0 +1,19 @@
+slug: 04-custom-diffusivity
+level: L2
+level_label_en: L2 · Custom Physics
+level_label_zh: L2 · 自定义本构
+title_en: 'Custom Constitutive Equations: 4-Form Diffusivity & Linting'
+short_title_en: 04 · Custom Diffusivity
+title_zh: 自定义物理方程：四形态扩散系数与光滑性审查
+short_title_zh: 04 · 自定义扩散系数
+summary_en: Replace gas and ionomer diffusivity laws using all four ParameterSet input
+  forms (scalar, @register_correlation, inline ops callable, Tabulated1D/2D), run
+  lint_model smoothness checks, and inject a custom equation into solve_macro.
+summary_zh: 使用 ParameterSet 四种统一形态（常数、@register_correlation 注册模型、ops 匿名函数、Tabulated1D/2D
+  查表）替换气体与离聚物扩散系数，执行 lint_model 光滑性检查并接入 DAE 求解。
+extra: pemfrost[macro,viz]
+runtime: ~3 s
+mode: execute
+weight: 40
+thumbnail: fig_custom_diffusivity.webp
+math: true
