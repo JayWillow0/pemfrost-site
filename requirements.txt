@@ -1,0 +1,11 @@
+# Local documentation, Sphinx /api/, sync, and test dependencies for pemfrostWeb
+sphinx>=7.2
+pydata-sphinx-theme>=0.15
+sphinx-copybutton>=0.5
+numpy>=1.24
+scipy>=1.11
+pyyaml>=6.0
+pillow>=10.0
+nbformat>=5.9
+pytest>=8.0
+ruff>=0.4

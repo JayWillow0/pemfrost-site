@@ -1,0 +1,17 @@
+# Hugo build outputs
+/public/
+/resources/
+/.hugo_build.lock
+
+# Python & Sphinx build caches
+/.venv/
+/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/sphinx_api/_build/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
