@@ -16,12 +16,12 @@ weight: 70
 thumbnail: fig04_dynamic_evolution.webp
 math: true
 artifacts:
-- source: runs/viz/04_dynamic_cl_mpl_evolution.png
+- source: docs/source/_static/04_dynamic_cl_mpl_evolution.png
   target: fig04_dynamic_evolution.webp
   caption_en: Figure 04 — Transient 3D pure-tube CL+MPL evolution snapshots captured
     during dynamic cold-start pore-network integration.
   caption_zh: 图 04 — 瞬态动态孔隙网络冷启动过程中多个时刻的三维纯管网演化云图。
-- source: runs/viz/05_dynamic_mechanistic_curves.png
+- source: docs/source/_static/05_dynamic_mechanistic_curves.png
   target: fig05_dynamic_mechanistic.webp
   caption_en: 'Figure 05 — Dynamic pore-network trajectories: water-phase inventories,
     supercooled-to-ice transition, effective O₂ transport decay, and conservation

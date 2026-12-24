@@ -19,13 +19,13 @@
     "math": true,
     "artifacts": [
       {
-        "source": "runs/viz/04_dynamic_cl_mpl_evolution.png",
+        "source": "docs/source/_static/04_dynamic_cl_mpl_evolution.png",
         "target": "fig04_dynamic_evolution.webp",
         "caption_en": "Figure 04 — Transient 3D pure-tube CL+MPL evolution snapshots captured during dynamic cold-start pore-network integration.",
         "caption_zh": "图 04 — 瞬态动态孔隙网络冷启动过程中多个时刻的三维纯管网演化云图。"
       },
       {
-        "source": "runs/viz/05_dynamic_mechanistic_curves.png",
+        "source": "docs/source/_static/05_dynamic_mechanistic_curves.png",
         "target": "fig05_dynamic_mechanistic.webp",
         "caption_en": "Figure 05 — Dynamic pore-network trajectories: water-phase inventories, supercooled-to-ice transition, effective O₂ transport decay, and conservation audit.",
         "caption_zh": "图 05 — 动态孔隙网络时序机理曲线：各相水存量、过冷水向冰相转变、有效 O₂ 传输衰减与全局水/氧守恒审计。"
@@ -36,7 +36,7 @@
   "script_download": "examples/07-dynamic-pnm/07-dynamic-pnm.py",
   "thumbnail_src": "examples/07-dynamic-pnm/fig04_dynamic_evolution.webp",
   "artifact_hashes": {
-    "fig04_dynamic_evolution.webp": "1d1dc44e0a0cec78",
+    "fig04_dynamic_evolution.webp": "e1093f819190be18",
     "fig05_dynamic_mechanistic.webp": "f6942c0e93a391e4"
   },
   "cells": {
@@ -53,7 +53,7 @@
           "height": 2293,
           "caption_en": "Figure 04 — Transient 3D pure-tube CL+MPL evolution snapshots captured during dynamic cold-start pore-network integration.",
           "caption_zh": "图 04 — 瞬态动态孔隙网络冷启动过程中多个时刻的三维纯管网演化云图。",
-          "source_rel": "runs/viz/04_dynamic_cl_mpl_evolution.png"
+          "source_rel": "docs/source/_static/04_dynamic_cl_mpl_evolution.png"
         },
         {
           "src": "examples/07-dynamic-pnm/fig05_dynamic_mechanistic.webp",
@@ -61,7 +61,7 @@
           "height": 684,
           "caption_en": "Figure 05 — Dynamic pore-network trajectories: water-phase inventories, supercooled-to-ice transition, effective O₂ transport decay, and conservation audit.",
           "caption_zh": "图 05 — 动态孔隙网络时序机理曲线：各相水存量、过冷水向冰相转变、有效 O₂ 传输衰减与全局水/氧守恒审计。",
-          "source_rel": "runs/viz/05_dynamic_mechanistic_curves.png"
+          "source_rel": "docs/source/_static/05_dynamic_mechanistic_curves.png"
         }
       ]
     }

@@ -19,13 +19,13 @@
     "math": true,
     "artifacts": [
       {
-        "source": "runs/viz/07_online_coupled_comparison.png",
+        "source": "docs/source/_static/07_online_coupled_comparison.png",
         "target": "fig07_online_comparison.webp",
         "caption_en": "Figure 07 — Four-way comparison of uncoupled macro, offline homogenized bridge, online explicit-event coupling, and online in-step Picard tight coupling.",
         "caption_zh": "图 07 — 纯宏观、离线均质化桥接、在线显式事件耦合与在线步内 Picard 紧耦合四级方案电压与结冰轨迹对比。"
       },
       {
-        "source": "runs/viz/08_online_coupled_micro_evolution.png",
+        "source": "docs/source/_static/08_online_coupled_micro_evolution.png",
         "target": "fig08_online_micro.webp",
         "caption_en": "Figure 08 — Synchronized 3D CL+MPL pore-network cloud-map snapshots at 0 s, 60 s, 75 s, and terminal shutdown captured inside the online two-way coupled run.",
         "caption_zh": "图 08 — 在线双向耦合过程中在 0 s、60 s、75 s 与终止时刻同步捕获的三维 CL+MPL 孔隙网络云图快照。"
@@ -34,9 +34,16 @@
     "csv_tables": [
       {
         "id": "online_metrics",
-        "source": "runs/viz/07_online_coupled_comparison_metrics.csv",
+        "source": "docs/source/_static/07_online_coupled_comparison_metrics.csv",
         "title_en": "Four-Level Coupling Comparison Metrics (07_online_coupled_comparison_metrics.csv)",
         "title_zh": "四级跨尺度耦合定量对比表（07_online_coupled_comparison_metrics.csv）",
+        "max_rows": 20
+      },
+      {
+        "id": "micro_snapshot_metrics",
+        "source": "docs/source/_static/08_online_coupled_micro_evolution_metrics.csv",
+        "title_en": "Synchronized 3D Microscale Snapshot Metrics (08_online_coupled_micro_evolution_metrics.csv)",
+        "title_zh": "在线耦合三维微观快照定量指标表（08_online_coupled_micro_evolution_metrics.csv）",
         "max_rows": 20
       }
     ]
@@ -45,9 +52,10 @@
   "script_download": "examples/09-offline-vs-online-bridge/09-offline-vs-online-bridge.py",
   "thumbnail_src": "examples/09-offline-vs-online-bridge/fig07_online_comparison.webp",
   "artifact_hashes": {
-    "fig07_online_comparison.webp": "1af99aa4484b80cb",
+    "fig07_online_comparison.webp": "8a4480e796e07d34",
     "fig08_online_micro.webp": "9adc2ff66f762c67",
-    "online_metrics": "46bd63e3a8ec0e96"
+    "online_metrics": "312fe4134c4ae4d0",
+    "micro_snapshot_metrics": "fe02a12929a39ff9"
   },
   "cells": {
     "c1": {
@@ -79,9 +87,9 @@
             "0.9744",
             "0",
             "0",
-            "1.71",
-            "1.860e-11",
-            "5.125e-12"
+            "1.672",
+            "2.076e-11",
+            "5.423e-13"
           ],
           [
             "Offline 1-way bridge (PCHIP)",
@@ -92,9 +100,9 @@
             "0.9743",
             "0",
             "0",
-            "2.261",
-            "1.809e-11",
-            "4.705e-12"
+            "2.079",
+            "2.461e-11",
+            "3.110e-12"
           ],
           [
             "Online explicit event-triggered",
@@ -105,28 +113,28 @@
             "0.974",
             "80",
             "0",
-            "3.508",
-            "2.326e-12",
-            "5.780e-12"
+            "3.319",
+            "9.945e-14",
+            "7.729e-12"
           ],
           [
             "Online in-step Picard tight",
             "88.55",
             "event:pore_blockage",
-            "0.671",
+            "0.6709",
             "0.5795",
             "0.9739",
-            "212",
-            "212",
-            "7.743",
-            "2.005e-13",
-            "5.508e-13"
+            "217",
+            "216",
+            "7.28",
+            "1.086e-11",
+            "2.724e-12"
           ]
         ],
         "truncated": false,
         "title_en": "Four-Level Coupling Comparison Metrics (07_online_coupled_comparison_metrics.csv)",
         "title_zh": "四级跨尺度耦合定量对比表（07_online_coupled_comparison_metrics.csv）",
-        "source_rel": "runs/viz/07_online_coupled_comparison_metrics.csv"
+        "source_rel": "docs/source/_static/07_online_coupled_comparison_metrics.csv"
       },
       "figures": [
         {
@@ -135,15 +143,111 @@
           "height": 1239,
           "caption_en": "Figure 07 — Four-way comparison of uncoupled macro, offline homogenized bridge, online explicit-event coupling, and online in-step Picard tight coupling.",
           "caption_zh": "图 07 — 纯宏观、离线均质化桥接、在线显式事件耦合与在线步内 Picard 紧耦合四级方案电压与结冰轨迹对比。",
-          "source_rel": "runs/viz/07_online_coupled_comparison.png"
-        },
+          "source_rel": "docs/source/_static/07_online_coupled_comparison.png"
+        }
+      ]
+    },
+    "c2": {
+      "id": "c2",
+      "index": 2,
+      "code": "# Synchronized 3D snapshots and source-data CSV exported by:\n#   .venv/bin/python examples/online_coupled_cold_start.py --out runs/viz\nprint(\"Captured 4 synchronized 3D CL+MPL pore-network snapshots (0.0 s, 60.18 s, 75.18 s, 88.55 s).\")",
+      "stdout": "Captured 4 synchronized 3D CL+MPL pore-network snapshots (0.0 s, 60.18 s, 75.18 s, 88.55 s).",
+      "table": {
+        "headers": [
+          "time_s",
+          "cl_ice_saturation",
+          "cl_volume_fraction_accessible",
+          "cl_volume_fraction_plugged",
+          "cl_volume_fraction_isolated",
+          "network_percolating_gas_fraction",
+          "active_pt_ratio",
+          "pt_loss_plugged",
+          "pt_loss_isolated",
+          "pt_activity_membrane_side",
+          "pt_activity_interface_side",
+          "cl_mean_o2_over_gdl",
+          "network_relative_diffusivity",
+          "network_relative_diffusivity_to_dry"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0.9984",
+            "0.02089",
+            "1"
+          ],
+          [
+            "60.18",
+            "0.4628",
+            "0.5298",
+            "0.4702",
+            "0",
+            "0.83",
+            "0.6142",
+            "0.3858",
+            "0",
+            "0.7456",
+            "0.4687",
+            "0.5277",
+            "0.008536",
+            "0.4085"
+          ],
+          [
+            "75.18",
+            "0.6602",
+            "0.3302",
+            "0.6689",
+            "8.156e-04",
+            "0.7597",
+            "0.4184",
+            "0.5802",
+            "0.001338",
+            "0.5731",
+            "0.2471",
+            "0.3241",
+            "0.002459",
+            "0.1177"
+          ],
+          [
+            "88.55",
+            "0.8459",
+            "0.1394",
+            "0.8573",
+            "0.003297",
+            "0.6961",
+            "0.2045",
+            "0.7898",
+            "0.005763",
+            "0.3223",
+            "0.07393",
+            "0.05967",
+            "7.498e-05",
+            "0.003589"
+          ]
+        ],
+        "truncated": false,
+        "title_en": "Synchronized 3D Microscale Snapshot Metrics (08_online_coupled_micro_evolution_metrics.csv)",
+        "title_zh": "在线耦合三维微观快照定量指标表（08_online_coupled_micro_evolution_metrics.csv）",
+        "source_rel": "docs/source/_static/08_online_coupled_micro_evolution_metrics.csv"
+      },
+      "figures": [
         {
           "src": "examples/09-offline-vs-online-bridge/fig08_online_micro.webp",
           "width": 1735,
           "height": 2293,
           "caption_en": "Figure 08 — Synchronized 3D CL+MPL pore-network cloud-map snapshots at 0 s, 60 s, 75 s, and terminal shutdown captured inside the online two-way coupled run.",
           "caption_zh": "图 08 — 在线双向耦合过程中在 0 s、60 s、75 s 与终止时刻同步捕获的三维 CL+MPL 孔隙网络云图快照。",
-          "source_rel": "runs/viz/08_online_coupled_micro_evolution.png"
+          "source_rel": "docs/source/_static/08_online_coupled_micro_evolution.png"
         }
       ]
     }

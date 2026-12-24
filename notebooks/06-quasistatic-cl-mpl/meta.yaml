@@ -18,7 +18,7 @@ weight: 60
 thumbnail: fig01_cl_mpl_cross_section.webp
 math: true
 artifacts:
-- source: runs/viz/01_cl_mpl_cross_section_evolution.png
+- source: docs/source/_static/01_cl_mpl_cross_section_evolution.png
   target: fig01_cl_mpl_cross_section.webp
   caption_en: Figure 01 — Through-plane CL+MPL pore-network cross-section evolution
     across invasion/freezing states showing pore accessibility (accessible / plugged
@@ -26,12 +26,12 @@ artifacts:
     activity.
   caption_zh: 图 01 — CL+MPL 复合孔隙网络不同结冰状态下的截面演化：孔隙连通态（可达 / 堵塞 / 孤立不可达）、O₂ 浓度、冰饱和度与
     Pt 活性位点衰减。
-- source: runs/viz/02_cl_mpl_3d_tubes.png
+- source: docs/source/_static/02_cl_mpl_3d_tubes.png
   target: fig02_cl_mpl_3d_tubes.webp
   caption_en: Figure 02 — Pure cylindrical-tube 3D PyVista rendering of the composite
     CL+MPL network (exported alongside ParaView .vtp meshes).
   caption_zh: 图 02 — 复合 CL+MPL 孔隙网络的纯圆柱管三维 PyVista 渲染效果（同时支持零依赖导出 ParaView .vtp 网格）。
-- source: runs/viz/03_mode_a_mechanistic_curves.png
+- source: docs/source/_static/03_mode_a_mechanistic_curves.png
   target: fig03_mode_a_mechanistic.webp
   caption_en: 'Figure 03 — Quasi-static mechanistic curves: effective through-plane
     O₂ diffusivity decay, percolation accessibility breakdown, and three-mechanism

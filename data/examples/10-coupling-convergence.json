@@ -19,13 +19,13 @@
     "math": true,
     "artifacts": [
       {
-        "source": "runs/viz/12_coupling_convergence.png",
+        "source": "docs/source/_static/12_coupling_convergence.png",
         "target": "fig12_coupling_convergence.webp",
         "caption_en": "Figure 12 — Coupling time-step convergence and computational cost-accuracy Pareto frontier comparing explicit_event and picard_tight modes.",
         "caption_zh": "图 12 — 显式事件耦合与 Picard 紧耦合的时间步长收敛性及计算耗时-精度权衡曲线。"
       },
       {
-        "source": "runs/viz/13_offline_vs_online_divergence.png",
+        "source": "docs/source/_static/13_offline_vs_online_divergence.png",
         "target": "fig13_offline_online_divergence.webp",
         "caption_en": "Figure 13 — Regime map illustrating where path-independent offline homogenized lookup tables depart from path-dependent online two-way coupling.",
         "caption_zh": "图 13 — 路径无关的离线均质化查表闭合与路径依赖在线双向耦合产生显著偏离的工况与物理机制分析。"
@@ -34,14 +34,14 @@
     "csv_tables": [
       {
         "id": "conv_metrics",
-        "source": "runs/viz/12_coupling_convergence_metrics.csv",
+        "source": "docs/source/_static/12_coupling_convergence_metrics.csv",
         "title_en": "Coupling Time-Step Convergence Table (12_coupling_convergence_metrics.csv)",
         "title_zh": "耦合步长收敛性指标表（12_coupling_convergence_metrics.csv）",
         "max_rows": 20
       },
       {
         "id": "div_metrics",
-        "source": "runs/viz/13_offline_vs_online_divergence_metrics.csv",
+        "source": "docs/source/_static/13_offline_vs_online_divergence_metrics.csv",
         "title_en": "Offline vs Online Divergence Metrics (13_offline_vs_online_divergence_metrics.csv)",
         "title_zh": "离线与在线耦合偏离指标表（13_offline_vs_online_divergence_metrics.csv）",
         "max_rows": 20
@@ -52,10 +52,10 @@
   "script_download": "examples/10-coupling-convergence/10-coupling-convergence.py",
   "thumbnail_src": "examples/10-coupling-convergence/fig13_offline_online_divergence.webp",
   "artifact_hashes": {
-    "fig12_coupling_convergence.webp": "ab77e4c1119a035a",
-    "fig13_offline_online_divergence.webp": "82ec518e41580b04",
-    "conv_metrics": "b237404b4fcc31af",
-    "div_metrics": "11b2cd79cf81b3ea"
+    "fig12_coupling_convergence.webp": "1a00388e9e662be6",
+    "fig13_offline_online_divergence.webp": "7448030ac36e0af1",
+    "conv_metrics": "f3df15e450ed181d",
+    "div_metrics": "6d4344c844374da4"
   },
   "cells": {
     "c1": {
@@ -71,7 +71,9 @@
           "rmse_mv",
           "stop_s",
           "pnm_calls",
-          "wall_s"
+          "wall_s",
+          "metric",
+          "value"
         ],
         "rows": [
           [
@@ -81,7 +83,9 @@
             "1.772",
             "88.91",
             "157",
-            "4.565"
+            "4.843",
+            "",
+            ""
           ],
           [
             "dt_convergence",
@@ -90,7 +94,9 @@
             "0.1118",
             "88.98",
             "374",
-            "9.03"
+            "9.434",
+            "",
+            ""
           ],
           [
             "dt_convergence",
@@ -99,7 +105,9 @@
             "2.73",
             "88.85",
             "81",
-            "2.82"
+            "2.936",
+            "",
+            ""
           ],
           [
             "dt_convergence",
@@ -108,7 +116,9 @@
             "0.2853",
             "89.01",
             "203",
-            "5.488"
+            "5.675",
+            "",
+            ""
           ],
           [
             "dt_convergence",
@@ -117,7 +127,9 @@
             "2.717",
             "88.69",
             "46",
-            "1.974"
+            "2.017",
+            "",
+            ""
           ],
           [
             "dt_convergence",
@@ -126,25 +138,31 @@
             "0.3838",
             "89.05",
             "136",
-            "4.329"
+            "4.872",
+            "",
+            ""
           ],
           [
             "dt_convergence",
             "explicit_event",
             "4",
-            "2.909",
-            "88.6",
-            "34",
-            "1.627"
+            "2.89",
+            "88.58",
+            "35",
+            "1.812",
+            "",
+            ""
           ],
           [
             "dt_convergence",
             "picard_tight",
             "4",
-            "0.3236",
-            "89.12",
-            "91",
-            "3.19"
+            "0.3519",
+            "89.11",
+            "102",
+            "3.692",
+            "",
+            ""
           ],
           [
             "pareto_explicit",
@@ -153,7 +171,9 @@
             "2.73",
             "88.85",
             "81",
-            "2.903"
+            "2.953",
+            "",
+            ""
           ],
           [
             "pareto_explicit",
@@ -162,7 +182,9 @@
             "3.025",
             "88.76",
             "51",
-            "2.296"
+            "2.252",
+            "",
+            ""
           ],
           [
             "pareto_explicit",
@@ -171,7 +193,9 @@
             "4.402",
             "88.5",
             "29",
-            "1.988"
+            "1.941",
+            "",
+            ""
           ],
           [
             "pareto_explicit",
@@ -180,13 +204,103 @@
             "6.501",
             "87.9",
             "16",
-            "1.809"
+            "1.747",
+            "",
+            ""
+          ],
+          [
+            "reference",
+            "picard_tight",
+            "0.25",
+            "0",
+            "88.96",
+            "708",
+            "15.49",
+            "",
+            ""
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "picard_max_iters",
+            "4"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "picard_mean_iters",
+            "1.986"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "picard_backoffs",
+            "0"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "steps_with_0_iters",
+            "0"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "steps_with_1_iters",
+            "47"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "first_time_with_1_iters",
+            "0.5"
+          ],
+          [
+            "picard_effort",
+            "picard_tight",
+            "0.25",
+            "",
+            "",
+            "",
+            "",
+            "last_time_with_1_iters",
+            "87.25"
           ]
         ],
-        "truncated": false,
+        "truncated": true,
         "title_en": "Coupling Time-Step Convergence Table (12_coupling_convergence_metrics.csv)",
         "title_zh": "耦合步长收敛性指标表（12_coupling_convergence_metrics.csv）",
-        "source_rel": "runs/viz/12_coupling_convergence_metrics.csv"
+        "source_rel": "docs/source/_static/12_coupling_convergence_metrics.csv"
       },
       "figures": [
         {
@@ -195,7 +309,7 @@
           "height": 1239,
           "caption_en": "Figure 12 — Coupling time-step convergence and computational cost-accuracy Pareto frontier comparing explicit_event and picard_tight modes.",
           "caption_zh": "图 12 — 显式事件耦合与 Picard 紧耦合的时间步长收敛性及计算耗时-精度权衡曲线。",
-          "source_rel": "runs/viz/12_coupling_convergence.png"
+          "source_rel": "docs/source/_static/12_coupling_convergence.png"
         }
       ]
     },
@@ -215,7 +329,9 @@
           "voltage_rmse_mv",
           "max_voltage_diff_mv",
           "max_ccl_ice_gradient",
-          "mode_flip"
+          "mode_flip",
+          "t_uncoupled_s",
+          "status_uncoupled"
         ],
         "rows": [
           [
@@ -228,7 +344,9 @@
             "7.87",
             "53.35",
             "0.1367",
-            "False"
+            "False",
+            "49.16",
+            "event:voltage_cutoff"
           ],
           [
             "step_005_025_z4",
@@ -240,7 +358,9 @@
             "10.72",
             "112.4",
             "0.0301",
-            "True"
+            "True",
+            "",
+            ""
           ],
           [
             "const_010_z6",
@@ -252,7 +372,9 @@
             "15.55",
             "112.3",
             "0.5217",
-            "False"
+            "False",
+            "",
+            ""
           ],
           [
             "step_005_025_z6",
@@ -264,7 +386,9 @@
             "14.53",
             "42.43",
             "0.0279",
-            "False"
+            "False",
+            "",
+            ""
           ],
           [
             "thermal_m8c_z6",
@@ -276,7 +400,9 @@
             "30.77",
             "268.4",
             "0.5825",
-            "True"
+            "True",
+            "",
+            ""
           ],
           [
             "ramp_005_035_z6",
@@ -288,13 +414,15 @@
             "12.73",
             "47.37",
             "0.1339",
-            "False"
+            "False",
+            "",
+            ""
           ]
         ],
         "truncated": false,
         "title_en": "Offline vs Online Divergence Metrics (13_offline_vs_online_divergence_metrics.csv)",
         "title_zh": "离线与在线耦合偏离指标表（13_offline_vs_online_divergence_metrics.csv）",
-        "source_rel": "runs/viz/13_offline_vs_online_divergence_metrics.csv"
+        "source_rel": "docs/source/_static/13_offline_vs_online_divergence_metrics.csv"
       },
       "figures": [
         {
@@ -303,7 +431,7 @@
           "height": 1299,
           "caption_en": "Figure 13 — Regime map illustrating where path-independent offline homogenized lookup tables depart from path-dependent online two-way coupling.",
           "caption_zh": "图 13 — 路径无关的离线均质化查表闭合与路径依赖在线双向耦合产生显著偏离的工况与物理机制分析。",
-          "source_rel": "runs/viz/13_offline_vs_online_divergence.png"
+          "source_rel": "docs/source/_static/13_offline_vs_online_divergence.png"
         }
       ]
     }

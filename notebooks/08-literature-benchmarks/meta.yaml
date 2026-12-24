@@ -18,7 +18,7 @@ weight: 80
 thumbnail: fig06_huo_tajiri.webp
 math: true
 artifacts:
-- source: runs/viz/06_macro_huo_tajiri_comparison.png
+- source: docs/source/_static/06_macro_huo_tajiri_comparison.png
   target: fig06_huo_tajiri.webp
   caption_en: Figure 06 — Voltage trajectories of direct-prediction and calibrated
     presets versus digitized Huo (2019) Fig. 4a/5a and Tajiri (2007) Fig. 9 cold-start
@@ -26,7 +26,7 @@ artifacts:
   caption_zh: 图 06 — 直接预测与标定预设相对数字化 Huo (2019) 图 4a/5a 与 Tajiri (2007) 图 9 冷启动电压曲线的对比。
 csv_tables:
 - id: rmse_metrics
-  source: runs/viz/06_macro_huo_tajiri_comparison_metrics.csv
-  title_en: Benchmark RMSE & Shutdown-Time Metrics (runs/viz/06_macro_huo_tajiri_comparison_metrics.csv)
+  source: docs/source/_static/06_macro_huo_tajiri_comparison_metrics.csv
+  title_en: Benchmark RMSE & Shutdown-Time Metrics (06_macro_huo_tajiri_comparison_metrics.csv)
   title_zh: 文献基准 RMSE 与停机时间对比指标表（06_macro_huo_tajiri_comparison_metrics.csv）
   max_rows: 20

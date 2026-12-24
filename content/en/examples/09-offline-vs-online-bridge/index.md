@@ -27,3 +27,9 @@ params:
 ## 1. Run Four-Level Coupling Comparison
 
 {{< nb-cell case="09-offline-vs-online-bridge" cell="c1" >}}
+
+## 2. Synchronized 3D Microscale Snapshots & Percolation Metrics
+
+During the online Picard coupled cold start, the live 3D CL+MPL pore network is sampled at `t = 0.0 s`, `60.18 s`, `75.18 s`, and terminal shutdown (`88.55 s`), tracking accessible/plugged/isolated pore volume fractions, active Pt ratio, membrane-side vs interface-side deactivation asymmetry, and relative diffusivity.
+
+{{< nb-cell case="09-offline-vs-online-bridge" cell="c2" >}}

@@ -15,3 +15,8 @@ from pemfrost.bridge import (
 #   .venv/bin/python examples/bridge_micro_to_macro.py
 #   .venv/bin/python examples/online_coupled_cold_start.py --out runs/viz
 print("Compared: uncoupled macro | offline bridge | online explicit_event | online picard_tight")
+
+# %% Cell 4
+# Synchronized 3D snapshots and source-data CSV exported by:
+#   .venv/bin/python examples/online_coupled_cold_start.py --out runs/viz
+print("Captured 4 synchronized 3D CL+MPL pore-network snapshots (0.0 s, 60.18 s, 75.18 s, 88.55 s).")
