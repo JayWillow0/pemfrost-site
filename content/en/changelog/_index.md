@@ -1,5 +1,6 @@
 ---
 title: Changelog
+layout: wide
 weight: 50
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: References & Citation
 linkTitle: References
+layout: wide
 weight: 40
 ---
 

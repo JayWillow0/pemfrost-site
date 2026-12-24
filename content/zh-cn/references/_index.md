@@ -1,6 +1,7 @@
 ---
 title: 参考文献与引用
 linkTitle: 参考文献
+layout: wide
 weight: 40
 ---
 

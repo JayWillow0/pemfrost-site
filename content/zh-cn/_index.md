@@ -1,6 +1,7 @@
 ---
 title: pemfrost
 layout: wide
+hideTitle: true
 ---
 
 <div class="pf-hero">

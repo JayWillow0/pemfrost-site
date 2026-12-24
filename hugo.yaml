@@ -121,14 +121,14 @@ params:
       dark: images/logo-dark.svg
       width: 26
       height: 26
-    width: wide
+    width: normal
 
   theme:
     default: system
     displayToggle: true
 
   page:
-    width: wide
+    width: normal
 
   math:
     engine: katex
@@ -155,4 +155,4 @@ params:
     enable: true
     displayCopyright: true
     displayPoweredBy: false
-    width: wide
+    width: normal

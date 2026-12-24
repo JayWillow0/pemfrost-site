@@ -34,6 +34,42 @@
   --pf-out-accent: #58a6ff;
 }
 
+/* --- Global Centered Container & Symmetric Horizontal Breathing Room --- */
+.hextra-max-page-width,
+.hextra-max-navbar-width,
+.hextra-max-footer-width {
+  max-width: min(78rem, 100%) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.hextra-max-page-width {
+  padding-left: clamp(1rem, 3vw, 2.5rem);
+  padding-right: clamp(1rem, 3vw, 2.5rem);
+}
+
+.pf-wide-shell {
+  width: 100%;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4.5vw, 3.25rem);
+  padding-right: clamp(1.25rem, 4.5vw, 3.25rem);
+}
+
+.pf-wide-main {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center docs/example main content cleanly without hugging the left edge */
+article > main#content.hextra-max-content-width {
+  max-width: 58rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 /* --- Scientific Hero & Architecture Block --- */
 .pf-hero {
   position: relative;
@@ -152,29 +188,38 @@
 }
 
 .pf-arch-figure {
-  margin: 1.75rem 0 2.25rem;
-  padding: 1rem;
+  max-width: 760px;
+  margin: 1.75rem auto 2.5rem;
+  padding: 1rem 1.25rem;
   border: 1px solid var(--pf-border);
   border-radius: 0.85rem;
   background: #ffffff;
   text-align: center;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
 }
 
 .dark .pf-arch-figure {
   background: #0f172a;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 .pf-arch-figure img {
+  display: block;
   max-width: 100%;
+  max-height: 420px;
+  width: auto;
   height: auto;
   border-radius: 0.45rem;
   margin: 0 auto;
+  cursor: zoom-in;
 }
 
 .pf-arch-figure figcaption {
-  margin-top: 0.75rem;
-  font-size: 0.86rem;
+  margin-top: 0.8rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
   color: var(--pf-muted);
+  text-align: left;
 }
 
 /* --- 3-Column Feature Pillars --- */
