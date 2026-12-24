@@ -1,0 +1,30 @@
+{{- $presets := hugo.Data.generated.presets -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+<div class="pf-nb-table-wrap">
+  <table class="pf-nb-table">
+    <thead>
+      <tr>
+        <th>{{ if $isZh }}预设名称{{ else }}Preset{{ end }}</th>
+        <th>{{ if $isZh }}尺度{{ else }}Scale{{ end }}</th>
+        <th>{{ if $isZh }}类型{{ else }}Type{{ end }}</th>
+        <th>{{ if $isZh }}说明{{ else }}Description{{ end }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{- range $presets -}}
+      <tr>
+        <td><code>{{ .name }}</code></td>
+        <td><span class="pf-badge">{{ .tag }}</span></td>
+        <td>
+          {{- if .is_calibrated -}}
+            <span class="pf-badge pf-badge-mode">{{ if $isZh }}标定 ({{ len .calibration_dof }} DOF){{ else }}Calibrated ({{ len .calibration_dof }} DOF){{ end }}</span>
+          {{- else -}}
+            <span class="pf-badge pf-badge-level">{{ if $isZh }}直接预测{{ else }}Direct{{ end }}</span>
+          {{- end -}}
+        </td>
+        <td style="white-space:normal;min-width:18rem;">{{ .description }}</td>
+      </tr>
+      {{- end -}}
+    </tbody>
+  </table>
+</div>

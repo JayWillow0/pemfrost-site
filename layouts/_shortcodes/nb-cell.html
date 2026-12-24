@@ -1,0 +1,54 @@
+{{- $case := .Get "case" -}}
+{{- $cellId := .Get "cell" -}}
+{{- $data := index hugo.Data.examples $case -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+{{- if and $data (index $data.cells $cellId) -}}
+{{- $cell := index $data.cells $cellId -}}
+{{- $domId := printf "nb-%s-%s" $case $cellId -}}
+<div class="pf-nb-cell" id="{{ $domId }}">
+  <div class="pf-nb-in-header">
+    <span><span class="pf-nb-prompt-in">In [{{ $cell.index }}]:</span> Python</span>
+    <button type="button" class="pf-nb-copy-btn" data-copy-target="{{ $domId }}-raw" onclick="(function(btn){var t=document.getElementById(btn.getAttribute('data-copy-target'));if(!t)return;navigator.clipboard.writeText(t.textContent).then(function(){var old=btn.textContent;btn.textContent='{{ if $isZh }}已复制{{ else }}Copied{{ end }}';setTimeout(function(){btn.textContent=old;},1400);});})(this)">{{ if $isZh }}复制{{ else }}Copy{{ end }}</button>
+  </div>
+  <div class="pf-nb-code-wrap">
+    {{- highlight $cell.code "python" "linenos=false" -}}
+    <textarea id="{{ $domId }}-raw" hidden>{{ $cell.code }}</textarea>
+  </div>
+  {{- $hasOut := or (ne $cell.stdout "") $cell.table (gt (len $cell.figures) 0) -}}
+  {{- if $hasOut -}}
+  <div class="pf-nb-output">
+    <span class="pf-nb-out-label">Out [{{ $cell.index }}]:</span>
+    {{- if ne $cell.stdout "" -}}
+    <pre class="pf-nb-stdout"><code>{{ $cell.stdout }}</code></pre>
+    {{- end -}}
+    {{- with $cell.table -}}
+    <div class="pf-nb-table-wrap">
+      <div class="pf-nb-table-title">{{ if $isZh }}{{ .title_zh }}{{ else }}{{ .title_en }}{{ end }}</div>
+      <table class="pf-nb-table">
+        <thead>
+          <tr>
+            {{- range .headers -}}<th>{{ . }}</th>{{- end -}}
+          </tr>
+        </thead>
+        <tbody>
+          {{- range .rows -}}
+          <tr>
+            {{- range . -}}<td>{{ . }}</td>{{- end -}}
+          </tr>
+          {{- end -}}
+        </tbody>
+      </table>
+    </div>
+    {{- end -}}
+    {{- range $cell.figures -}}
+    <figure class="pf-nb-figure">
+      <img src="{{ .src | relURL }}" alt="{{ if $isZh }}{{ .caption_zh }}{{ else }}{{ .caption_en }}{{ end }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" />
+      <figcaption>{{ if $isZh }}{{ .caption_zh }}{{ else }}{{ .caption_en }}{{ end }}</figcaption>
+    </figure>
+    {{- end -}}
+  </div>
+  {{- end -}}
+</div>
+{{- else -}}
+<p><em>Missing cell <code>{{ $cellId }}</code> in example <code>{{ $case }}</code>.</em></p>
+{{- end -}}

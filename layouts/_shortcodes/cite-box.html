@@ -1,0 +1,11 @@
+{{- $cite := hugo.Data.generated.citation -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+{{- if $cite -}}
+<div class="pf-cite-box">
+  <div class="pf-cite-head">
+    <span>BibTeX (<code>CITATION.cff</code> · v{{ $cite.version }})</span>
+    <button type="button" class="pf-nb-copy-btn" onclick="(function(btn){var t=document.getElementById('pf-cite-bibtex-raw');if(!t)return;navigator.clipboard.writeText(t.textContent).then(function(){var old=btn.textContent;btn.textContent='{{ if $isZh }}已复制{{ else }}Copied{{ end }}';setTimeout(function(){btn.textContent=old;},1400);});})(this)">{{ if $isZh }}复制 BibTeX{{ else }}Copy BibTeX{{ end }}</button>
+  </div>
+  <pre class="pf-cite-pre"><code id="pf-cite-bibtex-raw">{{ $cite.bibtex }}</code></pre>
+</div>
+{{- end -}}

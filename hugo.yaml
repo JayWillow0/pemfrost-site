@@ -1,0 +1,158 @@
+baseURL: "https://jaywillow0.github.io/pemfrost-site/"
+title: "pemfrost"
+theme: hextra
+
+enableRobotsTXT: true
+enableGitInfo: false
+hasCJKLanguage: true
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
+
+outputs:
+  home: [html]
+  page: [html]
+  section: [html, rss]
+
+markup:
+  highlight:
+    noClasses: false
+    style: github
+    lineNos: false
+    codeFences: true
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ['\[', '\]']
+            - ['$$', '$$']
+          inline:
+            - ['\(', '\)']
+            - ['$', '$']
+
+languages:
+  en:
+    label: English
+    locale: en-US
+    weight: 1
+    contentDir: content/en
+    title: pemfrost
+    params:
+      description: "Open-source, extensible Python framework for sub-zero PEM fuel cell cold-start modeling (1D MEA DAE + 3D T2 pore-network microscale)."
+      banner:
+        key: "alpha-preview-en"
+        message: "<strong>Alpha Preview (0.1.0.dev0)</strong> — Private pre-release ahead of open-source launch."
+    menu:
+      main:
+        - name: Docs
+          pageRef: /docs
+          weight: 10
+        - name: Examples
+          pageRef: /examples
+          weight: 20
+        - name: API ↗
+          url: /api/
+          weight: 30
+        - name: References
+          pageRef: /references
+          weight: 40
+        - name: Changelog
+          pageRef: /changelog
+          weight: 50
+        - name: Search
+          weight: 60
+          params:
+            type: search
+        - name: GitHub
+          url: "https://github.com/JayWillow0/pemfrost"
+          weight: 70
+          params:
+            icon: github
+
+  zh-cn:
+    label: 简体中文
+    locale: zh-CN
+    weight: 2
+    contentDir: content/zh-cn
+    title: pemfrost
+    params:
+      description: "面向质子交换膜燃料电池（PEMFC）零下冷启动模拟的开源可扩展 Python 多尺度仿真框架（1D 宏观 DAE + 3D 孔隙网络微观模型）。"
+      banner:
+        key: "alpha-preview-zh"
+        message: "<strong>Alpha 预览版（0.1.0.dev0）</strong> — 源码仓库当前处于开源发布前的私仓预览阶段。"
+    menu:
+      main:
+        - name: 文档
+          pageRef: /docs
+          weight: 10
+        - name: 案例库
+          pageRef: /examples
+          weight: 20
+        - name: API (EN) ↗
+          url: /api/
+          weight: 30
+        - name: 参考文献
+          pageRef: /references
+          weight: 40
+        - name: 更新日志
+          pageRef: /changelog
+          weight: 50
+        - name: 搜索
+          weight: 60
+          params:
+            type: search
+        - name: GitHub
+          url: "https://github.com/JayWillow0/pemfrost"
+          weight: 70
+          params:
+            icon: github
+
+params:
+  externalLinkDecoration: true
+
+  navbar:
+    displayTitle: true
+    displayLogo: true
+    logo:
+      path: images/logo.svg
+      dark: images/logo-dark.svg
+      width: 26
+      height: 26
+    width: wide
+
+  theme:
+    default: system
+    displayToggle: true
+
+  page:
+    width: wide
+
+  math:
+    engine: katex
+    katex:
+      base: "/pemfrost-site/katex"
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+      js: "lib/flexsearch/flexsearch.bundle.min.js"
+
+  highlight:
+    copy:
+      enable: true
+      display: always
+
+  imageZoom:
+    enable: true
+
+  footer:
+    enable: true
+    displayCopyright: true
+    displayPoweredBy: false
+    width: wide

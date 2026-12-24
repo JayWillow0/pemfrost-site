@@ -1,0 +1,36 @@
+{{- $catalog := hugo.Data.generated.examples_catalog -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+{{- $levels := slice
+  (dict "code" "L1" "en" "Level 1 · Quickstart & Core Workflow" "zh" "Level 1 · 入门与核心工作流")
+  (dict "code" "L2" "en" "Level 2 · Custom Physics & Conservation" "zh" "Level 2 · 自定义本构方程与守恒审计")
+  (dict "code" "L3" "en" "Level 3 · 3D Microscale Pore-Network Modeling" "zh" "Level 3 · 三维微观孔隙网络建模")
+  (dict "code" "L4" "en" "Level 4 · Multiscale Coupling & Literature Benchmarks" "zh" "Level 4 · 跨尺度耦合与文献基准验证")
+  (dict "code" "L5" "en" "Level 5 · Verification, Ablation & Microstructure Design" "zh" "Level 5 · 数值验证、消融分析与微结构设计")
+-}}
+{{- range $lvl := $levels -}}
+  {{- $items := where $catalog "level" $lvl.code -}}
+  {{- if gt (len $items) 0 -}}
+  <section class="pf-gallery-section">
+    <h2>{{ if $isZh }}{{ $lvl.zh }}{{ else }}{{ $lvl.en }}{{ end }}</h2>
+    <div class="pf-gallery-grid">
+      {{- range $items -}}
+      {{- $href := printf "examples/%s/" .slug | relLangURL -}}
+      <a class="pf-gallery-card" href="{{ $href }}">
+        <div class="pf-gallery-thumb">
+          <img src="{{ .thumbnail_src | relURL }}" alt="{{ if $isZh }}{{ .title_zh }}{{ else }}{{ .title_en }}{{ end }}" loading="lazy" />
+        </div>
+        <div class="pf-gallery-body">
+          <h3 class="pf-gallery-title">{{ if $isZh }}{{ .title_zh }}{{ else }}{{ .title_en }}{{ end }}</h3>
+          <p class="pf-gallery-desc">{{ if $isZh }}{{ .summary_zh }}{{ else }}{{ .summary_en }}{{ end }}</p>
+          <div class="pf-gallery-foot">
+            <span class="pf-badge pf-badge-level">{{ if $isZh }}{{ .level_label_zh }}{{ else }}{{ .level_label_en }}{{ end }}</span>
+            <span class="pf-badge">{{ .extra }}</span>
+            <span class="pf-badge">{{ .runtime }}</span>
+          </div>
+        </div>
+      </a>
+      {{- end -}}
+    </div>
+  </section>
+  {{- end -}}
+{{- end -}}

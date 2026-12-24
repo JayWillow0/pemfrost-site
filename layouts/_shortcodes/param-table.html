@@ -1,0 +1,29 @@
+{{- $params := hugo.Data.generated.params -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+<input type="search" class="pf-filter-input" placeholder="{{ if $isZh }}按参数键名、单位或文献来源筛选（共 {{ len $params }} 项）...{{ else }}Filter by parameter key, unit, or source ({{ len $params }} entries)...{{ end }}" oninput="(function(inp){var q=inp.value.toLowerCase();var rows=document.querySelectorAll('#pf-param-table tbody tr');rows.forEach(function(r){r.style.display=r.textContent.toLowerCase().indexOf(q)>=0?'':'none';});})(this)" />
+<div class="pf-nb-table-wrap">
+  <table class="pf-nb-table" id="pf-param-table">
+    <thead>
+      <tr>
+        <th>{{ if $isZh }}参数键 (SI Key){{ else }}Key{{ end }}</th>
+        <th>{{ if $isZh }}单位{{ else }}Unit{{ end }}</th>
+        <th>{{ if $isZh }}默认值{{ else }}Default{{ end }}</th>
+        <th>{{ if $isZh }}允许范围{{ else }}Bounds{{ end }}</th>
+        <th>{{ if $isZh }}来源{{ else }}Source{{ end }}</th>
+        <th>{{ if $isZh }}说明{{ else }}Description{{ end }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{- range $params -}}
+      <tr>
+        <td><code>{{ .key }}</code></td>
+        <td><code>{{ .unit }}</code></td>
+        <td><code>{{ .default }}</code></td>
+        <td>{{ .bounds }}</td>
+        <td>{{ .source }}</td>
+        <td style="white-space:normal;min-width:16rem;">{{ .description }}</td>
+      </tr>
+      {{- end -}}
+    </tbody>
+  </table>
+</div>

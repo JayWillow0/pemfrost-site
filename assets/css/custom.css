@@ -1,0 +1,653 @@
+/* ============================================================================
+   pemfrost Scientific Portal Design Tokens & Jupyter Notebook Cell System
+   ============================================================================ */
+
+:root {
+  --pf-primary: #0b5cab;
+  --pf-primary-soft: rgba(11, 92, 171, 0.08);
+  --pf-teal: #0f766e;
+  --pf-teal-soft: rgba(15, 118, 110, 0.1);
+  --pf-border: #dbe3ec;
+  --pf-surface: #f8fafc;
+  --pf-surface-alt: #f1f5f9;
+  --pf-ink: #0f172a;
+  --pf-muted: #475569;
+  --pf-code-border: #cbd5e1;
+  --pf-out-bg: #f8fafc;
+  --pf-out-accent: #0b5cab;
+  --primary-hue: 210deg;
+  --primary-saturation: 88%;
+}
+
+.dark {
+  --pf-primary: #58a6ff;
+  --pf-primary-soft: rgba(88, 166, 255, 0.12);
+  --pf-teal: #2dd4bf;
+  --pf-teal-soft: rgba(45, 212, 191, 0.12);
+  --pf-border: #263244;
+  --pf-surface: #0f172a;
+  --pf-surface-alt: #162033;
+  --pf-ink: #e2e8f0;
+  --pf-muted: #94a3b8;
+  --pf-code-border: #334155;
+  --pf-out-bg: #0c1322;
+  --pf-out-accent: #58a6ff;
+}
+
+/* --- Scientific Hero & Architecture Block --- */
+.pf-hero {
+  position: relative;
+  border: 1px solid var(--pf-border);
+  border-radius: 1rem;
+  padding: 2.5rem 2.25rem;
+  margin: 1rem 0 2rem;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.14), transparent 42%),
+    radial-gradient(circle at 10% 90%, rgba(15, 118, 110, 0.1), transparent 40%),
+    var(--pf-surface);
+}
+
+.pf-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  color: var(--pf-primary);
+  background: var(--pf-primary-soft);
+  border: 1px solid var(--pf-border);
+  margin-bottom: 1rem;
+}
+
+.pf-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 0.85rem;
+}
+
+.pf-hero-lead {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--pf-muted);
+  max-width: 50rem;
+  margin: 0 0 1.5rem;
+}
+
+.pf-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.pf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.2rem;
+  border-radius: 0.55rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.pf-btn-primary {
+  background: var(--pf-primary);
+  color: #ffffff !important;
+  border: 1px solid transparent;
+}
+
+.dark .pf-btn-primary {
+  color: #081220 !important;
+}
+
+.pf-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(11, 92, 171, 0.22);
+}
+
+.pf-btn-secondary {
+  background: transparent;
+  color: var(--pf-ink) !important;
+  border: 1px solid var(--pf-border);
+}
+
+.pf-btn-secondary:hover {
+  border-color: var(--pf-primary);
+  color: var(--pf-primary) !important;
+}
+
+.pf-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--pf-border);
+}
+
+.pf-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.pf-stat-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--pf-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-stat-label {
+  font-size: 0.8rem;
+  color: var(--pf-muted);
+}
+
+.pf-arch-figure {
+  margin: 1.75rem 0 2.25rem;
+  padding: 1rem;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.85rem;
+  background: #ffffff;
+  text-align: center;
+}
+
+.dark .pf-arch-figure {
+  background: #0f172a;
+}
+
+.pf-arch-figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.45rem;
+  margin: 0 auto;
+}
+
+.pf-arch-figure figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.86rem;
+  color: var(--pf-muted);
+}
+
+/* --- 3-Column Feature Pillars --- */
+.pf-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.pf-pillar {
+  border: 1px solid var(--pf-border);
+  border-radius: 0.8rem;
+  padding: 1.25rem 1.3rem;
+  background: var(--pf-surface);
+}
+
+.pf-pillar-kicker {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--pf-teal);
+  margin-bottom: 0.35rem;
+}
+
+.pf-pillar h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.pf-pillar p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--pf-muted);
+  margin: 0;
+}
+
+/* --- Jupyter Notebook Metadata Bar --- */
+.pf-nb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  margin: 1rem 0 1.65rem;
+  border: 1px solid var(--pf-border);
+  border-left: 4px solid var(--pf-primary);
+  border-radius: 0.65rem;
+  background: var(--pf-surface);
+  font-size: 0.84rem;
+}
+
+.pf-nb-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pf-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.55rem;
+  border-radius: 0.38rem;
+  font-weight: 600;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  border: 1px solid var(--pf-border);
+  background: var(--pf-surface-alt);
+  color: var(--pf-ink);
+}
+
+.pf-badge-level {
+  background: var(--pf-primary-soft);
+  color: var(--pf-primary);
+  border-color: transparent;
+}
+
+.pf-badge-mode {
+  background: var(--pf-teal-soft);
+  color: var(--pf-teal);
+  border-color: transparent;
+}
+
+.pf-nb-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.pf-nb-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid var(--pf-border);
+  background: transparent;
+  color: var(--pf-primary) !important;
+  text-decoration: none !important;
+}
+
+.pf-nb-dl-btn:hover {
+  background: var(--pf-primary-soft);
+  border-color: var(--pf-primary);
+}
+
+/* --- Jupyter Notebook In/Out Cells --- */
+.pf-nb-cell {
+  margin: 1.35rem 0 1.75rem;
+  border: 1px solid var(--pf-code-border);
+  border-radius: 0.7rem;
+  overflow: hidden;
+  background: var(--pf-surface);
+}
+
+.pf-nb-in-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.38rem 0.85rem;
+  background: var(--pf-surface-alt);
+  border-bottom: 1px solid var(--pf-code-border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+  color: var(--pf-muted);
+}
+
+.pf-nb-prompt-in {
+  font-weight: 700;
+  color: var(--pf-primary);
+}
+
+.pf-nb-copy-btn {
+  cursor: pointer;
+  border: 1px solid var(--pf-border);
+  background: transparent;
+  color: var(--pf-muted);
+  border-radius: 0.35rem;
+  padding: 0.14rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.pf-nb-copy-btn:hover {
+  color: var(--pf-primary);
+  border-color: var(--pf-primary);
+}
+
+.pf-nb-code-wrap .highlight,
+.pf-nb-code-wrap pre {
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+}
+
+.pf-nb-code-wrap pre {
+  padding: 0.9rem 1rem !important;
+  font-size: 0.84rem !important;
+  line-height: 1.55 !important;
+  overflow-x: auto;
+}
+
+.pf-nb-output {
+  border-top: 1px solid var(--pf-code-border);
+  border-left: 3px solid var(--pf-out-accent);
+  background: var(--pf-out-bg);
+  padding: 0.85rem 1rem;
+}
+
+.pf-nb-out-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--pf-teal);
+  margin-bottom: 0.45rem;
+  display: block;
+}
+
+.pf-nb-stdout {
+  margin: 0 0 0.75rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.45rem;
+  background: var(--pf-surface-alt);
+  border: 1px solid var(--pf-border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  white-space: pre;
+  color: var(--pf-ink);
+}
+
+.pf-nb-stdout code,
+.pf-cite-pre code {
+  display: block;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: inherit !important;
+}
+
+.pf-nb-stdout:last-child {
+  margin-bottom: 0;
+}
+
+.pf-nb-table-wrap {
+  margin: 0.5rem 0 0.85rem;
+  overflow-x: auto;
+}
+
+.pf-nb-table-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--pf-muted);
+  margin-bottom: 0.35rem;
+}
+
+.pf-nb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-nb-table th,
+.pf-nb-table td {
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--pf-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.pf-nb-table th {
+  white-space: nowrap;
+}
+
+.pf-nb-table thead th {
+  border-top: 2px solid var(--pf-ink);
+  border-bottom: 1.5px solid var(--pf-ink);
+  font-weight: 700;
+  background: var(--pf-surface-alt);
+}
+
+.pf-nb-figure {
+  margin: 0.75rem 0 0.25rem;
+  padding: 0.75rem;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.55rem;
+  background: #ffffff;
+  text-align: center;
+}
+
+.dark .pf-nb-figure {
+  background: #0f172a;
+}
+
+.pf-nb-figure img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0.35rem;
+}
+
+.pf-nb-figure figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--pf-muted);
+  text-align: left;
+  line-height: 1.45;
+}
+
+/* --- Example Gallery Grid --- */
+.pf-gallery-section {
+  margin: 1.75rem 0 2.25rem;
+}
+
+.pf-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.15rem;
+  margin-top: 0.9rem;
+}
+
+.pf-gallery-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.8rem;
+  overflow: hidden;
+  background: var(--pf-surface);
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pf-gallery-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--pf-primary);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.pf-gallery-thumb {
+  aspect-ratio: 16 / 10;
+  background: #ffffff;
+  border-bottom: 1px solid var(--pf-border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem;
+}
+
+.dark .pf-gallery-thumb {
+  background: #0b1220;
+}
+
+.pf-gallery-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.pf-gallery-body {
+  padding: 0.95rem 1.05rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.45rem;
+}
+
+.pf-gallery-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--pf-ink);
+  margin: 0;
+}
+
+.pf-gallery-desc {
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--pf-muted);
+  margin: 0;
+  flex: 1;
+}
+
+.pf-gallery-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+}
+
+/* --- Reference & Citation Blocks --- */
+.pf-cite-box {
+  border: 1px solid var(--pf-border);
+  border-radius: 0.75rem;
+  background: var(--pf-surface);
+  overflow: hidden;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.pf-cite-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.55rem 0.95rem;
+  background: var(--pf-surface-alt);
+  border-bottom: 1px solid var(--pf-border);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.pf-cite-pre {
+  margin: 0 !important;
+  padding: 0.9rem 1rem !important;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  background: transparent !important;
+}
+
+.pf-bib-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.pf-bib-item {
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.55rem;
+  background: var(--pf-surface);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.pf-bib-key {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--pf-primary);
+  margin-right: 0.4rem;
+}
+
+.pf-bib-doi {
+  display: inline-block;
+  margin-left: 0.45rem;
+  font-size: 0.78rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--pf-teal) !important;
+}
+
+/* --- Synced Upstream Footer Watermark --- */
+.pf-footer-watermark {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--pf-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.pf-footer-watermark code {
+  font-size: 0.76rem;
+}
+
+/* --- Parameter Filter Table --- */
+.pf-filter-input {
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.48rem 0.8rem;
+  margin: 0.5rem 0 1rem;
+  border: 1px solid var(--pf-border);
+  border-radius: 0.5rem;
+  background: var(--pf-surface);
+  color: var(--pf-ink);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .pf-hero {
+    padding: 1.5rem 1.2rem;
+  }
+  .pf-nb-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hextra-banner {
+    font-size: 0.75rem !important;
+    line-height: 1.25 !important;
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-btn,
+  .pf-gallery-card {
+    transition: none;
+  }
+}

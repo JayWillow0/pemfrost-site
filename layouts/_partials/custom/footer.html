@@ -1,0 +1,15 @@
+{{- $up := hugo.Data.generated.upstream -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+{{- if $up -}}
+<div class="pf-footer-watermark">
+  {{- if $isZh -}}
+  <span>数据同步自 <code>pemfrost {{ $up.version }}</code> (<code>{{ $up.commit_short }}</code> · {{ $up.commit_date }})</span>
+  {{- else -}}
+  <span>Synced read-only with <code>pemfrost {{ $up.version }}</code> (<code>{{ $up.commit_short }}</code> · {{ $up.commit_date }})</span>
+  {{- end -}}
+  <span>·</span>
+  <a href="{{ "api/" | relURL }}">Sphinx API (EN)</a>
+  <span>·</span>
+  <a href="{{ $up.repository_url }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</div>
+{{- end -}}

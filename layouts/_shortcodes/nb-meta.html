@@ -1,0 +1,30 @@
+{{- $case := .Get "case" -}}
+{{- $data := index hugo.Data.examples $case -}}
+{{- $up := hugo.Data.generated.upstream -}}
+{{- $isZh := eq site.Language.Lang "zh-cn" -}}
+{{- if $data -}}
+{{- $meta := $data.meta -}}
+<div class="pf-nb-meta">
+  <div class="pf-nb-meta-tags">
+    <span class="pf-badge pf-badge-level">{{ if $isZh }}{{ $meta.level_label_zh }}{{ else }}{{ $meta.level_label_en }}{{ end }}</span>
+    <span class="pf-badge">{{ $meta.extra }}</span>
+    <span class="pf-badge">{{ if $isZh }}耗时 {{ $meta.runtime }}{{ else }}Runtime {{ $meta.runtime }}{{ end }}</span>
+    <span class="pf-badge pf-badge-mode">
+      {{- if eq $meta.mode "execute" -}}
+        {{ if $isZh }}实时执行输出{{ else }}Live Executed{{ end }}
+      {{- else -}}
+        {{ if $isZh }}源仓基准产物{{ else }}Upstream Benchmark Artifact{{ end }}
+      {{- end -}}
+    </span>
+    {{- if $up -}}
+    <span class="pf-badge">pemfrost {{ $up.version }} ({{ $up.commit_short }})</span>
+    {{- end -}}
+  </div>
+  <div class="pf-nb-downloads">
+    <a class="pf-nb-dl-btn" href="{{ $data.notebook_download | relURL }}" download>{{ if $isZh }}下载 .ipynb{{ else }}Download .ipynb{{ end }}</a>
+    <a class="pf-nb-dl-btn" href="{{ $data.script_download | relURL }}" download>{{ if $isZh }}下载 .py{{ else }}Download .py{{ end }}</a>
+  </div>
+</div>
+{{- else -}}
+<p><em>Missing notebook metadata for <code>{{ $case }}</code>.</em></p>
+{{- end -}}

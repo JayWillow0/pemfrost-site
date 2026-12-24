@@ -1,0 +1,26 @@
+{{- $refs := hugo.Data.generated.references -}}
+{{- $seen := slice -}}
+{{- range $refs -}}
+  {{- if not (in $seen .category) -}}
+    {{- $seen = $seen | append .category -}}
+  {{- end -}}
+{{- end -}}
+{{- range $cat := $seen -}}
+<h3>{{ $cat }}</h3>
+<ul class="pf-bib-list">
+  {{- range where $refs "category" $cat -}}
+  <li class="pf-bib-item" id="ref-{{ .key }}">
+    <span class="pf-bib-key">[{{ .key }}]</span>
+    <strong>{{ .author }}</strong> ({{ .year }}). {{ .title }}. <em>{{ .venue }}</em>
+    {{- with .volume }} {{ . }}{{- end -}}
+    {{- with .number }}({{ . }}){{- end -}}
+    {{- with .pages }}, {{ . }}{{- end -}}.
+    {{- if .doi_url }}
+    <a class="pf-bib-doi" href="{{ .doi_url }}" target="_blank" rel="noopener noreferrer">doi:{{ .doi }} ↗</a>
+    {{- else if .isbn }}
+    <span class="pf-bib-doi">ISBN: {{ .isbn }}</span>
+    {{- end -}}
+  </li>
+  {{- end -}}
+</ul>
+{{- end -}}
