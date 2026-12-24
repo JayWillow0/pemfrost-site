@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>pemfrost.bridge &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'modules/bridge';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/modules/bridge.html" />
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="pemfrost.diagnostics" href="diagnostics.html" />
+    <link rel="prev" title="pemfrost.micro" href="micro.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"></div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis"><code class="docutils literal notranslate"><span class="pre">pemfrost.bridge</span></code></span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="module-pemfrost.bridge">
+<span id="pemfrost-bridge"></span><h1><code class="docutils literal notranslate"><span class="pre">pemfrost.bridge</span></code><a class="headerlink" href="#module-pemfrost.bridge" title="Link to this heading">#</a></h1>
+<p>Offline and online microscale-to-macroscale coupling utilities.</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">EffectivePropertyTable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s_grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d_eff_factor_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d_eff_factor_std</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rel_d_eff_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ecsa_factor_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ecsa_factor_std</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">percolating_gas_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pc_sat_grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pc_pa_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pc_pa_std</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">k_rl_mean</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_porosity</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">temperature_k</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pressure_pa</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_tension_n_per_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'mode_a'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_realizations</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seeds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(42</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">geometry_hashes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mpl_breakthrough_pc_pa</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closures</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">metadata</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">schema_version</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'1.0'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Homogenized microscale effective-property curves for macroscale cold-start closures.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Variables<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>s_grid</strong> (<em>ndarray</em>) – Strictly increasing saturation coordinate in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> for gas diffusion
+and Pt/ECSA curves (typically catalyst-layer or global ice saturation).</p></li>
+<li><p><strong>d_eff_factor_mean</strong> (<em>ndarray</em>) – Mean through-plane effective diffusivity factor <code class="docutils literal notranslate"><span class="pre">D_eff,z(s)</span> <span class="pre">/</span> <span class="pre">D_mol</span></code> [-].</p></li>
+<li><p><strong>d_eff_factor_std</strong> (<em>ndarray</em>) – Realization standard deviation of <code class="docutils literal notranslate"><span class="pre">D_eff,z(s)</span> <span class="pre">/</span> <span class="pre">D_mol</span></code> [-].</p></li>
+<li><p><strong>rel_d_eff_mean</strong> (<em>ndarray</em>) – Mean dry-normalized diffusivity attenuation <code class="docutils literal notranslate"><span class="pre">D_eff,z(s)</span> <span class="pre">/</span> <span class="pre">D_eff,z(0)</span></code> in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code>.</p></li>
+<li><p><strong>ecsa_factor_mean</strong> (<em>ndarray</em>) – Mean accessible active Pt / ECSA ratio in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code>.</p></li>
+<li><p><strong>ecsa_factor_std</strong> (<em>ndarray</em>) – Realization standard deviation of accessible Pt / ECSA ratio [-].</p></li>
+<li><p><strong>percolating_gas_mean</strong> (<em>ndarray</em>) – Mean percolating open gas volume fraction in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code>.</p></li>
+<li><p><strong>pc_sat_grid</strong> (<em>ndarray</em>) – Strictly increasing liquid saturation grid in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code> for capillary pressure.</p></li>
+<li><p><strong>pc_pa_mean</strong> (<em>ndarray</em>) – Mean capillary drainage pressure curve <code class="docutils literal notranslate"><span class="pre">p_c(s_l)</span></code> [Pa].</p></li>
+<li><p><strong>pc_pa_std</strong> (<em>ndarray</em>) – Realization standard deviation of <code class="docutils literal notranslate"><span class="pre">p_c(s_l)</span></code> [Pa].</p></li>
+<li><p><strong>k_rl_mean</strong> (<em>ndarray</em>) – Mean liquid relative permeability curve <code class="docutils literal notranslate"><span class="pre">k_rl(s_l)</span></code> on <code class="docutils literal notranslate"><span class="pre">pc_sat_grid</span></code> in <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">1]</span></code>.</p></li>
+<li><p><strong>reference_porosity</strong> (<em>float</em>) – Homogenized reference porosity of the microscale domain [-].</p></li>
+<li><p><strong>temperature_k</strong> (<em>float</em>) – Reference temperature at which microscale homogenization was performed [K].</p></li>
+<li><p><strong>pressure_pa</strong> (<em>float</em>) – Reference gas pressure [Pa].</p></li>
+<li><p><strong>surface_tension_n_per_m</strong> (<em>float</em>) – Reference water surface tension at <code class="docutils literal notranslate"><span class="pre">temperature_k</span></code> [N/m].</p></li>
+<li><p><strong>source_mode</strong> (<em>{'mode_a'</em><em>, </em><em>'mode_b'}</em>) – Whether curves were exported from quasi-static Mode A or dynamic Mode B.</p></li>
+<li><p><strong>n_realizations</strong> (<em>int</em>) – Number of stochastic pore-network realizations aggregated.</p></li>
+<li><p><strong>seeds</strong> (<em>tuple</em><em>[</em><em>int</em><em>, </em><em>...</em><em>]</em>) – Explicit random seeds of all realizations.</p></li>
+<li><p><strong>geometry_hashes</strong> (<em>tuple</em><em>[</em><em>str</em><em>, </em><em>...</em><em>]</em>) – Content hashes of the underlying pore networks.</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.s_grid">
+<span class="sig-name descname"><span class="pre">s_grid</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.s_grid" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.d_eff_factor_mean">
+<span class="sig-name descname"><span class="pre">d_eff_factor_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.d_eff_factor_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.d_eff_factor_std">
+<span class="sig-name descname"><span class="pre">d_eff_factor_std</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.d_eff_factor_std" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.rel_d_eff_mean">
+<span class="sig-name descname"><span class="pre">rel_d_eff_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.rel_d_eff_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.ecsa_factor_mean">
+<span class="sig-name descname"><span class="pre">ecsa_factor_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.ecsa_factor_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.ecsa_factor_std">
+<span class="sig-name descname"><span class="pre">ecsa_factor_std</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.ecsa_factor_std" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.percolating_gas_mean">
+<span class="sig-name descname"><span class="pre">percolating_gas_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.percolating_gas_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.pc_sat_grid">
+<span class="sig-name descname"><span class="pre">pc_sat_grid</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.pc_sat_grid" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.pc_pa_mean">
+<span class="sig-name descname"><span class="pre">pc_pa_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.pc_pa_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.pc_pa_std">
+<span class="sig-name descname"><span class="pre">pc_pa_std</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.pc_pa_std" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.k_rl_mean">
+<span class="sig-name descname"><span class="pre">k_rl_mean</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.k_rl_mean" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.reference_porosity">
+<span class="sig-name descname"><span class="pre">reference_porosity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.reference_porosity" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.temperature_k">
+<span class="sig-name descname"><span class="pre">temperature_k</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.temperature_k" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.pressure_pa">
+<span class="sig-name descname"><span class="pre">pressure_pa</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.pressure_pa" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.surface_tension_n_per_m">
+<span class="sig-name descname"><span class="pre">surface_tension_n_per_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.surface_tension_n_per_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.source_mode">
+<span class="sig-name descname"><span class="pre">source_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'mode_a'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'mode_b'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'mode_a'</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.source_mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.n_realizations">
+<span class="sig-name descname"><span class="pre">n_realizations</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.n_realizations" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.seeds">
+<span class="sig-name descname"><span class="pre">seeds</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">(42,)</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.seeds" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.geometry_hashes">
+<span class="sig-name descname"><span class="pre">geometry_hashes</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">()</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.geometry_hashes" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.mpl_breakthrough_pc_pa">
+<span class="sig-name descname"><span class="pre">mpl_breakthrough_pc_pa</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.mpl_breakthrough_pc_pa" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.closures">
+<span class="sig-name descname"><span class="pre">closures</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.closures" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.metadata">
+<span class="sig-name descname"><span class="pre">metadata</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.metadata" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.schema_version">
+<span class="sig-name descname"><span class="pre">schema_version</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'1.0'</span></span><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.schema_version" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.content_hash">
+<span class="sig-name descname"><span class="pre">content_hash</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.content_hash"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.content_hash" title="Link to this definition">#</a></dt>
+<dd><p>Deterministic SHA-256 digest of all tabulated curves and reference conditions.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.to_dict" title="Link to this definition">#</a></dt>
+<dd><p>Convert to a JSON-serializable dictionary with integrity hash.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.to_json">
+<span class="sig-name descname"><span class="pre">to_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">indent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.to_json"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.to_json" title="Link to this definition">#</a></dt>
+<dd><p>Serialize the effective-property table to a JSON string.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.save">
+<span class="sig-name descname"><span class="pre">save</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.save"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.save" title="Link to this definition">#</a></dt>
+<dd><p>Write the table as a UTF-8 JSON file and return its path.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.from_dict">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.from_dict" title="Link to this definition">#</a></dt>
+<dd><p>Deserialize and validate an <a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a> from a dictionary.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.from_json">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.from_json"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.from_json" title="Link to this definition">#</a></dt>
+<dd><p>Deserialize and validate an <a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a> from a JSON string.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.EffectivePropertyTable.load">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">load</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#EffectivePropertyTable.load"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.EffectivePropertyTable.load" title="Link to this definition">#</a></dt>
+<dd><p>Load and validate an <a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a> from a JSON file.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">MacroClosureBundle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">table</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closures</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tabulated</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity_mode</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/upscaling.html#MacroClosureBundle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Bundle of smooth, CasADi-compatible macroscale closures exported from microscale data.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle.table">
+<span class="sig-name descname"><span class="pre">table</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.table.EffectivePropertyTable"><span class="pre">EffectivePropertyTable</span></a></span><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle.table" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle.closures">
+<span class="sig-name descname"><span class="pre">closures</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle.closures" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle.tabulated">
+<span class="sig-name descname"><span class="pre">tabulated</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="core.html#pemfrost.core.Tabulated1D" title="pemfrost.core.tabulated.Tabulated1D"><span class="pre">Tabulated1D</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle.tabulated" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle.diffusivity_mode">
+<span class="sig-name descname"><span class="pre">diffusivity_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'relative_to_dry'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'absolute'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle.diffusivity_mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.MacroClosureBundle.apply_to">
+<span class="sig-name descname"><span class="pre">apply_to</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/upscaling.html#MacroClosureBundle.apply_to"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.MacroClosureBundle.apply_to" title="Link to this definition">#</a></dt>
+<dd><p>Return a new <code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterSet</span></code> with all bridged closures installed.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">OnlineCoupledResult</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">macro_result</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">network</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coupling_config</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_map</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d_o2_rel_history</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">f_ecsa_history</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">micro_d_global_history</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">micro_reactive_current_history</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">micro_o2_max_rel_residual</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_micro_updates</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_picard_iters_total</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_picard_residual</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">picard_iters_per_step</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">snapshots</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">wall_time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_picard_backoffs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_gt_unfrozen_fraction</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineCoupledResult"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Combined result bundle from an online two-way micro-macro cold-start simulation.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.macro_result">
+<span class="sig-name descname"><span class="pre">macro_result</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="core.html#pemfrost.core.SimulationResult" title="pemfrost.core.manifest.SimulationResult"><span class="pre">SimulationResult</span></a></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.macro_result" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.network">
+<span class="sig-name descname"><span class="pre">network</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="micro.html#pemfrost.micro.PorousNetwork" title="pemfrost.micro.network.PorousNetwork"><span class="pre">PorousNetwork</span></a></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.network" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.coupling_config">
+<span class="sig-name descname"><span class="pre">coupling_config</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.bridge.OnlineCouplingConfig" title="pemfrost.bridge.online_coupler.OnlineCouplingConfig"><span class="pre">OnlineCouplingConfig</span></a></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.coupling_config" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.slice_map">
+<span class="sig-name descname"><span class="pre">slice_map</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.bridge.SpatialSliceMap" title="pemfrost.bridge.online_coupler.SpatialSliceMap"><span class="pre">SpatialSliceMap</span></a></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.slice_map" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.d_o2_rel_history">
+<span class="sig-name descname"><span class="pre">d_o2_rel_history</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.d_o2_rel_history" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.f_ecsa_history">
+<span class="sig-name descname"><span class="pre">f_ecsa_history</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.f_ecsa_history" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.micro_d_global_history">
+<span class="sig-name descname"><span class="pre">micro_d_global_history</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.micro_d_global_history" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.micro_reactive_current_history">
+<span class="sig-name descname"><span class="pre">micro_reactive_current_history</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.micro_reactive_current_history" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.micro_o2_max_rel_residual">
+<span class="sig-name descname"><span class="pre">micro_o2_max_rel_residual</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.micro_o2_max_rel_residual" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.n_micro_updates">
+<span class="sig-name descname"><span class="pre">n_micro_updates</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.n_micro_updates" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.n_picard_iters_total">
+<span class="sig-name descname"><span class="pre">n_picard_iters_total</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.n_picard_iters_total" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.max_picard_residual">
+<span class="sig-name descname"><span class="pre">max_picard_residual</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.max_picard_residual" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.picard_iters_per_step">
+<span class="sig-name descname"><span class="pre">picard_iters_per_step</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.picard_iters_per_step" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.snapshots">
+<span class="sig-name descname"><span class="pre">snapshots</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="micro.html#pemfrost.micro.DynamicSnapshot" title="pemfrost.micro.dynamic.DynamicSnapshot"><span class="pre">DynamicSnapshot</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.snapshots" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.wall_time_s">
+<span class="sig-name descname"><span class="pre">wall_time_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.wall_time_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.n_picard_backoffs">
+<span class="sig-name descname"><span class="pre">n_picard_backoffs</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.n_picard_backoffs" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCoupledResult.max_gt_unfrozen_fraction">
+<span class="sig-name descname"><span class="pre">max_gt_unfrozen_fraction</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCoupledResult.max_gt_unfrozen_fraction" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">OnlineCouplingConfig</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">coupling_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'picard_tight'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt_step_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">relax_alpha</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.5</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ice_trigger_tol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.005</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">temp_trigger_tol_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.5</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">picard_max_iter</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">8</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">picard_tol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.001</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">d_rel_floor</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-06</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ecsa_floor</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0001</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">zero_ice_calibration_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'relative_to_dry'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">couple_mpl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">couple_vapor_diffusivity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">couple_n2_diffusivity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ice_growth_rule</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'throat_plugging'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">conductance_model</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'bosanquet_restricted'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tpb_model</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'volume_saturation'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tpb_beta_ice</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tpb_beta_liquid</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_gibbs_thomson</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">freeze_priority_seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solve_reactive_o2_diagnostic</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">snapshot_times_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineCouplingConfig"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Configuration for online two-way micro-macro cold-start coupling.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.coupling_mode">
+<span class="sig-name descname"><span class="pre">coupling_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'explicit_event'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'picard_tight'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'picard_tight'</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.coupling_mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.dt_step_s">
+<span class="sig-name descname"><span class="pre">dt_step_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1.0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.dt_step_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.relax_alpha">
+<span class="sig-name descname"><span class="pre">relax_alpha</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.5</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.relax_alpha" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.ice_trigger_tol">
+<span class="sig-name descname"><span class="pre">ice_trigger_tol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.005</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.ice_trigger_tol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.temp_trigger_tol_k">
+<span class="sig-name descname"><span class="pre">temp_trigger_tol_k</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.5</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.temp_trigger_tol_k" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.picard_max_iter">
+<span class="sig-name descname"><span class="pre">picard_max_iter</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">8</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.picard_max_iter" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.picard_tol">
+<span class="sig-name descname"><span class="pre">picard_tol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.001</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.picard_tol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.d_rel_floor">
+<span class="sig-name descname"><span class="pre">d_rel_floor</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-06</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.d_rel_floor" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.ecsa_floor">
+<span class="sig-name descname"><span class="pre">ecsa_floor</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0001</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.ecsa_floor" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.zero_ice_calibration_mode">
+<span class="sig-name descname"><span class="pre">zero_ice_calibration_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'relative_to_dry'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'absolute'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'relative_to_dry'</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.zero_ice_calibration_mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.couple_mpl">
+<span class="sig-name descname"><span class="pre">couple_mpl</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.couple_mpl" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.couple_vapor_diffusivity">
+<span class="sig-name descname"><span class="pre">couple_vapor_diffusivity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.couple_vapor_diffusivity" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.couple_n2_diffusivity">
+<span class="sig-name descname"><span class="pre">couple_n2_diffusivity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.couple_n2_diffusivity" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.ice_growth_rule">
+<span class="sig-name descname"><span class="pre">ice_growth_rule</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'throat_plugging'</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.ice_growth_rule" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.conductance_model">
+<span class="sig-name descname"><span class="pre">conductance_model</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'bosanquet_restricted'</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.conductance_model" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.tpb_model">
+<span class="sig-name descname"><span class="pre">tpb_model</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'volume_saturation'</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_model" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.tpb_beta_ice">
+<span class="sig-name descname"><span class="pre">tpb_beta_ice</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1.0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_beta_ice" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.tpb_beta_liquid">
+<span class="sig-name descname"><span class="pre">tpb_beta_liquid</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_beta_liquid" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.use_gibbs_thomson">
+<span class="sig-name descname"><span class="pre">use_gibbs_thomson</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.use_gibbs_thomson" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.freeze_priority_seed">
+<span class="sig-name descname"><span class="pre">freeze_priority_seed</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.freeze_priority_seed" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.solve_reactive_o2_diagnostic">
+<span class="sig-name descname"><span class="pre">solve_reactive_o2_diagnostic</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.solve_reactive_o2_diagnostic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.snapshot_times_s">
+<span class="sig-name descname"><span class="pre">snapshot_times_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.snapshot_times_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineCouplingConfig.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineCouplingConfig.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineCouplingConfig.to_dict" title="Link to this definition">#</a></dt>
+<dd><p>Serialize coupling configuration options to a plain JSON-safe dictionary.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineMacroMicroCoupler">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">OnlineMacroMicroCoupler</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">macro_model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">network</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">coupling_config</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solver_options</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineMacroMicroCoupler"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineMacroMicroCoupler" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>In-time-step two-way online coupler orchestrating <code class="docutils literal notranslate"><span class="pre">MacroSolver</span></code> and <code class="docutils literal notranslate"><span class="pre">PorousNetwork</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineMacroMicroCoupler.capture_micro_snapshot">
+<span class="sig-name descname"><span class="pre">capture_micro_snapshot</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diag</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineMacroMicroCoupler.capture_micro_snapshot"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineMacroMicroCoupler.capture_micro_snapshot" title="Link to this definition">#</a></dt>
+<dd><p>Capture a 3D <code class="xref py py-class docutils literal notranslate"><span class="pre">DynamicSnapshot</span></code> of the current online-coupled microstate.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineMacroMicroCoupler.evaluate_micro_feedback">
+<span class="sig-name descname"><span class="pre">evaluate_micro_feedback</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">diag</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineMacroMicroCoupler.evaluate_micro_feedback"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineMacroMicroCoupler.evaluate_micro_feedback" title="Link to this definition">#</a></dt>
+<dd><p>Compute calibrated <code class="docutils literal notranslate"><span class="pre">(d_o2_rel,</span> <span class="pre">f_ecsa)</span></code> feedback from macro diagnostics.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.bridge.OnlineMacroMicroCoupler.run">
+<span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_end_s</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">x0</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#OnlineMacroMicroCoupler.run"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.OnlineMacroMicroCoupler.run" title="Link to this definition">#</a></dt>
+<dd><p>Integrate the online two-way coupled micro-macro cold-start system to <code class="docutils literal notranslate"><span class="pre">t_end_s</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">SpatialSliceMap</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ccl_cell_indices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cmpl_cell_indices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coupled_cell_indices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_pore_indices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_cutplane_throats</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_z_edges_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_z_centers_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_thickness_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">slice_is_cl</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#SpatialSliceMap"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Layer-consistent 1D-macro-cell to 3D-PNM-slice mapping (membrane -&gt; CL -&gt; MPL -&gt; GDL).</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.ccl_cell_indices">
+<span class="sig-name descname"><span class="pre">ccl_cell_indices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.ccl_cell_indices" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.cmpl_cell_indices">
+<span class="sig-name descname"><span class="pre">cmpl_cell_indices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.cmpl_cell_indices" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.coupled_cell_indices">
+<span class="sig-name descname"><span class="pre">coupled_cell_indices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.coupled_cell_indices" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_pore_indices">
+<span class="sig-name descname"><span class="pre">slice_pore_indices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_pore_indices" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_cutplane_throats">
+<span class="sig-name descname"><span class="pre">slice_cutplane_throats</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_cutplane_throats" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_z_edges_m">
+<span class="sig-name descname"><span class="pre">slice_z_edges_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_z_edges_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_z_centers_m">
+<span class="sig-name descname"><span class="pre">slice_z_centers_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_z_centers_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_thickness_m">
+<span class="sig-name descname"><span class="pre">slice_thickness_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_thickness_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.slice_is_cl">
+<span class="sig-name descname"><span class="pre">slice_is_cl</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.slice_is_cl" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.n_slices">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n_slices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.n_slices" title="Link to this definition">#</a></dt>
+<dd><p>Total number of coupled through-plane macro-micro slices.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pemfrost.bridge.SpatialSliceMap.n_ccl_slices">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n_ccl_slices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.bridge.SpatialSliceMap.n_ccl_slices" title="Link to this definition">#</a></dt>
+<dd><p>Number of coupled slices belonging to the cathode catalyst layer.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.apply_bridge_to_params">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">apply_bridge_to_params</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">table</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/upscaling.html#apply_bridge_to_params"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.apply_bridge_to_params" title="Link to this definition">#</a></dt>
+<dd><p>Convenience helper applying microscale-bridged closures onto a <code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterSet</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.build_spatial_slice_map">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">build_spatial_slice_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">stack</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">network</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">couple_mpl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#build_spatial_slice_map"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.build_spatial_slice_map" title="Link to this definition">#</a></dt>
+<dd><p>Map 1D cathode CL (and optionally MPL) cells onto proportional 3D PNM slices.</p>
+<p>Both <code class="docutils literal notranslate"><span class="pre">LayerStack</span></code> (cathode side: MEM -&gt; CL -&gt; MPL -&gt; GDL) and <code class="docutils literal notranslate"><span class="pre">PorousNetwork</span></code>
+(<code class="docutils literal notranslate"><span class="pre">z</span></code>: membrane -&gt; CL -&gt; MPL -&gt; GDL) share the exact same through-plane ordering.
+Proportional layer-wise mapping ensures CL pores map exclusively to CL macro cells
+and MPL pores exclusively to MPL macro cells without cross-interface leakage.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.homogenize_effective_properties">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">homogenize_effective_properties</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">seeds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(42,)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sat_levels</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,</span> <span class="pre">0.08,</span> <span class="pre">0.16,</span> <span class="pre">0.25,</span> <span class="pre">0.35,</span> <span class="pre">0.5,</span> <span class="pre">0.65,</span> <span class="pre">0.8,</span> <span class="pre">0.92)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_grid</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">25</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_pc_grid</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">41</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">saturation_basis</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'cl'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">temperature_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">263.15</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pressure_pa</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">151987.5</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tpb_model</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'volume_saturation'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tpb_kwargs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">k_rl_method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'pnm_poiseuille'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">k_rl_exponent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">enforce_monotonicity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/upscaling.html#homogenize_effective_properties"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.homogenize_effective_properties" title="Link to this definition">#</a></dt>
+<dd><p>Homogenize one or more microscale PNM runs into an <a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a>.</p>
+<p>Accepts:</p>
+<ul class="simple">
+<li><p>a single <a class="reference internal" href="micro.html#pemfrost.micro.ModeASweepResult" title="pemfrost.micro.homogenizer.ModeASweepResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">ModeASweepResult</span></code></a> or sequence of realizations;</p></li>
+<li><p>a single <a class="reference internal" href="micro.html#pemfrost.micro.DynamicPNMResult" title="pemfrost.micro.dynamic.DynamicPNMResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">DynamicPNMResult</span></code></a> or sequence of realizations;</p></li>
+<li><p>a network factory <code class="docutils literal notranslate"><span class="pre">network_factory(seed:</span> <span class="pre">int)</span> <span class="pre">-&gt;</span> <span class="pre">PorousNetwork</span></code> evaluated across <code class="docutils literal notranslate"><span class="pre">seeds</span></code>.</p></li>
+</ul>
+<section id="note-on-rev-homogenization-scope">
+<h2>Note on REV homogenization scope<a class="headerlink" href="#note-on-rev-homogenization-scope" title="Link to this heading">#</a></h2>
+<p>Quasi-static Mode A sweeps on statistically homogeneous single-layer CL
+networks represent local constitutive laws suitable for per-cell macroscale
+evaluation. Full-thickness composite (CL+MPL) or transient Mode B
+trajectories reflect slab-integrated effective responses under spatially
+non-uniform ice profiles and are tagged <code class="docutils literal notranslate"><span class="pre">rev_scope='full_slab_effective'</span></code>
+in <code class="docutils literal notranslate"><span class="pre">table.metadata</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">param source<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Microscale simulation output(s) or stochastic network generator.</p>
+</dd>
+<dt class="field-even">type source<span class="colon">:</span></dt>
+<dd class="field-even"><p>ModeASweepResult | Sequence | DynamicPNMResult | Callable</p>
+</dd>
+<dt class="field-odd">param seeds<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Random seeds used when <code class="docutils literal notranslate"><span class="pre">source</span></code> is a callable network factory.</p>
+</dd>
+<dt class="field-even">type seeds<span class="colon">:</span></dt>
+<dd class="field-even"><p>Sequence[int]</p>
+</dd>
+<dt class="field-odd">param sat_levels<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Target saturation levels used when running Mode A sweeps from a network factory.</p>
+</dd>
+<dt class="field-even">type sat_levels<span class="colon">:</span></dt>
+<dd class="field-even"><p>Sequence[float]</p>
+</dd>
+<dt class="field-odd">param n_grid<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Number of uniform saturation knots in the exported diffusivity/ECSA table (default 25).</p>
+</dd>
+<dt class="field-even">type n_grid<span class="colon">:</span></dt>
+<dd class="field-even"><p>int</p>
+</dd>
+<dt class="field-odd">param n_pc_grid<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Number of saturation knots in the exported capillary pressure / <code class="docutils literal notranslate"><span class="pre">k_rl</span></code> table (default 41).</p>
+</dd>
+<dt class="field-even">type n_pc_grid<span class="colon">:</span></dt>
+<dd class="field-even"><p>int</p>
+</dd>
+<dt class="field-odd">param saturation_basis<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Whether to index curves by catalyst-layer ice saturation (default <code class="docutils literal notranslate"><span class="pre">'cl'</span></code>) or
+global network ice saturation.</p>
+</dd>
+<dt class="field-even">type saturation_basis<span class="colon">:</span></dt>
+<dd class="field-even"><p>{‘cl’, ‘global’}</p>
+</dd>
+<dt class="field-odd">param k_rl_method<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Method for computing <code class="docutils literal notranslate"><span class="pre">k_rl(s_l)</span></code>:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">'pnm_poiseuille'</span></code> (default): solved directly from Hagen–Poiseuille
+liquid-cluster percolation across the pore network;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'corey_analytic'</span></code>: analytic Corey power-law <code class="docutils literal notranslate"><span class="pre">s^k_rl_exponent</span></code>.</p></li>
+</ul>
+</dd>
+<dt class="field-even">type k_rl_method<span class="colon">:</span></dt>
+<dd class="field-even"><p>{‘pnm_poiseuille’, ‘corey_analytic’}</p>
+</dd>
+<dt class="field-odd">param k_rl_exponent<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Corey power-law exponent used only when <code class="docutils literal notranslate"><span class="pre">k_rl_method='corey_analytic'</span></code> (default 3.0).</p>
+</dd>
+<dt class="field-even">type k_rl_exponent<span class="colon">:</span></dt>
+<dd class="field-even"><p>float</p>
+</dd>
+<dt class="field-odd">param enforce_monotonicity<span class="colon">:</span></dt>
+<dd class="field-odd"><p>If <code class="docutils literal notranslate"><span class="pre">True</span></code> (default), applies exact L2 isotonic projection (PAVA) so
+diffusivity/ECSA are non-increasing and <code class="docutils literal notranslate"><span class="pre">p_c</span></code>/<code class="docutils literal notranslate"><span class="pre">k_rl</span></code> are non-decreasing.</p>
+</dd>
+<dt class="field-even">type enforce_monotonicity<span class="colon">:</span></dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+<dt class="field-odd">returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Validated, JSON-serializable effective-property table with uncertainty statistics.</p>
+</dd>
+<dt class="field-even">rtype<span class="colon">:</span></dt>
+<dd class="field-even"><p>EffectivePropertyTable</p>
+</dd>
+</dl>
+</section>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.pava_isotonic">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">pava_isotonic</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">y</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">increasing</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/table.html#pava_isotonic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.pava_isotonic" title="Link to this definition">#</a></dt>
+<dd><p>Compute exact L2-optimal monotone projection via Pool-Adjacent-Violators (PAVA).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>y</strong> (<em>ndarray</em>) – 1D array of raw observations.</p></li>
+<li><p><strong>increasing</strong> (<em>bool</em>) – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, enforces <code class="docutils literal notranslate"><span class="pre">y_out[i]</span> <span class="pre">&lt;=</span> <span class="pre">y_out[i+1]</span></code>; otherwise enforces
+monotone non-increasing <code class="docutils literal notranslate"><span class="pre">y_out[i]</span> <span class="pre">&gt;=</span> <span class="pre">y_out[i+1]</span></code>.</p></li>
+<li><p><strong>weights</strong> (<em>ndarray</em><em>, </em><em>optional</em>) – Positive sample weights (defaults to uniform weights).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Monotone-projected array of the same shape as <code class="docutils literal notranslate"><span class="pre">y</span></code>.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>ndarray</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.run_online_coupled_cold_start">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">run_online_coupled_cold_start</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">preset</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">network</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_end_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">60.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">overrides</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stack</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">protocol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">coupling_config</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solver_options</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/online_coupler.html#run_online_coupled_cold_start"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.run_online_coupled_cold_start" title="Link to this definition">#</a></dt>
+<dd><p>Convenience entry point to run an online two-way coupled micro-macro cold start.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.bridge.to_macro_closures">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.bridge.</span></span><span class="sig-name descname"><span class="pre">to_macro_closures</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">table</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">diffusivity_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'relative_to_dry'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_diffusivity_factor</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-05</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_ecsa_factor</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0001</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">include_capillary</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'auto'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pc_scale_by_sigma</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ecsa_liquid_weight</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/bridge/upscaling.html#to_macro_closures"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.bridge.to_macro_closures" title="Link to this definition">#</a></dt>
+<dd><p>Wrap an <a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a> into smooth macroscale closures.</p>
+<p>Produces monotonicity-preserving <a class="reference internal" href="core.html#pemfrost.core.Tabulated1D" title="pemfrost.core.tabulated.Tabulated1D"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tabulated1D</span></code></a>
+(PCHIP cubic Hermite) surrogates compatible with both NumPy and CasADi AD
+for the macroscale extension points:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">gas.effective_diffusivity_factor</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">electrochem.ecsa_availability</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">capillary.pc_curve</span></code> (when capillary export is enabled)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">capillary.k_rl</span></code> (when capillary export is enabled)</p></li>
+</ul>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>table</strong> (<a class="reference internal" href="#pemfrost.bridge.EffectivePropertyTable" title="pemfrost.bridge.EffectivePropertyTable"><em>EffectivePropertyTable</em></a>) – Homogenized microscale property table.</p></li>
+<li><p><strong>diffusivity_mode</strong> (<em>{'relative_to_dry'</em><em>, </em><em>'absolute'}</em>) – <ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">'relative_to_dry'</span></code> (default): returns <code class="docutils literal notranslate"><span class="pre">eps**1.5</span> <span class="pre">*</span> <span class="pre">f_micro(s_l</span> <span class="pre">+</span> <span class="pre">s_i)</span></code>
+where <code class="docutils literal notranslate"><span class="pre">f_micro(s)</span> <span class="pre">=</span> <span class="pre">D_eff(s)</span> <span class="pre">/</span> <span class="pre">D_eff(0)</span></code>. Preserves macro layer porosity
+scaling across GDL/MPL/CL and avoids double-counting Bosanquet Knudsen terms.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">'absolute'</span></code>: returns <code class="docutils literal notranslate"><span class="pre">D_eff(s_l</span> <span class="pre">+</span> <span class="pre">s_i)</span> <span class="pre">/</span> <span class="pre">D_mol</span></code> directly from the table.</p></li>
+</ul>
+</p></li>
+<li><p><strong>min_diffusivity_factor</strong> (<em>float</em>) – Strict positive diffusivity floor keeping the macro gas Jacobian non-singular.</p></li>
+<li><p><strong>min_ecsa_factor</strong> (<em>float</em>) – Strict positive ECSA floor preventing zero-slope numerical stalls in BV kinetics.</p></li>
+<li><p><strong>include_capillary</strong> (<em>bool</em><em> or </em><em>'auto'</em>) – <p>Controls export of <code class="docutils literal notranslate"><span class="pre">capillary.pc_curve</span></code> and <code class="docutils literal notranslate"><span class="pre">capillary.k_rl</span></code>.</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">'auto'</span></code> (default): exports capillary closures for homogeneous single-layer
+tables (<code class="docutils literal notranslate"><span class="pre">rev_scope</span> <span class="pre">!=</span> <span class="pre">'full_slab_effective'</span></code>), and omits them for multi-layer
+composite or transient slab tables (<code class="docutils literal notranslate"><span class="pre">rev_scope</span> <span class="pre">==</span> <span class="pre">'full_slab_effective'</span></code>) to
+avoid applying slab-integrated breakthrough curves as local per-cell closures
+across distinct macro layers.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">True</span></code>: always exports capillary closures (emits a <code class="docutils literal notranslate"><span class="pre">UserWarning</span></code> when
+<code class="docutils literal notranslate"><span class="pre">rev_scope</span> <span class="pre">==</span> <span class="pre">'full_slab_effective'</span></code>).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">False</span></code>: exports only gas diffusivity and ECSA closures.</p></li>
+</ul>
+</p></li>
+<li><p><strong>pc_scale_by_sigma</strong> (<em>bool</em>) – If <code class="docutils literal notranslate"><span class="pre">True</span></code> (default), scales tabulated <code class="docutils literal notranslate"><span class="pre">p_c(s)</span></code> linearly with <code class="docutils literal notranslate"><span class="pre">sigma(T)</span> <span class="pre">/</span> <span class="pre">sigma_ref</span></code>.</p></li>
+<li><p><strong>ecsa_liquid_weight</strong> (<em>float</em>) – Weight <code class="docutils literal notranslate"><span class="pre">w_l</span> <span class="pre">&gt;=</span> <span class="pre">0</span></code> applied to liquid saturation when indexing the ECSA curve
+via <code class="docutils literal notranslate"><span class="pre">s_i</span> <span class="pre">+</span> <span class="pre">w_l</span> <span class="pre">*</span> <span class="pre">s_l</span></code> (default <code class="docutils literal notranslate"><span class="pre">0.0</span></code>: ice saturation only).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Container with <code class="docutils literal notranslate"><span class="pre">.closures</span></code> dict and <code class="docutils literal notranslate"><span class="pre">.apply_to(params)</span></code> helper.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#pemfrost.bridge.MacroClosureBundle" title="pemfrost.bridge.MacroClosureBundle">MacroClosureBundle</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="micro.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pemfrost.micro</span></code></p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="diagnostics.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pemfrost.diagnostics</span></code></p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.s_grid"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.s_grid</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.d_eff_factor_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.d_eff_factor_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.d_eff_factor_std"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.d_eff_factor_std</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.rel_d_eff_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.rel_d_eff_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.ecsa_factor_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.ecsa_factor_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.ecsa_factor_std"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.ecsa_factor_std</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.percolating_gas_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.percolating_gas_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.pc_sat_grid"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.pc_sat_grid</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.pc_pa_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.pc_pa_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.pc_pa_std"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.pc_pa_std</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.k_rl_mean"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.k_rl_mean</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.reference_porosity"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.reference_porosity</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.temperature_k"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.temperature_k</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.pressure_pa"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.pressure_pa</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.surface_tension_n_per_m"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.surface_tension_n_per_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.source_mode"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.source_mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.n_realizations"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.n_realizations</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.seeds"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.seeds</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.geometry_hashes"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.geometry_hashes</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.mpl_breakthrough_pc_pa"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.mpl_breakthrough_pc_pa</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.closures"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.closures</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.metadata"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.metadata</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.schema_version"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.schema_version</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.content_hash"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.content_hash()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.to_dict"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.to_dict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.to_json"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.to_json()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.save"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.save()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.from_dict"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.from_dict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.from_json"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.from_json()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.EffectivePropertyTable.load"><code class="docutils literal notranslate"><span class="pre">EffectivePropertyTable.load()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle.table"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle.table</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle.closures"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle.closures</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle.tabulated"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle.tabulated</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle.diffusivity_mode"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle.diffusivity_mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.MacroClosureBundle.apply_to"><code class="docutils literal notranslate"><span class="pre">MacroClosureBundle.apply_to()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.macro_result"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.macro_result</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.network"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.network</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.coupling_config"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.coupling_config</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.slice_map"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.slice_map</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.d_o2_rel_history"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.d_o2_rel_history</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.f_ecsa_history"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.f_ecsa_history</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.micro_d_global_history"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.micro_d_global_history</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.micro_reactive_current_history"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.micro_reactive_current_history</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.micro_o2_max_rel_residual"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.micro_o2_max_rel_residual</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.n_micro_updates"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.n_micro_updates</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.n_picard_iters_total"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.n_picard_iters_total</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.max_picard_residual"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.max_picard_residual</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.picard_iters_per_step"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.picard_iters_per_step</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.snapshots"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.snapshots</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.wall_time_s"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.wall_time_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.n_picard_backoffs"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.n_picard_backoffs</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCoupledResult.max_gt_unfrozen_fraction"><code class="docutils literal notranslate"><span class="pre">OnlineCoupledResult.max_gt_unfrozen_fraction</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.coupling_mode"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.coupling_mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.dt_step_s"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.dt_step_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.relax_alpha"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.relax_alpha</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.ice_trigger_tol"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.ice_trigger_tol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.temp_trigger_tol_k"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.temp_trigger_tol_k</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.picard_max_iter"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.picard_max_iter</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.picard_tol"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.picard_tol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.d_rel_floor"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.d_rel_floor</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.ecsa_floor"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.ecsa_floor</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.zero_ice_calibration_mode"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.zero_ice_calibration_mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.couple_mpl"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.couple_mpl</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.couple_vapor_diffusivity"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.couple_vapor_diffusivity</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.couple_n2_diffusivity"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.couple_n2_diffusivity</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.ice_growth_rule"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.ice_growth_rule</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.conductance_model"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.conductance_model</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_model"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.tpb_model</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_beta_ice"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.tpb_beta_ice</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.tpb_beta_liquid"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.tpb_beta_liquid</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.use_gibbs_thomson"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.use_gibbs_thomson</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.freeze_priority_seed"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.freeze_priority_seed</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.solve_reactive_o2_diagnostic"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.solve_reactive_o2_diagnostic</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.snapshot_times_s"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.snapshot_times_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineCouplingConfig.to_dict"><code class="docutils literal notranslate"><span class="pre">OnlineCouplingConfig.to_dict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineMacroMicroCoupler"><code class="docutils literal notranslate"><span class="pre">OnlineMacroMicroCoupler</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineMacroMicroCoupler.capture_micro_snapshot"><code class="docutils literal notranslate"><span class="pre">OnlineMacroMicroCoupler.capture_micro_snapshot()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineMacroMicroCoupler.evaluate_micro_feedback"><code class="docutils literal notranslate"><span class="pre">OnlineMacroMicroCoupler.evaluate_micro_feedback()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.OnlineMacroMicroCoupler.run"><code class="docutils literal notranslate"><span class="pre">OnlineMacroMicroCoupler.run()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.ccl_cell_indices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.ccl_cell_indices</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.cmpl_cell_indices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.cmpl_cell_indices</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.coupled_cell_indices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.coupled_cell_indices</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_pore_indices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_pore_indices</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_cutplane_throats"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_cutplane_throats</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_z_edges_m"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_z_edges_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_z_centers_m"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_z_centers_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_thickness_m"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_thickness_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.slice_is_cl"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.slice_is_cl</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.n_slices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.n_slices</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.SpatialSliceMap.n_ccl_slices"><code class="docutils literal notranslate"><span class="pre">SpatialSliceMap.n_ccl_slices</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.apply_bridge_to_params"><code class="docutils literal notranslate"><span class="pre">apply_bridge_to_params()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.build_spatial_slice_map"><code class="docutils literal notranslate"><span class="pre">build_spatial_slice_map()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.homogenize_effective_properties"><code class="docutils literal notranslate"><span class="pre">homogenize_effective_properties()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.pava_isotonic"><code class="docutils literal notranslate"><span class="pre">pava_isotonic()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.run_online_coupled_cold_start"><code class="docutils literal notranslate"><span class="pre">run_online_coupled_cold_start()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.bridge.to_macro_closures"><code class="docutils literal notranslate"><span class="pre">to_macro_closures()</span></code></a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

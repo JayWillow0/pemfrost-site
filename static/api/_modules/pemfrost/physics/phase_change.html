@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.physics.phase_change &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/physics/phase_change';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/physics/phase_change.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.physics.phase_change</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.physics.phase_change</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Supercooled water freezing, nucleation, and mass-conserving PhaseChangeGraph.</span>
+
+<span class="sd">All phase-change networks are assembled from directed donor-&gt;acceptor edges:</span>
+<span class="sd">every edge adds ``-rate`` to ``donor`` and ``+rate`` to ``acceptor``, so total</span>
+<span class="sd">water conservation holds identically by construction.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">Mapping</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core</span><span class="w"> </span><span class="kn">import</span> <span class="n">ops</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.exceptions</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConservationError</span><span class="p">,</span> <span class="n">ParameterError</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.registry</span><span class="w"> </span><span class="kn">import</span> <span class="n">register_correlation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.physics.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">K_BOLTZMANN</span><span class="p">,</span> <span class="n">L_FUS_REF</span><span class="p">,</span> <span class="n">M_H2O</span><span class="p">,</span> <span class="n">R_GAS</span><span class="p">,</span> <span class="n">T_MELT_WATER</span>
+
+<span class="n">RateCallable</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">],</span> <span class="n">Any</span><span class="p">]</span>
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Freeze temperature depression</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="freeze_temperature_constant">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.freeze_temperature_constant">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.freeze_temperature"</span><span class="p">,</span> <span class="s2">"constant"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">freeze_temperature_constant</span><span class="p">(</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">theta_rad</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Bulk freezing temperature of water [K] (default 273.15 K)."""</span>
+    <span class="k">return</span> <span class="n">t_freeze_k</span></div>
+
+
+
+<div class="viewcode-block" id="freeze_temperature_gibbs_thomson">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.freeze_temperature_gibbs_thomson">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.freeze_temperature"</span><span class="p">,</span> <span class="s2">"gibbs_thomson"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">freeze_temperature_gibbs_thomson</span><span class="p">(</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">theta_rad</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">t_bulk_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">sigma_il_n_per_m</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0317</span><span class="p">,</span>
+    <span class="n">rho_ice_kg_per_m3</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">917.0</span><span class="p">,</span>
+    <span class="n">l_fus_j_per_kg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">L_FUS_REF</span><span class="p">,</span>
+    <span class="n">max_depression_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">40.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Gibbs–Thomson freezing-point depression in confined catalyst/MPL pores.</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\Delta T_f(r_p, \\theta) = \\frac{2 T_m \\sigma_{il} |\\cos\\theta|}{\\rho_i L_{\\text{fus}} r_p},</span>
+<span class="sd">        \\quad T_f = T_m - \\Delta T_f</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    r_pore_m : float, ndarray, or CasADi expression</span>
+<span class="sd">        Pore radius [m] (strictly positive).</span>
+<span class="sd">    theta_rad : float, ndarray, or CasADi expression</span>
+<span class="sd">        Liquid-solid contact angle [rad].</span>
+<span class="sd">    sigma_il_n_per_m : float</span>
+<span class="sd">        Ice–liquid interfacial energy [J/m^2] (default 0.0317 J/m^2).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Depressed freezing temperature [K].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    A. A. Petrov &amp; I. Furó, *Prog. Nucl. Magn. Reson. Spectrosc.* 54 (2009) 97–122.</span>
+<span class="sd">    """</span>
+    <span class="n">r_safe</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">r_pore_m</span><span class="p">,</span> <span class="mf">1e-10</span><span class="p">)</span>
+    <span class="n">dt_f</span> <span class="o">=</span> <span class="p">(</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">t_bulk_k</span> <span class="o">*</span> <span class="n">sigma_il_n_per_m</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">ops</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta_rad</span><span class="p">)))</span> <span class="o">/</span> <span class="p">(</span>
+        <span class="n">rho_ice_kg_per_m3</span> <span class="o">*</span> <span class="n">l_fus_j_per_kg</span> <span class="o">*</span> <span class="n">r_safe</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">t_bulk_k</span> <span class="o">-</span> <span class="n">ops</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">dt_f</span><span class="p">,</span> <span class="n">max_depression_k</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Nucleation / freezing activation gates</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="nucleation_smooth_gate">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.nucleation_smooth_gate">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.nucleation_model"</span><span class="p">,</span> <span class="s2">"smooth_gate"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">nucleation_smooth_gate</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">gate_width_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.05</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2 smooth freezing gate transitioning from 0 (above ``T_f``) to 1 (below ``T_f - w``).</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Local temperature [K].</span>
+<span class="sd">    t_freeze_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Equilibrium freezing temperature [K].</span>
+<span class="sd">    gate_width_k : float</span>
+<span class="sd">        Transition band width [K] (default 0.05 K).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Dimensionless freezing gate in ``[0, 1]``.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">gate_width_k</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="melting_smooth_gate">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.melting_smooth_gate">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">melting_smooth_gate</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">gate_width_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.05</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2 thermodynamic melting gate transitioning from 0 (``T &lt;= T_f``) to 1 (``T &gt;= T_f + w``).</span>
+
+<span class="sd">    Thermodynamic melting of existing ice depends strictly on equilibrium</span>
+<span class="sd">    superheating ``T - T_f &gt; 0`` and is independent of any primary freezing</span>
+<span class="sd">    nucleation barrier (supercooling threshold or heterogeneous CNT barrier).</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Local temperature [K].</span>
+<span class="sd">    t_freeze_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Equilibrium melting/freezing temperature [K].</span>
+<span class="sd">    gate_width_k : float</span>
+<span class="sd">        Transition band width [K] (default 0.05 K).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Dimensionless melting gate in ``[0, 1]`` (identically 0 for ``T &lt;= T_f``).</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">temperature_k</span> <span class="o">-</span> <span class="n">t_freeze_k</span><span class="p">,</span> <span class="n">gate_width_k</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="nucleation_supercooling_trigger">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.nucleation_supercooling_trigger">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.nucleation_model"</span><span class="p">,</span> <span class="s2">"supercooling_trigger"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">nucleation_supercooling_trigger</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">supercooling_threshold_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">5.0</span><span class="p">,</span>
+    <span class="n">gate_width_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Delayed freezing trigger representing metastable supercooled liquid water.</span>
+
+<span class="sd">    Remains zero until supercooling ``T_f - T`` exceeds ``supercooling_threshold_k``,</span>
+<span class="sd">    then activates smoothly over ``gate_width_k``.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">((</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">)</span> <span class="o">-</span> <span class="n">supercooling_threshold_k</span><span class="p">,</span> <span class="n">gate_width_k</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="cnt_heterogeneous_nucleation_rate_m2_s">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.cnt_heterogeneous_nucleation_rate_m2_s">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cnt_heterogeneous_nucleation_rate_m2_s</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">sigma_il_n_per_m</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0317</span><span class="p">,</span>
+    <span class="n">rho_ice_kg_per_m3</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">917.0</span><span class="p">,</span>
+    <span class="n">l_fus_j_per_kg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">L_FUS_REF</span><span class="p">,</span>
+    <span class="n">contact_factor</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.02</span><span class="p">,</span>
+    <span class="n">j0_m2_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0e28</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Physical heterogeneous Classical Nucleation Theory (CNT) surface rate :math:`J_s` [m^-2 s^-1].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\Delta G^*_{\\text{het}} = \\frac{16\\pi \\sigma_{il}^3 f(\\theta_c)}</span>
+<span class="sd">        {3 (\\rho_i L_{\\text{fus}} \\Delta T / T_f)^2},</span>
+<span class="sd">        \\quad J_s(T, T_f) = J_0 \\exp\\left(-\\frac{\\Delta G^*_{\\text{het}}}{k_B T}\\right)</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Local temperature [K].</span>
+<span class="sd">    t_freeze_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Equilibrium freezing temperature :math:`T_f` [K].</span>
+<span class="sd">    sigma_il_n_per_m : float</span>
+<span class="sd">        Ice-liquid interfacial tension [N/m] (default 0.0317 N/m).</span>
+<span class="sd">    rho_ice_kg_per_m3 : float</span>
+<span class="sd">        Ice mass density [kg/m^3] (default 917.0 kg/m^3).</span>
+<span class="sd">    l_fus_j_per_kg : float</span>
+<span class="sd">        Latent heat of fusion [J/kg].</span>
+<span class="sd">    contact_factor : float</span>
+<span class="sd">        Heterogeneous catalytic wetting potency :math:`f(\\theta_c) \\in (0, 1]`</span>
+<span class="sd">        (assumption calibrated to PEMFC carbon/ionomer cold-start onset near -6 to -10 degC).</span>
+<span class="sd">    j0_m2_s : float</span>
+<span class="sd">        Pre-exponential heterogeneous surface attempt frequency [m^-2 s^-1]</span>
+<span class="sd">        (default ``1e28 m^-2 s^-1``; Pruppacher &amp; Klett 2010).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Surface nucleation rate :math:`J_s` [m^-2 s^-1] (identically 0 for ``T &gt;= T_f``).</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    H. R. Pruppacher &amp; J. D. Klett, *Microphysics of Clouds and Precipitation* (2010);</span>
+<span class="sd">    M. Zang et al., *Energy* 271 (2023) 126993.</span>
+<span class="sd">    """</span>
+    <span class="n">dt_sc</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">dg_v</span> <span class="o">=</span> <span class="n">rho_ice_kg_per_m3</span> <span class="o">*</span> <span class="n">l_fus_j_per_kg</span> <span class="o">*</span> <span class="n">dt_sc</span> <span class="o">/</span> <span class="n">t_freeze_k</span>
+    <span class="n">barrier</span> <span class="o">=</span> <span class="p">(</span><span class="mf">16.0</span> <span class="o">*</span> <span class="mf">3.141592653589793</span> <span class="o">*</span> <span class="p">(</span><span class="n">sigma_il_n_per_m</span><span class="o">**</span><span class="mi">3</span><span class="p">)</span> <span class="o">*</span> <span class="n">contact_factor</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span>
+        <span class="mf">3.0</span> <span class="o">*</span> <span class="n">dg_v</span> <span class="o">*</span> <span class="n">dg_v</span>
+    <span class="p">)</span>
+    <span class="n">exponent</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">barrier</span> <span class="o">/</span> <span class="p">(</span><span class="n">K_BOLTZMANN</span> <span class="o">*</span> <span class="n">temperature_k</span><span class="p">),</span> <span class="mf">700.0</span><span class="p">)</span>
+    <span class="n">gate</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">gate</span> <span class="o">*</span> <span class="n">j0_m2_s</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">exponent</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="nucleation_cnt_barrier_gate">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.nucleation_cnt_barrier_gate">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.nucleation_model"</span><span class="p">,</span> <span class="s2">"cnt_barrier_gate"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"phase.nucleation_model"</span><span class="p">,</span> <span class="s2">"cnt_heterogeneous"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">nucleation_cnt_barrier_gate</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">t_freeze_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">sigma_il_n_per_m</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0317</span><span class="p">,</span>
+    <span class="n">rho_ice_kg_per_m3</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">917.0</span><span class="p">,</span>
+    <span class="n">l_fus_j_per_kg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">L_FUS_REF</span><span class="p">,</span>
+    <span class="n">contact_factor</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.02</span><span class="p">,</span>
+    <span class="n">prefactor</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0e14</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Continuum CNT barrier-based freezing activation gate in ``[0, 1]``.</span>
+
+<span class="sd">    Note</span>
+<span class="sd">    ----</span>
+<span class="sd">    This is a deterministic continuum barrier-based activation factor suitable for</span>
+<span class="sd">    smooth macroscale DAE integration (representing :math:`1 - \\exp(-J_s A_{\\text{eff}} \\tau)`</span>
+<span class="sd">    at a lumped pore area-time scale ``prefactor``). For discrete stochastic</span>
+<span class="sd">    Poisson nucleation events per pore, use ``nucleation_mode="cnt_stochastic"``</span>
+<span class="sd">    in pore-network simulations backed by :func:`cnt_heterogeneous_nucleation_rate_m2_s`.</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\Delta G^*_{\\text{het}} = \\frac{16\\pi \\sigma_{il}^3 f(\\theta_{\\text{ice}})}{3 (\\rho_i L_{\\text{fus}} \\Delta T / T_m)^2},</span>
+<span class="sd">        \\quad g_{\\text{nuc}} = 1 - \\exp\\left(-A_0 \\exp\\left(-\\frac{\\Delta G^*_{\\text{het}}}{k_B T}\\right)\\right)</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    contact_factor : float</span>
+<span class="sd">        Heterogeneous geometric catalytic factor :math:`f(\\theta_{\\text{ice}}) \\in (0, 1]`.</span>
+<span class="sd">    prefactor : float</span>
+<span class="sd">        Dimensionless lumped attempt scale :math:`J_0 A_{\\text{eff}} \\tau_{\\text{char}}`</span>
+<span class="sd">        (assumption: ``1e14`` aligns smooth activation onset near 8-9 K supercooling).</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    H. R. Pruppacher &amp; J. D. Klett, *Microphysics of Clouds and Precipitation* (2010).</span>
+<span class="sd">    """</span>
+    <span class="n">dt_sc</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">dg_v</span> <span class="o">=</span> <span class="n">rho_ice_kg_per_m3</span> <span class="o">*</span> <span class="n">l_fus_j_per_kg</span> <span class="o">*</span> <span class="n">dt_sc</span> <span class="o">/</span> <span class="n">t_freeze_k</span>
+    <span class="n">barrier</span> <span class="o">=</span> <span class="p">(</span><span class="mf">16.0</span> <span class="o">*</span> <span class="mf">3.141592653589793</span> <span class="o">*</span> <span class="p">(</span><span class="n">sigma_il_n_per_m</span><span class="o">**</span><span class="mi">3</span><span class="p">)</span> <span class="o">*</span> <span class="n">contact_factor</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span>
+        <span class="mf">3.0</span> <span class="o">*</span> <span class="n">dg_v</span> <span class="o">*</span> <span class="n">dg_v</span>
+    <span class="p">)</span>
+    <span class="n">exponent</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">barrier</span> <span class="o">/</span> <span class="p">(</span><span class="n">K_BOLTZMANN</span> <span class="o">*</span> <span class="n">temperature_k</span><span class="p">),</span> <span class="mf">700.0</span><span class="p">)</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">prefactor</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">exponent</span><span class="p">)</span>
+    <span class="n">gate</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">t_freeze_k</span> <span class="o">-</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">gate</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">raw</span><span class="p">))</span></div>
+
+
+
+<span class="c1"># Backward-compatible alias</span>
+<span class="n">nucleation_cnt_heterogeneous</span> <span class="o">=</span> <span class="n">nucleation_cnt_barrier_gate</span>
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Product water weights validation</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="resolve_product_water_weights">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.resolve_product_water_weights">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">resolve_product_water_weights</span><span class="p">(</span>
+    <span class="n">weights_spec</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">tol</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-9</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Resolve and validate cathode product-water phase weights ``(w_n, w_l, w_v)``.</span>
+
+<span class="sd">    Weights must be non-negative and sum identically to 1.0 for numeric tuples.</span>
+<span class="sd">    """</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">weights_spec</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">params</span><span class="p">)</span> <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">weights_spec</span><span class="p">)</span> <span class="k">else</span> <span class="n">weights_spec</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">raw</span><span class="p">,</span> <span class="p">(</span><span class="nb">tuple</span><span class="p">,</span> <span class="nb">list</span><span class="p">))</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">3</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"electrochem.product_water_weights must be a 3-tuple (w_n, w_l, w_v), got </span><span class="si">{</span><span class="n">raw</span><span class="si">!r}</span><span class="s2">."</span>
+        <span class="p">)</span>
+    <span class="n">w_n</span><span class="p">,</span> <span class="n">w_l</span><span class="p">,</span> <span class="n">w_v</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">raw</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">raw</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">ops</span><span class="o">.</span><span class="n">is_casadi</span><span class="p">(</span><span class="n">w_n</span><span class="p">,</span> <span class="n">w_l</span><span class="p">,</span> <span class="n">w_v</span><span class="p">):</span>
+        <span class="n">vals</span> <span class="o">=</span> <span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">w_n</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">w_l</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">w_v</span><span class="p">))</span>
+        <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">v</span> <span class="o">&lt;</span> <span class="o">-</span><span class="n">tol</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">vals</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Product water weights must be non-negative, got </span><span class="si">{</span><span class="n">vals</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">total</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">tol</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">ConservationError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"Product water weights must sum to 1.0 for water conservation, got </span><span class="si">{</span><span class="n">total</span><span class="si">:</span><span class="s2">.12g</span><span class="si">}</span><span class="s2">."</span>
+            <span class="p">)</span>
+        <span class="k">return</span> <span class="n">vals</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">w_n</span><span class="p">,</span> <span class="n">w_l</span><span class="p">,</span> <span class="n">w_v</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Directed mass-conserving PhaseChangeGraph</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+<span class="n">ALL_WATER_PHASES</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"n"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="s2">"v"</span><span class="p">,</span> <span class="s2">"l"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="PhaseChangeEdge">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeEdge">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PhaseChangeEdge</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Single directed phase-change edge ``donor -&gt; acceptor`` [mol/(m^3*s)]."""</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">donor</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">acceptor</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">rate_fn</span><span class="p">:</span> <span class="n">RateCallable</span>
+    <span class="n">domains</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>  <span class="c1"># e.g. ("CL",), ("CL", "MEM"), ("GDL", "MPL", "CL")</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_nv</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ionomer water ``n`` &lt;-&gt; pore vapor ``v`` mass transfer (CL) [mol/(m^3*s)]."""</span>
+    <span class="n">k_nv</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_nv"</span><span class="p">]</span>
+    <span class="n">c_ion_site</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"c_ion_site"</span><span class="p">]</span>  <span class="c1"># omega_ion * rho_m / EW [mol_SO3/m^3]</span>
+    <span class="n">lam</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]</span>
+    <span class="n">lam_eq</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam_eq"</span><span class="p">]</span>
+    <span class="n">q_n</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_n"</span><span class="p">]</span>
+    <span class="n">q_v</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_v"</span><span class="p">]</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">k_nv</span> <span class="o">*</span> <span class="n">c_ion_site</span> <span class="o">*</span> <span class="p">(</span><span class="n">lam</span> <span class="o">-</span> <span class="n">lam_eq</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">raw</span><span class="p">,</span> <span class="n">q_n</span><span class="p">,</span> <span class="n">q_v</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">100.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_nl</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ionomer water ``n`` &lt;-&gt; pore liquid ``l`` mass transfer (CL) [mol/(m^3*s)].</span>
+
+<span class="sd">    Below 273.15 K, the ionomer saturation limit drops to ``lam_sat(T)``; excess</span>
+<span class="sd">    dissolved water in the porous CL precipitates into the pore space as</span>
+<span class="sd">    (supercooled) liquid water ``q_l``, which subsequently freezes to pore ice</span>
+<span class="sd">    ``q_i`` via edge ``li`` or migrates by capillary transport.</span>
+<span class="sd">    """</span>
+    <span class="n">k_nl</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_nl"</span><span class="p">]</span>
+    <span class="n">c_ion_site</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"c_ion_site"</span><span class="p">]</span>
+    <span class="n">lam</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]</span>
+    <span class="n">lam_thresh</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">state</span><span class="p">[</span><span class="s2">"lam_liq_eq"</span><span class="p">],</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam_sat"</span><span class="p">])</span>
+    <span class="n">s_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"s_l"</span><span class="p">]</span>
+    <span class="n">q_n</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_n"</span><span class="p">]</span>
+    <span class="n">q_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_l"</span><span class="p">]</span>
+    <span class="c1"># Forward desorption when lam &gt; lam_thresh; reverse absorption requires liquid present (C2 zero-exact ramp)</span>
+    <span class="n">raw_fwd</span> <span class="o">=</span> <span class="n">k_nl</span> <span class="o">*</span> <span class="n">c_ion_site</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="n">lam</span> <span class="o">-</span> <span class="n">lam_thresh</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">raw_rev</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">k_nl</span> <span class="o">*</span> <span class="n">c_ion_site</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="n">lam_thresh</span> <span class="o">-</span> <span class="n">lam</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">s_l</span><span class="p">,</span> <span class="mf">1e-4</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">raw_fwd</span> <span class="o">-</span> <span class="n">raw_rev</span><span class="p">,</span> <span class="n">q_n</span><span class="p">,</span> <span class="n">q_l</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">100.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_resolve_melt_gate</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return thermodynamic melting gate (0 for ``T &lt;= T_f``), decoupled from nucleation barrier."""</span>
+    <span class="k">if</span> <span class="s2">"melt_gate"</span> <span class="ow">in</span> <span class="n">state</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">state</span><span class="p">[</span><span class="s2">"melt_gate"</span><span class="p">]</span>
+    <span class="n">t_f</span> <span class="o">=</span> <span class="n">state</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"t_freeze"</span><span class="p">,</span> <span class="n">T_MELT_WATER</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">melting_smooth_gate</span><span class="p">(</span><span class="n">state</span><span class="p">[</span><span class="s2">"T"</span><span class="p">],</span> <span class="n">t_f</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_resolve_subzero_gate</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return equilibrium sub-freezing gate (1 for ``T &lt; T_f``, 0 for ``T &gt;= T_f``)."""</span>
+    <span class="k">if</span> <span class="s2">"subzero_gate"</span> <span class="ow">in</span> <span class="n">state</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">state</span><span class="p">[</span><span class="s2">"subzero_gate"</span><span class="p">]</span>
+    <span class="n">t_f</span> <span class="o">=</span> <span class="n">state</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"t_freeze"</span><span class="p">,</span> <span class="n">T_MELT_WATER</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">nucleation_smooth_gate</span><span class="p">(</span><span class="n">state</span><span class="p">[</span><span class="s2">"T"</span><span class="p">],</span> <span class="n">t_f</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_nf</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ionomer water ``n`` &lt;-&gt; frozen membrane water ``f`` (CL &amp; MEM) [mol/(m^3*s)].</span>
+
+<span class="sd">    Primary freezing in ice-free ionomer is gated by ``freeze_gate`` (nucleation</span>
+<span class="sd">    model); once frozen membrane water is present, further freezing proceeds</span>
+<span class="sd">    thermodynamically whenever ``T &lt; T_f``. Melting is governed strictly by</span>
+<span class="sd">    ``melt_gate`` (``T &gt; T_f``) so existing frozen water stays stable below ``T_f``.</span>
+<span class="sd">    """</span>
+    <span class="n">k_nf_freeze</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_nf_freeze"</span><span class="p">]</span>
+    <span class="n">k_nf_melt</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_nf_melt"</span><span class="p">]</span>
+    <span class="n">c_ion_site</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"c_ion_site"</span><span class="p">]</span>
+    <span class="n">lam</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]</span>
+    <span class="n">lam_sat</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"lam_sat"</span><span class="p">]</span>
+    <span class="n">freeze_gate</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"freeze_gate"</span><span class="p">]</span>
+    <span class="n">melt_gate</span> <span class="o">=</span> <span class="n">_resolve_melt_gate</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">subzero_gate</span> <span class="o">=</span> <span class="n">_resolve_subzero_gate</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">q_n</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_n"</span><span class="p">]</span>
+    <span class="n">q_f</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_f"</span><span class="p">]</span>
+    <span class="n">seeded</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">q_f</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">eff_freeze</span> <span class="o">=</span> <span class="n">freeze_gate</span> <span class="o">+</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">freeze_gate</span><span class="p">)</span> <span class="o">*</span> <span class="n">subzero_gate</span> <span class="o">*</span> <span class="n">seeded</span>
+    <span class="n">r_freeze</span> <span class="o">=</span> <span class="n">eff_freeze</span> <span class="o">*</span> <span class="n">k_nf_freeze</span> <span class="o">*</span> <span class="n">c_ion_site</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="n">lam</span> <span class="o">-</span> <span class="n">lam_sat</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">r_melt</span> <span class="o">=</span> <span class="n">melt_gate</span> <span class="o">*</span> <span class="n">k_nf_melt</span> <span class="o">*</span> <span class="n">q_f</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">r_freeze</span> <span class="o">-</span> <span class="n">r_melt</span><span class="p">,</span> <span class="n">q_n</span><span class="p">,</span> <span class="n">q_f</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">100.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_vl</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Pore vapor ``v`` &lt;-&gt; pore liquid ``l`` condensation/evaporation [mol/(m^3*s)]."""</span>
+    <span class="n">k_cond</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_vl_cond"</span><span class="p">]</span>
+    <span class="n">k_evap</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_vl_evap"</span><span class="p">]</span>
+    <span class="n">p_v</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"p_v"</span><span class="p">]</span>
+    <span class="n">p_sat_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"p_sat_l"</span><span class="p">]</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"T"</span><span class="p">]</span>
+    <span class="n">eps_gas</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"eps_gas"</span><span class="p">]</span>
+    <span class="n">s_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"s_l"</span><span class="p">]</span>
+    <span class="n">q_v</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_v"</span><span class="p">]</span>
+    <span class="n">q_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_l"</span><span class="p">]</span>
+    <span class="n">dp</span> <span class="o">=</span> <span class="n">p_v</span> <span class="o">-</span> <span class="n">p_sat_l</span>
+    <span class="n">r_cond</span> <span class="o">=</span> <span class="n">k_cond</span> <span class="o">*</span> <span class="n">eps_gas</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="n">dp</span><span class="p">,</span> <span class="mf">1e-1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_GAS</span> <span class="o">*</span> <span class="n">t</span><span class="p">)</span>
+    <span class="n">r_evap</span> <span class="o">=</span> <span class="n">k_evap</span> <span class="o">*</span> <span class="n">state</span><span class="p">[</span><span class="s2">"eps"</span><span class="p">]</span> <span class="o">*</span> <span class="n">s_l</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="o">-</span><span class="n">dp</span><span class="p">,</span> <span class="mf">1e-1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_GAS</span> <span class="o">*</span> <span class="n">t</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">r_cond</span> <span class="o">-</span> <span class="n">r_evap</span><span class="p">,</span> <span class="n">q_v</span><span class="p">,</span> <span class="n">q_l</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_vi</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Pore vapor ``v`` &lt;-&gt; pore ice ``i`` desublimation/sublimation [mol/(m^3*s)].</span>
+
+<span class="sd">    In ice-free pores, desublimation is gated by ``freeze_gate``; once ice is</span>
+<span class="sd">    present (``s_i &gt; 0``), vapor deposits thermodynamically at any ``T &lt; T_f``.</span>
+<span class="sd">    """</span>
+    <span class="n">k_desub</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_vi_desub"</span><span class="p">]</span>
+    <span class="n">k_sub</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_vi_sub"</span><span class="p">]</span>
+    <span class="n">p_v</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"p_v"</span><span class="p">]</span>
+    <span class="n">p_sat_i</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"p_sat_i"</span><span class="p">]</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"T"</span><span class="p">]</span>
+    <span class="n">eps_gas</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"eps_gas"</span><span class="p">]</span>
+    <span class="n">s_i</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"s_i"</span><span class="p">]</span>
+    <span class="n">freeze_gate</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"freeze_gate"</span><span class="p">]</span>
+    <span class="n">subzero_gate</span> <span class="o">=</span> <span class="n">_resolve_subzero_gate</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">q_v</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_v"</span><span class="p">]</span>
+    <span class="n">q_i</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_i"</span><span class="p">]</span>
+    <span class="n">dp</span> <span class="o">=</span> <span class="n">p_v</span> <span class="o">-</span> <span class="n">p_sat_i</span>
+    <span class="n">seeded</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">s_i</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">eff_desub</span> <span class="o">=</span> <span class="n">freeze_gate</span> <span class="o">+</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">freeze_gate</span><span class="p">)</span> <span class="o">*</span> <span class="n">subzero_gate</span> <span class="o">*</span> <span class="n">seeded</span>
+    <span class="n">r_desub</span> <span class="o">=</span> <span class="n">eff_desub</span> <span class="o">*</span> <span class="n">k_desub</span> <span class="o">*</span> <span class="n">eps_gas</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="n">dp</span><span class="p">,</span> <span class="mf">1e-1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_GAS</span> <span class="o">*</span> <span class="n">t</span><span class="p">)</span>
+    <span class="n">r_sub</span> <span class="o">=</span> <span class="n">k_sub</span> <span class="o">*</span> <span class="n">state</span><span class="p">[</span><span class="s2">"eps"</span><span class="p">]</span> <span class="o">*</span> <span class="n">s_i</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_relu</span><span class="p">(</span><span class="o">-</span><span class="n">dp</span><span class="p">,</span> <span class="mf">1e-1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">R_GAS</span> <span class="o">*</span> <span class="n">t</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">r_desub</span> <span class="o">-</span> <span class="n">r_sub</span><span class="p">,</span> <span class="n">q_v</span><span class="p">,</span> <span class="n">q_i</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_default_rate_li</span><span class="p">(</span><span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Pore liquid ``l`` &lt;-&gt; pore ice ``i`` freezing/melting [mol/(m^3*s)].</span>
+
+<span class="sd">    Primary freezing in ice-free pores is gated by ``freeze_gate``; when ice</span>
+<span class="sd">    already exists (``s_i &gt; 0``), crystal growth proceeds thermodynamically for</span>
+<span class="sd">    ``T &lt; T_f``. Melting is governed strictly by ``melt_gate`` (``T &gt; T_f``),</span>
+<span class="sd">    preventing unphysical melting of existing ice inside metastable supercooled</span>
+<span class="sd">    temperature bands.</span>
+<span class="sd">    """</span>
+    <span class="n">k_freeze</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_li_freeze"</span><span class="p">]</span>
+    <span class="n">k_melt</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"k_li_melt"</span><span class="p">]</span>
+    <span class="n">freeze_gate</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"freeze_gate"</span><span class="p">]</span>
+    <span class="n">melt_gate</span> <span class="o">=</span> <span class="n">_resolve_melt_gate</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">subzero_gate</span> <span class="o">=</span> <span class="n">_resolve_subzero_gate</span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+    <span class="n">s_i</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"s_i"</span><span class="p">]</span>
+    <span class="n">q_l</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_l"</span><span class="p">]</span>
+    <span class="n">q_i</span> <span class="o">=</span> <span class="n">state</span><span class="p">[</span><span class="s2">"q_i"</span><span class="p">]</span>
+    <span class="n">seeded</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_step</span><span class="p">(</span><span class="n">s_i</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="n">eff_freeze</span> <span class="o">=</span> <span class="n">freeze_gate</span> <span class="o">+</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">freeze_gate</span><span class="p">)</span> <span class="o">*</span> <span class="n">subzero_gate</span> <span class="o">*</span> <span class="n">seeded</span>
+    <span class="n">r_freeze</span> <span class="o">=</span> <span class="n">eff_freeze</span> <span class="o">*</span> <span class="n">k_freeze</span> <span class="o">*</span> <span class="n">q_l</span>
+    <span class="n">r_melt</span> <span class="o">=</span> <span class="n">melt_gate</span> <span class="o">*</span> <span class="n">k_melt</span> <span class="o">*</span> <span class="n">q_i</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_donor</span><span class="p">(</span><span class="n">r_freeze</span> <span class="o">-</span> <span class="n">r_melt</span><span class="p">,</span> <span class="n">q_l</span><span class="p">,</span> <span class="n">q_i</span><span class="p">,</span> <span class="n">ref</span><span class="o">=</span><span class="mf">100.0</span><span class="p">,</span> <span class="n">rel_eps</span><span class="o">=</span><span class="mf">1e-6</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">PhaseChangeGraph</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Directed, water-conserving multiphase transfer graph.</span>
+
+<span class="sd">    During assembly, each edge ``(donor, acceptor)`` contributes ``-r`` to</span>
+<span class="sd">    ``donor`` and ``+r`` to ``acceptor``, guaranteeing exact pointwise total</span>
+<span class="sd">    water conservation for any user-defined edge set.</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">edges</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">PhaseChangeEdge</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">PhaseChangeEdge</span><span class="p">]</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">edges</span><span class="p">)</span>
+
+<div class="viewcode-block" id="PhaseChangeGraph.default">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.default">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">default</span><span class="p">(</span><span class="bp">cls</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PhaseChangeGraph</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Create the standard 6-edge cold-start phase-change graph."""</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+            <span class="p">[</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"nv"</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">,</span> <span class="s2">"v"</span><span class="p">,</span> <span class="n">_default_rate_nv</span><span class="p">,</span> <span class="p">(</span><span class="s2">"CL"</span><span class="p">,)),</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"nl"</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">,</span> <span class="s2">"l"</span><span class="p">,</span> <span class="n">_default_rate_nl</span><span class="p">,</span> <span class="p">(</span><span class="s2">"CL"</span><span class="p">,)),</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"nf"</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">,</span> <span class="s2">"f"</span><span class="p">,</span> <span class="n">_default_rate_nf</span><span class="p">,</span> <span class="p">(</span><span class="s2">"MEM"</span><span class="p">,)),</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"vl"</span><span class="p">,</span> <span class="s2">"v"</span><span class="p">,</span> <span class="s2">"l"</span><span class="p">,</span> <span class="n">_default_rate_vl</span><span class="p">,</span> <span class="p">(</span><span class="s2">"GDL"</span><span class="p">,</span> <span class="s2">"MPL"</span><span class="p">,</span> <span class="s2">"CL"</span><span class="p">)),</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"vi"</span><span class="p">,</span> <span class="s2">"v"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">,</span> <span class="n">_default_rate_vi</span><span class="p">,</span> <span class="p">(</span><span class="s2">"GDL"</span><span class="p">,</span> <span class="s2">"MPL"</span><span class="p">,</span> <span class="s2">"CL"</span><span class="p">)),</span>
+                <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="s2">"li"</span><span class="p">,</span> <span class="s2">"l"</span><span class="p">,</span> <span class="s2">"i"</span><span class="p">,</span> <span class="n">_default_rate_li</span><span class="p">,</span> <span class="p">(</span><span class="s2">"GDL"</span><span class="p">,</span> <span class="s2">"MPL"</span><span class="p">,</span> <span class="s2">"CL"</span><span class="p">)),</span>
+            <span class="p">]</span>
+        <span class="p">)</span></div>
+
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">edges</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">PhaseChangeEdge</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Tuple of directed phase-change edges in this graph."""</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">)</span>
+
+<div class="viewcode-block" id="PhaseChangeGraph.phases">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.phases">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">phases</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Return ordered tuple of all water phase keys represented in this graph."""</span>
+        <span class="n">seen</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">ALL_WATER_PHASES</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">donor</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">:</span>
+                <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">donor</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">acceptor</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">:</span>
+                <span class="n">seen</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">acceptor</span><span class="p">)</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">seen</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph.override">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.override">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">override</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">donor</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">acceptor</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">rate_fn</span><span class="p">:</span> <span class="n">RateCallable</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PhaseChangeGraph</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return a new graph with the edge ``donor -&gt; acceptor`` replaced."""</span>
+        <span class="n">found</span> <span class="o">=</span> <span class="kc">False</span>
+        <span class="n">new_edges</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">PhaseChangeEdge</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">edge</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">edge</span><span class="o">.</span><span class="n">donor</span> <span class="o">==</span> <span class="n">donor</span> <span class="ow">and</span> <span class="n">edge</span><span class="o">.</span><span class="n">acceptor</span> <span class="o">==</span> <span class="n">acceptor</span><span class="p">:</span>
+                <span class="n">new_edges</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="n">edge</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">donor</span><span class="p">,</span> <span class="n">acceptor</span><span class="p">,</span> <span class="n">rate_fn</span><span class="p">,</span> <span class="n">edge</span><span class="o">.</span><span class="n">domains</span><span class="p">))</span>
+                <span class="n">found</span> <span class="o">=</span> <span class="kc">True</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">new_edges</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">edge</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">found</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"No phase-change edge '</span><span class="si">{</span><span class="n">donor</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="n">acceptor</span><span class="si">}</span><span class="s2">' to override."</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PhaseChangeGraph</span><span class="p">(</span><span class="n">new_edges</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph.add_edge">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.add_edge">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">add_edge</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+        <span class="n">donor</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+        <span class="n">acceptor</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+        <span class="n">rate_fn</span><span class="p">:</span> <span class="n">RateCallable</span><span class="p">,</span>
+        <span class="n">domains</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"GDL"</span><span class="p">,</span> <span class="s2">"MPL"</span><span class="p">,</span> <span class="s2">"CL"</span><span class="p">),</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PhaseChangeGraph</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return a new graph with an additional directed edge."""</span>
+        <span class="k">if</span> <span class="n">donor</span> <span class="o">==</span> <span class="n">acceptor</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="s2">"Phase-change edge donor and acceptor must differ."</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">edge</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">edge</span><span class="o">.</span><span class="n">donor</span> <span class="o">==</span> <span class="n">donor</span> <span class="ow">and</span> <span class="n">edge</span><span class="o">.</span><span class="n">acceptor</span> <span class="o">==</span> <span class="n">acceptor</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span>
+                    <span class="sa">f</span><span class="s2">"Edge '</span><span class="si">{</span><span class="n">donor</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="n">acceptor</span><span class="si">}</span><span class="s2">' already exists; use override()."</span>
+                <span class="p">)</span>
+        <span class="k">return</span> <span class="n">PhaseChangeGraph</span><span class="p">(</span>
+            <span class="p">[</span><span class="o">*</span><span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">,</span> <span class="n">PhaseChangeEdge</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">donor</span><span class="p">,</span> <span class="n">acceptor</span><span class="p">,</span> <span class="n">rate_fn</span><span class="p">,</span> <span class="n">domains</span><span class="p">)]</span>
+        <span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph.remove_edge">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.remove_edge">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">remove_edge</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">donor</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">acceptor</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PhaseChangeGraph</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return a new graph with edge ``donor -&gt; acceptor`` removed."""</span>
+        <span class="n">filtered</span> <span class="o">=</span> <span class="p">[</span><span class="n">e</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span> <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">donor</span> <span class="o">==</span> <span class="n">donor</span> <span class="ow">and</span> <span class="n">e</span><span class="o">.</span><span class="n">acceptor</span> <span class="o">==</span> <span class="n">acceptor</span><span class="p">)]</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">filtered</span><span class="p">)</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"No phase-change edge '</span><span class="si">{</span><span class="n">donor</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="n">acceptor</span><span class="si">}</span><span class="s2">' to remove."</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PhaseChangeGraph</span><span class="p">(</span><span class="n">filtered</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph.evaluate">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.evaluate">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">evaluate</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">domain_kind</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+        <span class="n">state</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span>
+        <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""Evaluate edge rates and conservative per-phase net sources for ``domain_kind``.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        edge_rates : dict[str, Any]</span>
+<span class="sd">            Mapping ``edge.name -&gt; rate`` [mol/(m^3*s)].</span>
+<span class="sd">        phase_sources : dict[str, Any]</span>
+<span class="sd">            Mapping ``phase -&gt; net_source`` [mol/(m^3*s)] summing identically to 0.</span>
+<span class="sd">        """</span>
+        <span class="n">edge_rates</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="n">phase_sources</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="n">p</span><span class="p">:</span> <span class="mf">0.0</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">phases</span><span class="p">()}</span>
+        <span class="k">for</span> <span class="n">edge</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">domain_kind</span> <span class="ow">in</span> <span class="n">edge</span><span class="o">.</span><span class="n">domains</span><span class="p">:</span>
+                <span class="n">r</span> <span class="o">=</span> <span class="n">edge</span><span class="o">.</span><span class="n">rate_fn</span><span class="p">(</span><span class="n">state</span><span class="p">,</span> <span class="n">params</span><span class="p">)</span>
+                <span class="n">edge_rates</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">r</span>
+                <span class="n">phase_sources</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">donor</span><span class="p">]</span> <span class="o">=</span> <span class="n">phase_sources</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">donor</span><span class="p">]</span> <span class="o">-</span> <span class="n">r</span>
+                <span class="n">phase_sources</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">acceptor</span><span class="p">]</span> <span class="o">=</span> <span class="n">phase_sources</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">acceptor</span><span class="p">]</span> <span class="o">+</span> <span class="n">r</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">edge_rates</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="k">return</span> <span class="n">edge_rates</span><span class="p">,</span> <span class="n">phase_sources</span></div>
+
+
+<div class="viewcode-block" id="PhaseChangeGraph.latent_heat_source">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.PhaseChangeGraph.latent_heat_source">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">latent_heat_source</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">edge_rates</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span>
+        <span class="n">enthalpies</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Compute volumetric latent heat release [W/m^3] from edge rates and molar enthalpies.</span>
+
+<span class="sd">        For a transfer ``r`` from ``donor`` to ``acceptor``, the heat released to</span>
+<span class="sd">        the sensible energy balance is ``r * (h_donor - h_acceptor)`` (positive for</span>
+<span class="sd">        exothermic condensation/freezing/desublimation where ``h_donor &gt; h_acceptor``).</span>
+<span class="sd">        """</span>
+        <span class="n">q_lat</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="k">for</span> <span class="n">edge</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_edges</span><span class="p">:</span>
+            <span class="n">r</span> <span class="o">=</span> <span class="n">edge_rates</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">edge</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+            <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">r</span><span class="p">,</span> <span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">))</span> <span class="ow">and</span> <span class="n">r</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">:</span>
+                <span class="k">continue</span>
+            <span class="n">q_lat</span> <span class="o">=</span> <span class="n">q_lat</span> <span class="o">+</span> <span class="n">r</span> <span class="o">*</span> <span class="p">(</span><span class="n">enthalpies</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">donor</span><span class="p">]</span> <span class="o">-</span> <span class="n">enthalpies</span><span class="p">[</span><span class="n">edge</span><span class="o">.</span><span class="n">acceptor</span><span class="p">])</span>
+        <span class="k">return</span> <span class="n">q_lat</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="molar_density_from_mass">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.molar_density_from_mass">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">molar_density_from_mass</span><span class="p">(</span><span class="n">rho_kg_per_m3</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Convert water mass density [kg/m^3] to molar density [mol/m^3]."""</span>
+    <span class="k">return</span> <span class="n">rho_kg_per_m3</span> <span class="o">/</span> <span class="n">M_H2O</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

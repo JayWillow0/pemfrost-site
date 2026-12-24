@@ -1,0 +1,318 @@
+[
+  {
+    "category": "capillary.k_rl",
+    "name": "cubic"
+  },
+  {
+    "category": "capillary.pc_curve",
+    "name": "leverett_j"
+  },
+  {
+    "category": "capillary.pc_curve",
+    "name": "van_genuchten"
+  },
+  {
+    "category": "electrochem.anode_kinetics",
+    "name": "asymmetric_bv"
+  },
+  {
+    "category": "electrochem.anode_kinetics",
+    "name": "symmetric_bv"
+  },
+  {
+    "category": "electrochem.cathode_kinetics",
+    "name": "agglomerate"
+  },
+  {
+    "category": "electrochem.cathode_kinetics",
+    "name": "asymmetric_bv"
+  },
+  {
+    "category": "electrochem.cathode_kinetics",
+    "name": "symmetric_bv"
+  },
+  {
+    "category": "electrochem.cathode_kinetics",
+    "name": "tafel"
+  },
+  {
+    "category": "electrochem.ecsa_availability",
+    "name": "combined_saturation"
+  },
+  {
+    "category": "electrochem.ecsa_availability",
+    "name": "hermite"
+  },
+  {
+    "category": "electrochem.ecsa_availability",
+    "name": "percolation_cutoff"
+  },
+  {
+    "category": "electrochem.ecsa_availability",
+    "name": "power_law"
+  },
+  {
+    "category": "electrochem.reversible_potential",
+    "name": "kirchhoff_thermo"
+  },
+  {
+    "category": "electrochem.reversible_potential",
+    "name": "linear_huo"
+  },
+  {
+    "category": "gas.diffusivity.h2",
+    "name": "fuller"
+  },
+  {
+    "category": "gas.diffusivity.h2",
+    "name": "power_law"
+  },
+  {
+    "category": "gas.diffusivity.h2",
+    "name": "power_law_huo2019"
+  },
+  {
+    "category": "gas.diffusivity.n2",
+    "name": "fuller"
+  },
+  {
+    "category": "gas.diffusivity.n2",
+    "name": "power_law"
+  },
+  {
+    "category": "gas.diffusivity.n2",
+    "name": "power_law_huo2019"
+  },
+  {
+    "category": "gas.diffusivity.o2",
+    "name": "fuller"
+  },
+  {
+    "category": "gas.diffusivity.o2",
+    "name": "power_law"
+  },
+  {
+    "category": "gas.diffusivity.o2",
+    "name": "power_law_huo2019"
+  },
+  {
+    "category": "gas.diffusivity.vapor",
+    "name": "fuller"
+  },
+  {
+    "category": "gas.diffusivity.vapor",
+    "name": "power_law"
+  },
+  {
+    "category": "gas.diffusivity.vapor",
+    "name": "power_law_huo2019"
+  },
+  {
+    "category": "gas.diffusivity.vapor_anode",
+    "name": "cathode_match"
+  },
+  {
+    "category": "gas.diffusivity.vapor_anode",
+    "name": "fuller"
+  },
+  {
+    "category": "gas.diffusivity.vapor_anode",
+    "name": "power_law"
+  },
+  {
+    "category": "gas.diffusivity.vapor_anode",
+    "name": "power_law_huo2019"
+  },
+  {
+    "category": "gas.effective_diffusivity_factor",
+    "name": "bruggeman"
+  },
+  {
+    "category": "gas.effective_diffusivity_factor",
+    "name": "percolation"
+  },
+  {
+    "category": "gas.rel_permeability",
+    "name": "cubic"
+  },
+  {
+    "category": "gas.viscosity",
+    "name": "constant"
+  },
+  {
+    "category": "gas.viscosity",
+    "name": "sutherland"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "huo2019_eq11_literal"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "huo2019_eq11_smooth"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "huo2019_literal"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "huo2019_smooth"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "motupally_literal"
+  },
+  {
+    "category": "ionomer.diffusivity",
+    "name": "motupally_smooth"
+  },
+  {
+    "category": "ionomer.drag_coeff",
+    "name": "springer"
+  },
+  {
+    "category": "ionomer.lambda_eq",
+    "name": "springer"
+  },
+  {
+    "category": "ionomer.lambda_sat",
+    "name": "huo2019"
+  },
+  {
+    "category": "ionomer.proton_conductivity",
+    "name": "springer"
+  },
+  {
+    "category": "micro.capillary_entry",
+    "name": "purcell_toroidal"
+  },
+  {
+    "category": "micro.capillary_entry",
+    "name": "washburn"
+  },
+  {
+    "category": "micro.ice_growth_rule",
+    "name": "pore_filling"
+  },
+  {
+    "category": "micro.ice_growth_rule",
+    "name": "throat_plugging"
+  },
+  {
+    "category": "micro.ice_growth_rule",
+    "name": "wall_film"
+  },
+  {
+    "category": "micro.throat_gas_conductance",
+    "name": "bosanquet"
+  },
+  {
+    "category": "micro.throat_gas_conductance",
+    "name": "bosanquet_restricted"
+  },
+  {
+    "category": "micro.tpb_deactivation",
+    "name": "areal_loading"
+  },
+  {
+    "category": "micro.tpb_deactivation",
+    "name": "film_thickness"
+  },
+  {
+    "category": "micro.tpb_deactivation",
+    "name": "volume_saturation"
+  },
+  {
+    "category": "phase.freeze_temperature",
+    "name": "constant"
+  },
+  {
+    "category": "phase.freeze_temperature",
+    "name": "gibbs_thomson"
+  },
+  {
+    "category": "phase.nucleation_model",
+    "name": "cnt_barrier_gate"
+  },
+  {
+    "category": "phase.nucleation_model",
+    "name": "cnt_heterogeneous"
+  },
+  {
+    "category": "phase.nucleation_model",
+    "name": "smooth_gate"
+  },
+  {
+    "category": "phase.nucleation_model",
+    "name": "supercooling_trigger"
+  },
+  {
+    "category": "thermal.effective_conductivity",
+    "name": "dry_constant"
+  },
+  {
+    "category": "thermal.effective_conductivity",
+    "name": "volume_mixture"
+  },
+  {
+    "category": "thermal.latent.fusion",
+    "name": "kirchhoff"
+  },
+  {
+    "category": "thermal.latent.sublimation",
+    "name": "kirchhoff"
+  },
+  {
+    "category": "thermal.latent.vaporization",
+    "name": "kirchhoff"
+  },
+  {
+    "category": "thermal.reaction_entropy",
+    "name": "constant"
+  },
+  {
+    "category": "thermo.p_sat_ice",
+    "name": "huo2019"
+  },
+  {
+    "category": "thermo.p_sat_ice",
+    "name": "murphy_koop_ice"
+  },
+  {
+    "category": "thermo.p_sat_liquid",
+    "name": "huo2019"
+  },
+  {
+    "category": "thermo.p_sat_liquid",
+    "name": "murphy_koop_liquid"
+  },
+  {
+    "category": "water.density_ice",
+    "name": "constant"
+  },
+  {
+    "category": "water.density_ice",
+    "name": "huo2019"
+  },
+  {
+    "category": "water.density_liquid",
+    "name": "constant"
+  },
+  {
+    "category": "water.density_liquid",
+    "name": "huo2019"
+  },
+  {
+    "category": "water.surface_tension",
+    "name": "linear_huo"
+  },
+  {
+    "category": "water.viscosity_liquid",
+    "name": "huo2019"
+  },
+  {
+    "category": "water.viscosity_liquid",
+    "name": "vft_supercooled"
+  }
+]

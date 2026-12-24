@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>pemfrost.macro &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'modules/macro';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/modules/macro.html" />
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="pemfrost.micro" href="micro.html" />
+    <link rel="prev" title="pemfrost.presets" href="presets.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"></div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis"><code class="docutils literal notranslate"><span class="pre">pemfrost.macro</span></code></span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="module-pemfrost.macro">
+<span id="pemfrost-macro"></span><h1><code class="docutils literal notranslate"><span class="pre">pemfrost.macro</span></code><a class="headerlink" href="#module-pemfrost.macro" title="Link to this heading">#</a></h1>
+<p>1D through-plane MEA cold-start DAE modeling (CasADi + SUNDIALS IDAS).</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.CallableProtocol">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">CallableProtocol</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fn</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'current'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#CallableProtocol"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.CallableProtocol" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.macro.OperatingProtocol" title="pemfrost.macro.protocols.OperatingProtocol"><code class="xref py py-class docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a></p>
+<p>User-defined callable protocol <code class="docutils literal notranslate"><span class="pre">fn(time_s,</span> <span class="pre">state)</span></code> using <a class="reference internal" href="core.html#module-pemfrost.core.ops" title="pemfrost.core.ops"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pemfrost.core.ops</span></code></a>.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.CallableProtocol.fn">
+<span class="sig-name descname"><span class="pre">fn</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">Any</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.CallableProtocol.fn" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.CallableProtocol.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'current'</span></span><a class="headerlink" href="#pemfrost.macro.CallableProtocol.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.CallableProtocol.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#CallableProtocol.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.CallableProtocol.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Invoke the user-supplied callable protocol at <code class="docutils literal notranslate"><span class="pre">time_s</span></code> [s].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantCurrent">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">ConstantCurrent</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">current_density_a_per_m2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1000.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'current'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantCurrent"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantCurrent" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.macro.OperatingProtocol" title="pemfrost.macro.protocols.OperatingProtocol"><code class="xref py py-class docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a></p>
+<p>Galvanostatic protocol enforcing constant load current density [A/m^2].</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantCurrent.current_density_a_per_m2">
+<span class="sig-name descname"><span class="pre">current_density_a_per_m2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1000.0</span></span><a class="headerlink" href="#pemfrost.macro.ConstantCurrent.current_density_a_per_m2" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantCurrent.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'current'</span></span><a class="headerlink" href="#pemfrost.macro.ConstantCurrent.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantCurrent.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantCurrent.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantCurrent.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Return the constant current density setpoint [A/m^2].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantPower">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">ConstantPower</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">power_density_w_per_m2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">600.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'power'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantPower"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantPower" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.macro.OperatingProtocol" title="pemfrost.macro.protocols.OperatingProtocol"><code class="xref py py-class docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a></p>
+<p>Constant power-density protocol enforcing <code class="docutils literal notranslate"><span class="pre">V_cell</span> <span class="pre">*</span> <span class="pre">I_load</span> <span class="pre">=</span> <span class="pre">P</span></code> [W/m^2].</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantPower.power_density_w_per_m2">
+<span class="sig-name descname"><span class="pre">power_density_w_per_m2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">600.0</span></span><a class="headerlink" href="#pemfrost.macro.ConstantPower.power_density_w_per_m2" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantPower.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'power'</span></span><a class="headerlink" href="#pemfrost.macro.ConstantPower.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantPower.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantPower.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantPower.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Return the constant electrical power density setpoint [W/m^2].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantVoltage">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">ConstantVoltage</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">voltage_v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.65</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'voltage'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantVoltage"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantVoltage" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.macro.OperatingProtocol" title="pemfrost.macro.protocols.OperatingProtocol"><code class="xref py py-class docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a></p>
+<p>Potentiostatic protocol enforcing constant terminal voltage [V].</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantVoltage.voltage_v">
+<span class="sig-name descname"><span class="pre">voltage_v</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.65</span></span><a class="headerlink" href="#pemfrost.macro.ConstantVoltage.voltage_v" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantVoltage.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'voltage'</span></span><a class="headerlink" href="#pemfrost.macro.ConstantVoltage.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.ConstantVoltage.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#ConstantVoltage.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ConstantVoltage.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Return the constant cell terminal voltage setpoint [V].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">EventSpec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">classification</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">description</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">indicator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">terminal</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/events.html#EventSpec"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.EventSpec" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Scalar zero-crossing event indicator <code class="docutils literal notranslate"><span class="pre">g(diagnostics)</span> <span class="pre">&lt;=</span> <span class="pre">0</span></code> triggers termination.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.macro.EventSpec.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec.classification">
+<span class="sig-name descname"><span class="pre">classification</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'physical'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'domain_guard'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.EventSpec.classification" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec.description">
+<span class="sig-name descname"><span class="pre">description</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.macro.EventSpec.description" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec.indicator">
+<span class="sig-name descname"><span class="pre">indicator</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.EventSpec.indicator" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.EventSpec.terminal">
+<span class="sig-name descname"><span class="pre">terminal</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.macro.EventSpec.terminal" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.ExternalCellFieldSpec">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">ExternalCellFieldSpec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fields</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#ExternalCellFieldSpec"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.ExternalCellFieldSpec" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Specification of runtime cell-level override parameters compiled into the CasADi DAE.</p>
+<p>Each entry in <code class="docutils literal notranslate"><span class="pre">fields</span></code> pairs an override key accepted by
+<a class="reference internal" href="#pemfrost.macro.MacroModel.evaluate_system" title="pemfrost.macro.MacroModel.evaluate_system"><code class="xref py py-meth docutils literal notranslate"><span class="pre">MacroModel.evaluate_system()</span></code></a> (e.g. <code class="docutils literal notranslate"><span class="pre">&quot;d_o2_rel_mol&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;ecsa_c&quot;</span></code>)
+with an ordered tuple of global 1D cell indices. Values are packed flat in
+the exact order declared by <code class="docutils literal notranslate"><span class="pre">fields</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.ExternalCellFieldSpec.fields">
+<span class="sig-name descname"><span class="pre">fields</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.ExternalCellFieldSpec.fields" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pemfrost.macro.ExternalCellFieldSpec.n_params">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n_params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.macro.ExternalCellFieldSpec.n_params" title="Link to this definition">#</a></dt>
+<dd><p>Total number of flat scalar external cell-field parameters.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">LayerSpec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kind</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">side</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">thickness_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_cells</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">grading</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'uniform'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">grading_ratio</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">porosity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">omega_ion</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">permeability_m2</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-13</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">contact_angle_deg</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">110.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigma_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">k_dry</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rho_cp_dry</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1000000.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">r_pore_m</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-07</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/geometry.html#LayerSpec"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.LayerSpec" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Specification for one 1D layer in a PEMFC MEA stack (pure SI).</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.kind">
+<span class="sig-name descname"><span class="pre">kind</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'EP'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'BP'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'GDL'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'MPL'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'CL'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'MEM'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.kind" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.side">
+<span class="sig-name descname"><span class="pre">side</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'anode'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'mem'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'cathode'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.side" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.thickness_m">
+<span class="sig-name descname"><span class="pre">thickness_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.thickness_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.n_cells">
+<span class="sig-name descname"><span class="pre">n_cells</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">3</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.n_cells" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.grading">
+<span class="sig-name descname"><span class="pre">grading</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'uniform'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'to_left'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'to_right'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'symmetric'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'uniform'</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.grading" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.grading_ratio">
+<span class="sig-name descname"><span class="pre">grading_ratio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.grading_ratio" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.porosity">
+<span class="sig-name descname"><span class="pre">porosity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.porosity" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.omega_ion">
+<span class="sig-name descname"><span class="pre">omega_ion</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.omega_ion" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.permeability_m2">
+<span class="sig-name descname"><span class="pre">permeability_m2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-13</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.permeability_m2" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.contact_angle_deg">
+<span class="sig-name descname"><span class="pre">contact_angle_deg</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">110.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.contact_angle_deg" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.sigma_s">
+<span class="sig-name descname"><span class="pre">sigma_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.sigma_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.k_dry">
+<span class="sig-name descname"><span class="pre">k_dry</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.k_dry" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.rho_cp_dry">
+<span class="sig-name descname"><span class="pre">rho_cp_dry</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1000000.0</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.rho_cp_dry" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerSpec.r_pore_m">
+<span class="sig-name descname"><span class="pre">r_pore_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-07</span></span><a class="headerlink" href="#pemfrost.macro.LayerSpec.r_pore_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">LayerStack</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">layers</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/geometry.html#LayerStack"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.LayerStack" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>1D finite-volume MEA discretization built from an ordered list of <a class="reference internal" href="#pemfrost.macro.LayerSpec" title="pemfrost.macro.LayerSpec"><code class="xref py py-class docutils literal notranslate"><span class="pre">LayerSpec</span></code></a>.</p>
+<p>Coordinate <code class="docutils literal notranslate"><span class="pre">x</span></code> runs strictly from anode (<code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">=</span> <span class="pre">0</span></code>) to cathode (<code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">=</span> <span class="pre">L</span></code>).</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.layers">
+<span class="sig-name descname"><span class="pre">layers</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#pemfrost.macro.LayerSpec" title="pemfrost.macro.geometry.LayerSpec"><span class="pre">LayerSpec</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.layers" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.dx_m">
+<span class="sig-name descname"><span class="pre">dx_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.dx_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.n_cells">
+<span class="sig-name descname"><span class="pre">n_cells</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.n_cells" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.x_faces_m">
+<span class="sig-name descname"><span class="pre">x_faces_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.x_faces_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.x_centers_m">
+<span class="sig-name descname"><span class="pre">x_centers_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.x_centers_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.total_thickness_m">
+<span class="sig-name descname"><span class="pre">total_thickness_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.total_thickness_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.cell_kinds">
+<span class="sig-name descname"><span class="pre">cell_kinds</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.cell_kinds" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.cell_sides">
+<span class="sig-name descname"><span class="pre">cell_sides</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.cell_sides" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.cell_layer_names">
+<span class="sig-name descname"><span class="pre">cell_layer_names</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.cell_layer_names" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.cell_layer_index">
+<span class="sig-name descname"><span class="pre">cell_layer_index</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.cell_layer_index" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.porosity">
+<span class="sig-name descname"><span class="pre">porosity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.porosity" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.omega_ion">
+<span class="sig-name descname"><span class="pre">omega_ion</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.omega_ion" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.permeability_m2">
+<span class="sig-name descname"><span class="pre">permeability_m2</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.permeability_m2" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.contact_angle_rad">
+<span class="sig-name descname"><span class="pre">contact_angle_rad</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.contact_angle_rad" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.sigma_s">
+<span class="sig-name descname"><span class="pre">sigma_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.sigma_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.k_dry">
+<span class="sig-name descname"><span class="pre">k_dry</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.k_dry" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.rho_cp_dry">
+<span class="sig-name descname"><span class="pre">rho_cp_dry</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.rho_cp_dry" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.r_pore_m">
+<span class="sig-name descname"><span class="pre">r_pore_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.r_pore_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_gas">
+<span class="sig-name descname"><span class="pre">has_gas</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_gas" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_anode_gas">
+<span class="sig-name descname"><span class="pre">has_anode_gas</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_anode_gas" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_cathode_gas">
+<span class="sig-name descname"><span class="pre">has_cathode_gas</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_cathode_gas" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_ionomer">
+<span class="sig-name descname"><span class="pre">has_ionomer</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_ionomer" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_electronic">
+<span class="sig-name descname"><span class="pre">has_electronic</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_electronic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_anode_electronic">
+<span class="sig-name descname"><span class="pre">has_anode_electronic</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_anode_electronic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.has_cathode_electronic">
+<span class="sig-name descname"><span class="pre">has_cathode_electronic</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.has_cathode_electronic" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.is_anode_cl">
+<span class="sig-name descname"><span class="pre">is_anode_cl</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.is_anode_cl" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.is_cathode_cl">
+<span class="sig-name descname"><span class="pre">is_cathode_cl</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.is_cathode_cl" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.is_mem">
+<span class="sig-name descname"><span class="pre">is_mem</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.macro.LayerStack.is_mem" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.default_mea">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">default_mea</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_ep</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_bp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_gdl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_mpl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_cl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_mem</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cl_grading_ratio</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/geometry.html#LayerStack.default_mea"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.LayerStack.default_mea" title="Link to this definition">#</a></dt>
+<dd><p>Build the standard 11-layer Jiao &amp; Li (2009)-lineage PEMFC MEA stack.</p>
+<p>Layers (anode -&gt; cathode):
+<code class="docutils literal notranslate"><span class="pre">a_ep</span> <span class="pre">|</span> <span class="pre">a_bp</span> <span class="pre">|</span> <span class="pre">a_gdl</span> <span class="pre">|</span> <span class="pre">a_mpl</span> <span class="pre">|</span> <span class="pre">a_cl</span> <span class="pre">|</span> <span class="pre">mem</span> <span class="pre">|</span> <span class="pre">c_cl</span> <span class="pre">|</span> <span class="pre">c_mpl</span> <span class="pre">|</span> <span class="pre">c_gdl</span> <span class="pre">|</span> <span class="pre">c_bp</span> <span class="pre">|</span> <span class="pre">c_ep</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.huo2019_mea">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">huo2019_mea</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_ep</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_bp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_gdl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_mpl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_cl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_mem</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cl_grading_ratio</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/geometry.html#LayerStack.huo2019_mea"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.LayerStack.huo2019_mea" title="Link to this definition">#</a></dt>
+<dd><p>Build the strict Huo, Jiao &amp; Park (2019) Table 1 &amp; Table 5 11-layer MEA stack.</p>
+<p>Parameters follow Huo, Jiao &amp; Park (<em>Applied Energy</em> 233–234, 2019, 776–788):</p>
+<ul class="simple">
+<li><p>Thicknesses (Table 1): BP 2000 um (modeled as 1000 um EP + 1000 um BP
+solid thermal mass; the 1000 um flow-channel gas domain is represented
+through channel boundary conditions), GDL 270 um, MPL 30 um, CL 10 um,
+membrane 30 um.</p></li>
+<li><p>Ionomer volume fraction in CL (Table 1): <code class="docutils literal notranslate"><span class="pre">omega_ion</span> <span class="pre">=</span> <span class="pre">0.40</span></code>.</p></li>
+<li><p>Porosities (Table 1): GDL 0.60, MPL 0.40, CL 0.30.</p></li>
+<li><p>Contact angles (Table 1): GDL 120 deg, MPL 150 deg, CL 100 deg.</p></li>
+<li><p>Intrinsic permeabilities (Table 1): GDL 6.2e-12, MPL 6.2e-12, CL 6.2e-13 m^2.</p></li>
+<li><p>Electrical conductivities (Table 1): BP 20000, GDL/MPL/CL 300 S/m.</p></li>
+<li><p>Intrinsic thermal conductivities (Table 5): MEM 0.95, CL/MPL/GDL 1.0, BP 20.0 W/(m*K).</p></li>
+<li><p>Volumetric dry heat capacities (Jiao &amp; Li 2009 Table 1, correcting the
+Huo Table 5 J/(kg*K) unit misprint): MEM 1.65e6 (1980*833), CL 3.30e6,
+MPL 2.0e6, GDL 5.68e5, BP 1.58e6 J/(m^3*K).</p></li>
+<li><p>Characteristic CL pore radius: 12 nm (24 nm mean diameter, Zang et al. 2023 citing Huo 2019);
+MPL (150 nm) and GDL (5 um) pore radii are project assumptions.</p></li>
+</ul>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.LayerStack.with_refined_mesh">
+<span class="sig-name descname"><span class="pre">with_refined_mesh</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">factor</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cl_grading_ratio</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/geometry.html#LayerStack.with_refined_mesh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.LayerStack.with_refined_mesh" title="Link to this definition">#</a></dt>
+<dd><p>Return a new <a class="reference internal" href="#pemfrost.macro.LayerStack" title="pemfrost.macro.LayerStack"><code class="xref py py-class docutils literal notranslate"><span class="pre">LayerStack</span></code></a> with every layer’s cell count multiplied by <code class="docutils literal notranslate"><span class="pre">factor</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">MacroModel</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">preset</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'standard'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">overrides</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stack</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">protocol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phase_graph</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">events</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>1D through-plane PEMFC cold-start DAE model.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel.initial_differential_state">
+<span class="sig-name descname"><span class="pre">initial_differential_state</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel.initial_differential_state"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel.initial_differential_state" title="Link to this definition">#</a></dt>
+<dd><p>Build physically consistent initial differential state vector <code class="docutils literal notranslate"><span class="pre">x0</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel.initial_algebraic_guess">
+<span class="sig-name descname"><span class="pre">initial_algebraic_guess</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel.initial_algebraic_guess"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel.initial_algebraic_guess" title="Link to this definition">#</a></dt>
+<dd><p>Return an analytical 0D BV initial guess <code class="docutils literal notranslate"><span class="pre">z0_guess</span></code> for Newton initialization.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel.evaluate_kinetics">
+<span class="sig-name descname"><span class="pre">evaluate_kinetics</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">side</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c_reactant</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">eta_v</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_k</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ecsa_factor</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel.evaluate_kinetics"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel.evaluate_kinetics" title="Link to this definition">#</a></dt>
+<dd><p>Evaluate volumetric Faradaic kinetics [A/m^3] for <code class="docutils literal notranslate"><span class="pre">'anode'</span></code> or <code class="docutils literal notranslate"><span class="pre">'cathode'</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel.evaluate_system">
+<span class="sig-name descname"><span class="pre">evaluate_system</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_scale</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cell_overrides</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel.evaluate_system"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel.evaluate_system" title="Link to this definition">#</a></dt>
+<dd><p>Evaluate <code class="docutils literal notranslate"><span class="pre">(ode,</span> <span class="pre">alg,</span> <span class="pre">quad,</span> <span class="pre">voltage,</span> <span class="pre">current,</span> <span class="pre">observables)</span></code> on NumPy or CasADi.</p>
+<p>Optional <code class="docutils literal notranslate"><span class="pre">cell_overrides</span></code> maps override field names to <code class="docutils literal notranslate"><span class="pre">{cell_index:</span> <span class="pre">expr}</span></code>
+for runtime online multiscale coupling without modifying default single-scale paths:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;d_o2_rel_mol&quot;</span></code>: molecular-basis relative O2 diffusivity <code class="docutils literal notranslate"><span class="pre">D_O2_eff</span> <span class="pre">/</span> <span class="pre">D_O2_mol</span></code>
+(bypasses redundant macro Bosanquet Knudsen correction on overridden cells).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;d_v_rel_mol&quot;</span></code>: molecular-basis relative vapor diffusivity <code class="docutils literal notranslate"><span class="pre">D_v_eff</span> <span class="pre">/</span> <span class="pre">D_v_mol</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;d_n2_rel_mol&quot;</span></code>: molecular-basis relative N2 diffusivity <code class="docutils literal notranslate"><span class="pre">D_N2_eff</span> <span class="pre">/</span> <span class="pre">D_N2_mol</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&quot;ecsa_c&quot;</span></code>: cathode CL active-site availability factor.</p></li>
+</ul>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroModel.stored_inventories">
+<span class="sig-name descname"><span class="pre">stored_inventories</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/model.html#MacroModel.stored_inventories"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroModel.stored_inventories" title="Link to this definition">#</a></dt>
+<dd><p>Compute exact integrated stored water, species [mol/m^2], and total enthalpy [J/m^2].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">MacroSolver</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">options</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_param_spec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Compiles and integrates a <a class="reference internal" href="#pemfrost.macro.MacroModel" title="pemfrost.macro.MacroModel"><code class="xref py py-class docutils literal notranslate"><span class="pre">MacroModel</span></code></a> using CasADi AD + SUNDIALS IDAS.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.ext_param_spec">
+<span class="sig-name descname"><span class="pre">ext_param_spec</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.macro.ExternalCellFieldSpec" title="pemfrost.macro.solver.ExternalCellFieldSpec"><span class="pre">ExternalCellFieldSpec</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.macro.MacroSolver.ext_param_spec" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.initialize_algebraic">
+<span class="sig-name descname"><span class="pre">initialize_algebraic</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x0</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.initialize_algebraic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.initialize_algebraic" title="Link to this definition">#</a></dt>
+<dd><p>Solve <code class="docutils literal notranslate"><span class="pre">F_alg(t_s,</span> <span class="pre">x0,</span> <span class="pre">z0)</span> <span class="pre">=</span> <span class="pre">0</span></code> via load homotopy continuation.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.reinitialize_algebraic">
+<span class="sig-name descname"><span class="pre">reinitialize_algebraic</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z_guess</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.reinitialize_algebraic"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.reinitialize_algebraic" title="Link to this definition">#</a></dt>
+<dd><p>Re-synchronize algebraic state <code class="docutils literal notranslate"><span class="pre">z</span></code> after runtime external-parameter updates.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.eval_diagnostics">
+<span class="sig-name descname"><span class="pre">eval_diagnostics</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.eval_diagnostics"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.eval_diagnostics" title="Link to this definition">#</a></dt>
+<dd><p>Evaluate physical diagnostics and per-cell observables at <code class="docutils literal notranslate"><span class="pre">(t_s,</span> <span class="pre">x,</span> <span class="pre">z)</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.step_once">
+<span class="sig-name descname"><span class="pre">step_once</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.step_once"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.step_once" title="Link to this definition">#</a></dt>
+<dd><p>Advance the compiled DAE by <code class="docutils literal notranslate"><span class="pre">dt</span></code> seconds with optional external parameters.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.refine_event">
+<span class="sig-name descname"><span class="pre">refine_event</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_lo</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_lo</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z_lo</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt_full</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">event</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.refine_event"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.refine_event" title="Link to this definition">#</a></dt>
+<dd><p>Refine the exact event crossing in <code class="docutils literal notranslate"><span class="pre">(t_lo,</span> <span class="pre">t_lo</span> <span class="pre">+</span> <span class="pre">dt_full]</span></code> via bisection.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.solve">
+<span class="sig-name descname"><span class="pre">solve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">t_end_s</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_eval_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x0</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.solve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.solve" title="Link to this definition">#</a></dt>
+<dd><p>Integrate the macro cold-start DAE from <code class="docutils literal notranslate"><span class="pre">t</span> <span class="pre">=</span> <span class="pre">0</span></code> to <code class="docutils literal notranslate"><span class="pre">t_end_s</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.MacroSolver.assemble_result">
+<span class="sig-name descname"><span class="pre">assemble_result</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">times</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_hist</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z_hist</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diag_hist</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inv0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">quad_cum</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">termination</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">wall_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_closures</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_protocol_override</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#MacroSolver.assemble_result"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.MacroSolver.assemble_result" title="Link to this definition">#</a></dt>
+<dd><p>Assemble a <code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationResult</span></code> with exact IDAS conservation budgets.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.OperatingProtocol">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">OperatingProtocol</span></span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#OperatingProtocol"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.OperatingProtocol" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Base interface for macroscale load protocols.</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.OperatingProtocol.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.OperatingProtocol.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.OperatingProtocol.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#OperatingProtocol.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.OperatingProtocol.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Evaluate the load setpoint at <code class="docutils literal notranslate"><span class="pre">time_s</span></code> [s] in canonical SI units.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.OperatingProtocol.description">
+<span class="sig-name descname"><span class="pre">description</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#OperatingProtocol.description"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.OperatingProtocol.description" title="Link to this definition">#</a></dt>
+<dd><p>Return a human-readable summary string for this protocol.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.PiecewiseProfile">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">PiecewiseProfile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">times_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">values</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'current'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#PiecewiseProfile"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.PiecewiseProfile" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.macro.OperatingProtocol" title="pemfrost.macro.protocols.OperatingProtocol"><code class="xref py py-class docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a></p>
+<p>Smoothly ramped or piecewise-linear time profile for current or voltage.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.PiecewiseProfile.times_s">
+<span class="sig-name descname"><span class="pre">times_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.PiecewiseProfile.times_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.PiecewiseProfile.values">
+<span class="sig-name descname"><span class="pre">values</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.macro.PiecewiseProfile.values" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.PiecewiseProfile.mode">
+<span class="sig-name descname"><span class="pre">mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'current'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'voltage'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'power'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'current'</span></span><a class="headerlink" href="#pemfrost.macro.PiecewiseProfile.mode" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.PiecewiseProfile.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/protocols.html#PiecewiseProfile.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.PiecewiseProfile.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Evaluate the piecewise-linear load profile at <code class="docutils literal notranslate"><span class="pre">time_s</span></code> [s].</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">SolverOptions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reltol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">abstol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-12</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_scaled_abstol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_num_steps</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">5000</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">linear_solver</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'csparse'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">homotopy_steps</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.1,</span> <span class="pre">0.25,</span> <span class="pre">0.5,</span> <span class="pre">1.0)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">event_refine_iters</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">12</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt_initial_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.5</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt_max_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">5.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dt_min_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-05</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#SolverOptions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.SolverOptions" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Numerical configuration for the CasADi + SUNDIALS IDAS solver.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.reltol">
+<span class="sig-name descname"><span class="pre">reltol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-10</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.reltol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.abstol">
+<span class="sig-name descname"><span class="pre">abstol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-12</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.abstol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.use_scaled_abstol">
+<span class="sig-name descname"><span class="pre">use_scaled_abstol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.use_scaled_abstol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.max_num_steps">
+<span class="sig-name descname"><span class="pre">max_num_steps</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">5000</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.max_num_steps" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.linear_solver">
+<span class="sig-name descname"><span class="pre">linear_solver</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'csparse'</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.linear_solver" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.homotopy_steps">
+<span class="sig-name descname"><span class="pre">homotopy_steps</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">(0.1,</span> <span class="pre">0.25,</span> <span class="pre">0.5,</span> <span class="pre">1.0)</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.homotopy_steps" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.event_refine_iters">
+<span class="sig-name descname"><span class="pre">event_refine_iters</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">12</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.event_refine_iters" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.dt_initial_s">
+<span class="sig-name descname"><span class="pre">dt_initial_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.5</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.dt_initial_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.dt_max_s">
+<span class="sig-name descname"><span class="pre">dt_max_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">5.0</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.dt_max_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.dt_min_s">
+<span class="sig-name descname"><span class="pre">dt_min_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">1e-05</span></span><a class="headerlink" href="#pemfrost.macro.SolverOptions.dt_min_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.macro.SolverOptions.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#SolverOptions.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.SolverOptions.to_dict" title="Link to this definition">#</a></dt>
+<dd><p>Serialize solver options to a JSON-safe dictionary for manifests.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.macro.default_events">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">default_events</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">voltage_cutoff_v</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pore_blockage_sat</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.98</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pore_overflow_sat</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stop_on_startup</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_min_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">210.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_max_k</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">380.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_min_pa</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_max_pa</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2000000.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/events.html#default_events"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.default_events" title="Link to this definition">#</a></dt>
+<dd><p>Return the standard cold-start physical events and domain guards.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.macro.solve_macro">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.macro.</span></span><span class="sig-name descname"><span class="pre">solve_macro</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">preset</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'standard'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_end_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">300.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">overrides</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stack</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">protocol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">phase_graph</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">events</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solver_options</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_eval_s</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/macro/solver.html#solve_macro"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.macro.solve_macro" title="Link to this definition">#</a></dt>
+<dd><p>Convenience one-liner to build and solve a 1D macro cold-start simulation.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="presets.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pemfrost.presets</span></code></p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="micro.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pemfrost.micro</span></code></p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.CallableProtocol"><code class="docutils literal notranslate"><span class="pre">CallableProtocol</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.CallableProtocol.fn"><code class="docutils literal notranslate"><span class="pre">CallableProtocol.fn</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.CallableProtocol.mode"><code class="docutils literal notranslate"><span class="pre">CallableProtocol.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.CallableProtocol.evaluate"><code class="docutils literal notranslate"><span class="pre">CallableProtocol.evaluate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantCurrent"><code class="docutils literal notranslate"><span class="pre">ConstantCurrent</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantCurrent.current_density_a_per_m2"><code class="docutils literal notranslate"><span class="pre">ConstantCurrent.current_density_a_per_m2</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantCurrent.mode"><code class="docutils literal notranslate"><span class="pre">ConstantCurrent.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantCurrent.evaluate"><code class="docutils literal notranslate"><span class="pre">ConstantCurrent.evaluate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantPower"><code class="docutils literal notranslate"><span class="pre">ConstantPower</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantPower.power_density_w_per_m2"><code class="docutils literal notranslate"><span class="pre">ConstantPower.power_density_w_per_m2</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantPower.mode"><code class="docutils literal notranslate"><span class="pre">ConstantPower.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantPower.evaluate"><code class="docutils literal notranslate"><span class="pre">ConstantPower.evaluate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantVoltage"><code class="docutils literal notranslate"><span class="pre">ConstantVoltage</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantVoltage.voltage_v"><code class="docutils literal notranslate"><span class="pre">ConstantVoltage.voltage_v</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantVoltage.mode"><code class="docutils literal notranslate"><span class="pre">ConstantVoltage.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ConstantVoltage.evaluate"><code class="docutils literal notranslate"><span class="pre">ConstantVoltage.evaluate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec"><code class="docutils literal notranslate"><span class="pre">EventSpec</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec.name"><code class="docutils literal notranslate"><span class="pre">EventSpec.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec.classification"><code class="docutils literal notranslate"><span class="pre">EventSpec.classification</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec.description"><code class="docutils literal notranslate"><span class="pre">EventSpec.description</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec.indicator"><code class="docutils literal notranslate"><span class="pre">EventSpec.indicator</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.EventSpec.terminal"><code class="docutils literal notranslate"><span class="pre">EventSpec.terminal</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ExternalCellFieldSpec"><code class="docutils literal notranslate"><span class="pre">ExternalCellFieldSpec</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ExternalCellFieldSpec.fields"><code class="docutils literal notranslate"><span class="pre">ExternalCellFieldSpec.fields</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.ExternalCellFieldSpec.n_params"><code class="docutils literal notranslate"><span class="pre">ExternalCellFieldSpec.n_params</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec"><code class="docutils literal notranslate"><span class="pre">LayerSpec</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.name"><code class="docutils literal notranslate"><span class="pre">LayerSpec.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.kind"><code class="docutils literal notranslate"><span class="pre">LayerSpec.kind</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.side"><code class="docutils literal notranslate"><span class="pre">LayerSpec.side</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.thickness_m"><code class="docutils literal notranslate"><span class="pre">LayerSpec.thickness_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.n_cells"><code class="docutils literal notranslate"><span class="pre">LayerSpec.n_cells</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.grading"><code class="docutils literal notranslate"><span class="pre">LayerSpec.grading</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.grading_ratio"><code class="docutils literal notranslate"><span class="pre">LayerSpec.grading_ratio</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.porosity"><code class="docutils literal notranslate"><span class="pre">LayerSpec.porosity</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.omega_ion"><code class="docutils literal notranslate"><span class="pre">LayerSpec.omega_ion</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.permeability_m2"><code class="docutils literal notranslate"><span class="pre">LayerSpec.permeability_m2</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.contact_angle_deg"><code class="docutils literal notranslate"><span class="pre">LayerSpec.contact_angle_deg</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.sigma_s"><code class="docutils literal notranslate"><span class="pre">LayerSpec.sigma_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.k_dry"><code class="docutils literal notranslate"><span class="pre">LayerSpec.k_dry</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.rho_cp_dry"><code class="docutils literal notranslate"><span class="pre">LayerSpec.rho_cp_dry</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerSpec.r_pore_m"><code class="docutils literal notranslate"><span class="pre">LayerSpec.r_pore_m</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack"><code class="docutils literal notranslate"><span class="pre">LayerStack</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.layers"><code class="docutils literal notranslate"><span class="pre">LayerStack.layers</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.dx_m"><code class="docutils literal notranslate"><span class="pre">LayerStack.dx_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.n_cells"><code class="docutils literal notranslate"><span class="pre">LayerStack.n_cells</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.x_faces_m"><code class="docutils literal notranslate"><span class="pre">LayerStack.x_faces_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.x_centers_m"><code class="docutils literal notranslate"><span class="pre">LayerStack.x_centers_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.total_thickness_m"><code class="docutils literal notranslate"><span class="pre">LayerStack.total_thickness_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.cell_kinds"><code class="docutils literal notranslate"><span class="pre">LayerStack.cell_kinds</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.cell_sides"><code class="docutils literal notranslate"><span class="pre">LayerStack.cell_sides</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.cell_layer_names"><code class="docutils literal notranslate"><span class="pre">LayerStack.cell_layer_names</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.cell_layer_index"><code class="docutils literal notranslate"><span class="pre">LayerStack.cell_layer_index</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.porosity"><code class="docutils literal notranslate"><span class="pre">LayerStack.porosity</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.omega_ion"><code class="docutils literal notranslate"><span class="pre">LayerStack.omega_ion</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.permeability_m2"><code class="docutils literal notranslate"><span class="pre">LayerStack.permeability_m2</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.contact_angle_rad"><code class="docutils literal notranslate"><span class="pre">LayerStack.contact_angle_rad</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.sigma_s"><code class="docutils literal notranslate"><span class="pre">LayerStack.sigma_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.k_dry"><code class="docutils literal notranslate"><span class="pre">LayerStack.k_dry</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.rho_cp_dry"><code class="docutils literal notranslate"><span class="pre">LayerStack.rho_cp_dry</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.r_pore_m"><code class="docutils literal notranslate"><span class="pre">LayerStack.r_pore_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_gas"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_gas</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_anode_gas"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_anode_gas</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_cathode_gas"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_cathode_gas</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_ionomer"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_ionomer</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_electronic"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_electronic</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_anode_electronic"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_anode_electronic</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.has_cathode_electronic"><code class="docutils literal notranslate"><span class="pre">LayerStack.has_cathode_electronic</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.is_anode_cl"><code class="docutils literal notranslate"><span class="pre">LayerStack.is_anode_cl</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.is_cathode_cl"><code class="docutils literal notranslate"><span class="pre">LayerStack.is_cathode_cl</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.is_mem"><code class="docutils literal notranslate"><span class="pre">LayerStack.is_mem</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.default_mea"><code class="docutils literal notranslate"><span class="pre">LayerStack.default_mea()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.huo2019_mea"><code class="docutils literal notranslate"><span class="pre">LayerStack.huo2019_mea()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.LayerStack.with_refined_mesh"><code class="docutils literal notranslate"><span class="pre">LayerStack.with_refined_mesh()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel"><code class="docutils literal notranslate"><span class="pre">MacroModel</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel.initial_differential_state"><code class="docutils literal notranslate"><span class="pre">MacroModel.initial_differential_state()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel.initial_algebraic_guess"><code class="docutils literal notranslate"><span class="pre">MacroModel.initial_algebraic_guess()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel.evaluate_kinetics"><code class="docutils literal notranslate"><span class="pre">MacroModel.evaluate_kinetics()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel.evaluate_system"><code class="docutils literal notranslate"><span class="pre">MacroModel.evaluate_system()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroModel.stored_inventories"><code class="docutils literal notranslate"><span class="pre">MacroModel.stored_inventories()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver"><code class="docutils literal notranslate"><span class="pre">MacroSolver</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.ext_param_spec"><code class="docutils literal notranslate"><span class="pre">MacroSolver.ext_param_spec</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.initialize_algebraic"><code class="docutils literal notranslate"><span class="pre">MacroSolver.initialize_algebraic()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.reinitialize_algebraic"><code class="docutils literal notranslate"><span class="pre">MacroSolver.reinitialize_algebraic()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.eval_diagnostics"><code class="docutils literal notranslate"><span class="pre">MacroSolver.eval_diagnostics()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.step_once"><code class="docutils literal notranslate"><span class="pre">MacroSolver.step_once()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.refine_event"><code class="docutils literal notranslate"><span class="pre">MacroSolver.refine_event()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.solve"><code class="docutils literal notranslate"><span class="pre">MacroSolver.solve()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.MacroSolver.assemble_result"><code class="docutils literal notranslate"><span class="pre">MacroSolver.assemble_result()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.OperatingProtocol"><code class="docutils literal notranslate"><span class="pre">OperatingProtocol</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.OperatingProtocol.mode"><code class="docutils literal notranslate"><span class="pre">OperatingProtocol.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.OperatingProtocol.evaluate"><code class="docutils literal notranslate"><span class="pre">OperatingProtocol.evaluate()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.OperatingProtocol.description"><code class="docutils literal notranslate"><span class="pre">OperatingProtocol.description()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.PiecewiseProfile"><code class="docutils literal notranslate"><span class="pre">PiecewiseProfile</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.PiecewiseProfile.times_s"><code class="docutils literal notranslate"><span class="pre">PiecewiseProfile.times_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.PiecewiseProfile.values"><code class="docutils literal notranslate"><span class="pre">PiecewiseProfile.values</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.PiecewiseProfile.mode"><code class="docutils literal notranslate"><span class="pre">PiecewiseProfile.mode</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.PiecewiseProfile.evaluate"><code class="docutils literal notranslate"><span class="pre">PiecewiseProfile.evaluate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions"><code class="docutils literal notranslate"><span class="pre">SolverOptions</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.reltol"><code class="docutils literal notranslate"><span class="pre">SolverOptions.reltol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.abstol"><code class="docutils literal notranslate"><span class="pre">SolverOptions.abstol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.use_scaled_abstol"><code class="docutils literal notranslate"><span class="pre">SolverOptions.use_scaled_abstol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.max_num_steps"><code class="docutils literal notranslate"><span class="pre">SolverOptions.max_num_steps</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.linear_solver"><code class="docutils literal notranslate"><span class="pre">SolverOptions.linear_solver</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.homotopy_steps"><code class="docutils literal notranslate"><span class="pre">SolverOptions.homotopy_steps</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.event_refine_iters"><code class="docutils literal notranslate"><span class="pre">SolverOptions.event_refine_iters</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.dt_initial_s"><code class="docutils literal notranslate"><span class="pre">SolverOptions.dt_initial_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.dt_max_s"><code class="docutils literal notranslate"><span class="pre">SolverOptions.dt_max_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.dt_min_s"><code class="docutils literal notranslate"><span class="pre">SolverOptions.dt_min_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.SolverOptions.to_dict"><code class="docutils literal notranslate"><span class="pre">SolverOptions.to_dict()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.default_events"><code class="docutils literal notranslate"><span class="pre">default_events()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.macro.solve_macro"><code class="docutils literal notranslate"><span class="pre">solve_macro()</span></code></a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

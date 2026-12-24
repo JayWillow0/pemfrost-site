@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.micro.capillary &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/micro/capillary';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/micro/capillary.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.micro.capillary</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.micro.capillary</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Capillary entry pressure models and quasi-static invasion percolation."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">heapq</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.sparse</span><span class="w"> </span><span class="kn">import</span> <span class="n">coo_matrix</span><span class="p">,</span> <span class="n">diags</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.sparse.csgraph</span><span class="w"> </span><span class="kn">import</span> <span class="n">connected_components</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.sparse.linalg</span><span class="w"> </span><span class="kn">import</span> <span class="n">splu</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.exceptions</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParameterError</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.registry</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_correlation</span><span class="p">,</span> <span class="n">register_correlation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.micro.network</span><span class="w"> </span><span class="kn">import</span> <span class="n">PorousNetwork</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.physics.transport</span><span class="w"> </span><span class="kn">import</span> <span class="n">water_surface_tension_huo</span><span class="p">,</span> <span class="n">water_viscosity_vft</span>
+
+<span class="n">CapillaryEntryCallable</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[[</span><span class="n">PorousNetwork</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]</span>
+
+
+<div class="viewcode-block" id="capillary_entry_washburn">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.capillary_entry_washburn">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"micro.capillary_entry"</span><span class="p">,</span> <span class="s2">"washburn"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">capillary_entry_washburn</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">263.15</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">sigma_n_per_m</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Cylindrical Washburn throat capillary entry pressure [Pa].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        p_{c,\\text{entry},t} = -\\frac{2\\,\\sigma(T)\\cos\\theta_t}{r_t}</span>
+
+<span class="sd">    Positive for hydrophobic throats (:math:`\\theta_t &gt; \\pi/2`), negative for</span>
+<span class="sd">    hydrophilic throats (:math:`\\theta_t &lt; \\pi/2`, spontaneous imbibition).</span>
+<span class="sd">    """</span>
+    <span class="n">sigma</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="nb">float</span><span class="p">(</span><span class="n">water_surface_tension_huo</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">sigma_n_per_m</span> <span class="ow">is</span> <span class="kc">None</span>
+        <span class="k">else</span> <span class="nb">float</span><span class="p">(</span><span class="n">sigma_n_per_m</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">theta</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_props</span><span class="p">[</span><span class="s2">"contact_angle_rad"</span><span class="p">]</span>
+    <span class="k">return</span> <span class="o">-</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">sigma</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span> <span class="o">/</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_radius</span></div>
+
+
+
+<div class="viewcode-block" id="capillary_entry_purcell">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.capillary_entry_purcell">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"micro.capillary_entry"</span><span class="p">,</span> <span class="s2">"purcell_toroidal"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">capillary_entry_purcell</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">263.15</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">sigma_n_per_m</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">toroid_ratio</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.25</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Shape-corrected Purcell toroidal capillary entry pressure [Pa] for fibrous/granular pores."""</span>
+    <span class="n">sigma</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="nb">float</span><span class="p">(</span><span class="n">water_surface_tension_huo</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">sigma_n_per_m</span> <span class="ow">is</span> <span class="kc">None</span>
+        <span class="k">else</span> <span class="nb">float</span><span class="p">(</span><span class="n">sigma_n_per_m</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">theta</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_props</span><span class="p">[</span><span class="s2">"contact_angle_rad"</span><span class="p">]</span>
+    <span class="n">r_tor</span> <span class="o">=</span> <span class="n">toroid_ratio</span> <span class="o">*</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_radius</span>
+    <span class="c1"># Maximum meniscus curvature inside converging-diverging toroidal throat</span>
+    <span class="n">alpha</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">theta</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">,</span> <span class="o">-</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">+</span> <span class="mf">1e-4</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">-</span> <span class="mf">1e-4</span><span class="p">)</span>
+    <span class="n">denom</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_radius</span> <span class="o">+</span> <span class="n">r_tor</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">alpha</span><span class="p">))</span>
+    <span class="k">return</span> <span class="o">-</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">sigma</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">denom</span><span class="p">,</span> <span class="mf">1e-12</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="resolve_capillary_entry">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.resolve_capillary_entry">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">resolve_capillary_entry</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">263.15</span><span class="p">,</span>
+    <span class="n">entry_model</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">CapillaryEntryCallable</span> <span class="o">=</span> <span class="s2">"washburn"</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Evaluate throat capillary entry pressures [Pa] from named model or custom callable."""</span>
+    <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">entry_model</span><span class="p">):</span>
+        <span class="n">pc</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">entry_model</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">fn</span> <span class="o">=</span> <span class="n">get_correlation</span><span class="p">(</span><span class="s2">"micro.capillary_entry"</span><span class="p">,</span> <span class="n">entry_model</span><span class="p">)</span>
+        <span class="n">pc</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">fn</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">pc</span><span class="o">.</span><span class="n">shape</span> <span class="o">!=</span> <span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_throats</span><span class="p">,)</span> <span class="ow">or</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">pc</span><span class="p">)):</span>
+        <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span>
+            <span class="s2">"Capillary entry pressure model must return finite array of shape (Nt,)."</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">pc</span></div>
+
+
+
+<div class="viewcode-block" id="InvasionPercolationResult">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.InvasionPercolationResult">[docs]</a>
+<span class="nd">@dataclass</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">InvasionPercolationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Outputs of a Mode A quasi-static capillary invasion percolation simulation."""</span>
+
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span>
+    <span class="n">invasion_order</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (n_inv,) pore indices in invasion sequence</span>
+    <span class="n">pore_entry_pc_pa</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (Np,) capillary pressure at invasion [Pa] (inf if uninvaded)</span>
+    <span class="n">saturation_curve</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (n_inv,) cumulative global liquid volume saturation</span>
+    <span class="n">cl_saturation_curve</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (n_inv,) cumulative CL-region liquid volume saturation</span>
+    <span class="n">pc_curve_pa</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (n_inv,) non-decreasing applied capillary pressure envelope [Pa]</span>
+    <span class="n">throat_entry_pc_pa</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>  <span class="c1"># (Nt,) raw throat capillary entry pressures [Pa]</span>
+    <span class="n">mpl_breakthrough_pc_pa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">gdl_breakthrough_pc_pa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span>
+    <span class="n">seed_mask</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>
+
+<div class="viewcode-block" id="InvasionPercolationResult.saturation_field_at">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.InvasionPercolationResult.saturation_field_at">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">saturation_field_at</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">target_saturation</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">region</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return per-pore liquid saturation ``s_l`` achieving ``target_saturation`` exactly.</span>
+
+<span class="sd">        Fills pores in exact capillary invasion order; the frontier pore is</span>
+<span class="sd">        partially filled so the volume-weighted saturation matches</span>
+<span class="sd">        ``target_saturation`` (up to the maximum reachable invaded volume).</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mf">0.0</span> <span class="o">&lt;=</span> <span class="n">target_saturation</span> <span class="o">&lt;=</span> <span class="mf">1.0</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"target_saturation must be in [0, 1], got </span><span class="si">{</span><span class="n">target_saturation</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+        <span class="n">s_l</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">network</span><span class="o">.</span><span class="n">n_pores</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">target_saturation</span> <span class="o">&lt;=</span> <span class="mf">0.0</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">invasion_order</span><span class="o">.</span><span class="n">size</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">s_l</span>
+
+        <span class="n">vol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">network</span><span class="o">.</span><span class="n">pore_volume</span>
+        <span class="k">if</span> <span class="n">region</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">reg_mask</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">network</span><span class="o">.</span><span class="n">region_mask</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+            <span class="n">target_vol</span> <span class="o">=</span> <span class="n">target_saturation</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">vol</span><span class="p">[</span><span class="n">reg_mask</span><span class="p">]))</span>
+            <span class="n">acc_vol</span> <span class="o">=</span> <span class="mf">0.0</span>
+            <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">invasion_order</span><span class="p">:</span>
+                <span class="k">if</span> <span class="ow">not</span> <span class="n">reg_mask</span><span class="p">[</span><span class="n">p</span><span class="p">]:</span>
+                    <span class="n">s_l</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
+                    <span class="k">continue</span>
+                <span class="n">vp</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">vol</span><span class="p">[</span><span class="n">p</span><span class="p">])</span>
+                <span class="k">if</span> <span class="n">acc_vol</span> <span class="o">+</span> <span class="n">vp</span> <span class="o">&lt;=</span> <span class="n">target_vol</span><span class="p">:</span>
+                    <span class="n">s_l</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
+                    <span class="n">acc_vol</span> <span class="o">+=</span> <span class="n">vp</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">s_l</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="p">(</span><span class="n">target_vol</span> <span class="o">-</span> <span class="n">acc_vol</span><span class="p">)</span> <span class="o">/</span> <span class="n">vp</span><span class="p">))</span>
+                    <span class="k">break</span>
+            <span class="k">return</span> <span class="n">s_l</span>
+
+        <span class="n">target_vol</span> <span class="o">=</span> <span class="n">target_saturation</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">network</span><span class="o">.</span><span class="n">total_pore_volume_m3</span>
+        <span class="n">acc_vol</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">invasion_order</span><span class="p">:</span>
+            <span class="n">vp</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">vol</span><span class="p">[</span><span class="n">p</span><span class="p">])</span>
+            <span class="k">if</span> <span class="n">acc_vol</span> <span class="o">+</span> <span class="n">vp</span> <span class="o">&lt;=</span> <span class="n">target_vol</span><span class="p">:</span>
+                <span class="n">s_l</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
+                <span class="n">acc_vol</span> <span class="o">+=</span> <span class="n">vp</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">s_l</span><span class="p">[</span><span class="n">p</span><span class="p">]</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="p">(</span><span class="n">target_vol</span> <span class="o">-</span> <span class="n">acc_vol</span><span class="p">)</span> <span class="o">/</span> <span class="n">vp</span><span class="p">))</span>
+                <span class="k">break</span>
+        <span class="k">return</span> <span class="n">s_l</span></div>
+</div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">build_adjacency_lists</span><span class="p">(</span><span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]]:</span>
+<span class="w">    </span><span class="sd">"""Return adjacency list ``adj[p] = [(neighbor_pore, throat_idx), ...]``."""</span>
+    <span class="n">adj</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]]</span> <span class="o">=</span> <span class="p">[[]</span> <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_pores</span><span class="p">)]</span>
+    <span class="n">conns</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_conns</span>
+    <span class="k">for</span> <span class="n">t_idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_throats</span><span class="p">):</span>
+        <span class="n">p0</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">conns</span><span class="p">[</span><span class="n">t_idx</span><span class="p">,</span> <span class="mi">0</span><span class="p">])</span>
+        <span class="n">p1</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">conns</span><span class="p">[</span><span class="n">t_idx</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+        <span class="n">adj</span><span class="p">[</span><span class="n">p0</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">p1</span><span class="p">,</span> <span class="n">t_idx</span><span class="p">))</span>
+        <span class="n">adj</span><span class="p">[</span><span class="n">p1</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">p0</span><span class="p">,</span> <span class="n">t_idx</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">adj</span>
+
+
+<div class="viewcode-block" id="run_invasion_percolation">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.run_invasion_percolation">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">run_invasion_percolation</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">263.15</span><span class="p">,</span>
+    <span class="n">inlet_label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"membrane"</span><span class="p">,</span>
+    <span class="n">inlet_mask</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">entry_model</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">CapillaryEntryCallable</span> <span class="o">=</span> <span class="s2">"washburn"</span><span class="p">,</span>
+    <span class="n">blocked_throats</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">InvasionPercolationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Run quasi-static capillary invasion percolation via a min-heap priority queue.</span>
+
+<span class="sd">    Advances liquid invasion from ``inlet_mask`` (default: membrane-side CL</span>
+<span class="sd">    boundary pores) across internal CL and CL–MPL throats strictly in order of</span>
+<span class="sd">    minimum capillary entry pressure :math:`p_{c,\\text{entry}}`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    network : PorousNetwork</span>
+<span class="sd">        Target pure-SI T2 pore network.</span>
+<span class="sd">    temperature_k : float, optional</span>
+<span class="sd">        Temperature [K] used for liquid surface tension. Defaults to ``263.15`` K.</span>
+<span class="sd">    inlet_label : str, optional</span>
+<span class="sd">        Key in ``network.boundary_labels`` used as invasion source if</span>
+<span class="sd">        ``inlet_mask`` is ``None``. Defaults to ``"membrane"``.</span>
+<span class="sd">    inlet_mask : np.ndarray, optional</span>
+<span class="sd">        Explicit boolean mask of source pores (overrides ``inlet_label``).</span>
+<span class="sd">    entry_model : str or callable, optional</span>
+<span class="sd">        Capillary entry pressure model name or callable. Defaults to ``"washburn"``.</span>
+<span class="sd">    blocked_throats : np.ndarray, optional</span>
+<span class="sd">        Boolean array of shape ``(Nt,)`` marking pre-blocked throats.</span>
+<span class="sd">    """</span>
+    <span class="n">n_p</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">n_pores</span>
+    <span class="k">if</span> <span class="n">inlet_mask</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">inlet_label</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">network</span><span class="o">.</span><span class="n">boundary_labels</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Unknown inlet_label '</span><span class="si">{</span><span class="n">inlet_label</span><span class="si">}</span><span class="s2">'."</span><span class="p">)</span>
+        <span class="n">seed_mask</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">boundary_labels</span><span class="p">[</span><span class="n">inlet_label</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">seed_mask</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">inlet_mask</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">seed_mask</span><span class="o">.</span><span class="n">shape</span> <span class="o">!=</span> <span class="p">(</span><span class="n">n_p</span><span class="p">,):</span>
+            <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="s2">"inlet_mask must have shape (Np,)."</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">seed_mask</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="n">ParameterError</span><span class="p">(</span><span class="s2">"Invasion percolation requires at least one seed pore."</span><span class="p">)</span>
+
+    <span class="n">throat_pc</span> <span class="o">=</span> <span class="n">resolve_capillary_entry</span><span class="p">(</span>
+        <span class="n">network</span><span class="p">,</span> <span class="n">temperature_k</span><span class="o">=</span><span class="n">temperature_k</span><span class="p">,</span> <span class="n">entry_model</span><span class="o">=</span><span class="n">entry_model</span>
+    <span class="p">)</span>
+    <span class="n">blocked</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_throats</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">blocked_throats</span> <span class="ow">is</span> <span class="kc">None</span>
+        <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">blocked_throats</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">adj</span> <span class="o">=</span> <span class="n">build_adjacency_lists</span><span class="p">(</span><span class="n">network</span><span class="p">)</span>
+
+    <span class="n">invaded</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+    <span class="n">pore_entry_pc</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">order</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">pc_env</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="n">has_mpl</span> <span class="o">=</span> <span class="s2">"MPL"</span> <span class="ow">in</span> <span class="n">network</span><span class="o">.</span><span class="n">region_names</span>
+    <span class="n">mpl_mask</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">region_mask</span><span class="p">(</span><span class="s2">"MPL"</span><span class="p">)</span> <span class="k">if</span> <span class="n">has_mpl</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+    <span class="n">cl_mask</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">network</span><span class="o">.</span><span class="n">region_mask</span><span class="p">(</span><span class="s2">"CL"</span><span class="p">)</span> <span class="k">if</span> <span class="s2">"CL"</span> <span class="ow">in</span> <span class="n">network</span><span class="o">.</span><span class="n">region_names</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="n">gdl_mask</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">boundary_labels</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"gdl"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">))</span>
+
+    <span class="n">mpl_bt_pc</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="n">gdl_bt_pc</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+
+    <span class="c1"># Initialize seed pores (order by smallest incident throat entry pressure)</span>
+    <span class="n">heap</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">seed_indices</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">seed_mask</span><span class="p">)</span>
+    <span class="n">min_seed_pc</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">throat_pc</span><span class="p">))</span> <span class="k">if</span> <span class="n">network</span><span class="o">.</span><span class="n">n_throats</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">0.0</span>
+    <span class="n">applied_pc</span> <span class="o">=</span> <span class="n">min_seed_pc</span>
+
+    <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">seed_indices</span><span class="p">:</span>
+        <span class="n">pi</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
+        <span class="n">invaded</span><span class="p">[</span><span class="n">pi</span><span class="p">]</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="n">pore_entry_pc</span><span class="p">[</span><span class="n">pi</span><span class="p">]</span> <span class="o">=</span> <span class="n">applied_pc</span>
+        <span class="n">order</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">pi</span><span class="p">)</span>
+        <span class="n">pc_env</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">applied_pc</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">nb</span><span class="p">,</span> <span class="n">t_idx</span> <span class="ow">in</span> <span class="n">adj</span><span class="p">[</span><span class="n">pi</span><span class="p">]:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">blocked</span><span class="p">[</span><span class="n">t_idx</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">invaded</span><span class="p">[</span><span class="n">nb</span><span class="p">]:</span>
+                <span class="n">heapq</span><span class="o">.</span><span class="n">heappush</span><span class="p">(</span><span class="n">heap</span><span class="p">,</span> <span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">throat_pc</span><span class="p">[</span><span class="n">t_idx</span><span class="p">]),</span> <span class="n">t_idx</span><span class="p">,</span> <span class="n">nb</span><span class="p">))</span>
+
+    <span class="c1"># Advance front by minimum throat entry pressure</span>
+    <span class="k">while</span> <span class="n">heap</span><span class="p">:</span>
+        <span class="n">pc_t</span><span class="p">,</span> <span class="n">_t_idx</span><span class="p">,</span> <span class="n">p_next</span> <span class="o">=</span> <span class="n">heapq</span><span class="o">.</span><span class="n">heappop</span><span class="p">(</span><span class="n">heap</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">invaded</span><span class="p">[</span><span class="n">p_next</span><span class="p">]:</span>
+            <span class="k">continue</span>
+        <span class="n">invaded</span><span class="p">[</span><span class="n">p_next</span><span class="p">]</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="k">if</span> <span class="n">pc_t</span> <span class="o">&gt;</span> <span class="n">applied_pc</span><span class="p">:</span>
+            <span class="n">applied_pc</span> <span class="o">=</span> <span class="n">pc_t</span>
+        <span class="n">pore_entry_pc</span><span class="p">[</span><span class="n">p_next</span><span class="p">]</span> <span class="o">=</span> <span class="n">applied_pc</span>
+        <span class="n">order</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">p_next</span><span class="p">)</span>
+        <span class="n">pc_env</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">applied_pc</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">mpl_bt_pc</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">mpl_mask</span><span class="p">[</span><span class="n">p_next</span><span class="p">]:</span>
+            <span class="n">mpl_bt_pc</span> <span class="o">=</span> <span class="n">applied_pc</span>
+        <span class="k">if</span> <span class="n">gdl_bt_pc</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">gdl_mask</span><span class="p">[</span><span class="n">p_next</span><span class="p">]:</span>
+            <span class="n">gdl_bt_pc</span> <span class="o">=</span> <span class="n">applied_pc</span>
+
+        <span class="k">for</span> <span class="n">nb</span><span class="p">,</span> <span class="n">t_nb</span> <span class="ow">in</span> <span class="n">adj</span><span class="p">[</span><span class="n">p_next</span><span class="p">]:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">blocked</span><span class="p">[</span><span class="n">t_nb</span><span class="p">]</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">invaded</span><span class="p">[</span><span class="n">nb</span><span class="p">]:</span>
+                <span class="n">heapq</span><span class="o">.</span><span class="n">heappush</span><span class="p">(</span><span class="n">heap</span><span class="p">,</span> <span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">throat_pc</span><span class="p">[</span><span class="n">t_nb</span><span class="p">]),</span> <span class="n">t_nb</span><span class="p">,</span> <span class="n">nb</span><span class="p">))</span>
+
+    <span class="n">order_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">order</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)</span>
+    <span class="n">pc_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">pc_env</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">cum_vol</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">pore_volume</span><span class="p">[</span><span class="n">order_arr</span><span class="p">])</span>
+    <span class="n">sat_curve</span> <span class="o">=</span> <span class="n">cum_vol</span> <span class="o">/</span> <span class="n">network</span><span class="o">.</span><span class="n">total_pore_volume_m3</span>
+
+    <span class="n">cl_vol_total</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">pore_volume</span><span class="p">[</span><span class="n">cl_mask</span><span class="p">]))</span>
+    <span class="k">if</span> <span class="n">cl_vol_total</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="n">cl_vol_steps</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">cl_mask</span><span class="p">[</span><span class="n">order_arr</span><span class="p">],</span> <span class="n">network</span><span class="o">.</span><span class="n">pore_volume</span><span class="p">[</span><span class="n">order_arr</span><span class="p">],</span> <span class="mf">0.0</span><span class="p">)</span>
+        <span class="n">cl_sat_curve</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cumsum</span><span class="p">(</span><span class="n">cl_vol_steps</span><span class="p">)</span> <span class="o">/</span> <span class="n">cl_vol_total</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">cl_sat_curve</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">sat_curve</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">InvasionPercolationResult</span><span class="p">(</span>
+        <span class="n">network</span><span class="o">=</span><span class="n">network</span><span class="p">,</span>
+        <span class="n">invasion_order</span><span class="o">=</span><span class="n">order_arr</span><span class="p">,</span>
+        <span class="n">pore_entry_pc_pa</span><span class="o">=</span><span class="n">pore_entry_pc</span><span class="p">,</span>
+        <span class="n">saturation_curve</span><span class="o">=</span><span class="n">sat_curve</span><span class="p">,</span>
+        <span class="n">cl_saturation_curve</span><span class="o">=</span><span class="n">cl_sat_curve</span><span class="p">,</span>
+        <span class="n">pc_curve_pa</span><span class="o">=</span><span class="n">pc_arr</span><span class="p">,</span>
+        <span class="n">throat_entry_pc_pa</span><span class="o">=</span><span class="n">throat_pc</span><span class="p">,</span>
+        <span class="n">mpl_breakthrough_pc_pa</span><span class="o">=</span><span class="n">mpl_bt_pc</span><span class="p">,</span>
+        <span class="n">gdl_breakthrough_pc_pa</span><span class="o">=</span><span class="n">gdl_bt_pc</span><span class="p">,</span>
+        <span class="n">seed_mask</span><span class="o">=</span><span class="n">seed_mask</span><span class="p">,</span>
+    <span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_solve_hydraulic_spanning_flow</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="n">g_hyd</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="n">active_pores</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="n">inlet_label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">outlet_label</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Solve unit-pressure-drop steady Hagen–Poiseuille flow across spanning active pores [m^3/(Pa*s)]."""</span>
+    <span class="n">n_p</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">n_pores</span>
+    <span class="n">p0</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_conns</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="n">p1</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_conns</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">t_open</span> <span class="o">=</span> <span class="p">(</span><span class="n">g_hyd</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">active_pores</span><span class="p">[</span><span class="n">p0</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">active_pores</span><span class="p">[</span><span class="n">p1</span><span class="p">]</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">t_open</span><span class="p">):</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+
+    <span class="n">op0</span> <span class="o">=</span> <span class="n">p0</span><span class="p">[</span><span class="n">t_open</span><span class="p">]</span>
+    <span class="n">op1</span> <span class="o">=</span> <span class="n">p1</span><span class="p">[</span><span class="n">t_open</span><span class="p">]</span>
+    <span class="n">rows</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="n">op0</span><span class="p">,</span> <span class="n">op1</span><span class="p">])</span>
+    <span class="n">cols</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="n">op1</span><span class="p">,</span> <span class="n">op0</span><span class="p">])</span>
+    <span class="n">adj</span> <span class="o">=</span> <span class="n">coo_matrix</span><span class="p">((</span><span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">rows</span><span class="o">.</span><span class="n">size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int8</span><span class="p">),</span> <span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">cols</span><span class="p">)),</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="n">n_p</span><span class="p">))</span><span class="o">.</span><span class="n">tocsr</span><span class="p">()</span>
+    <span class="n">_</span><span class="p">,</span> <span class="n">labels</span> <span class="o">=</span> <span class="n">connected_components</span><span class="p">(</span><span class="n">adj</span><span class="p">,</span> <span class="n">directed</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">return_labels</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="n">inlet_mask</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">boundary_labels</span><span class="p">[</span><span class="n">inlet_label</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">active_pores</span>
+    <span class="n">outlet_mask</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">boundary_labels</span><span class="p">[</span><span class="n">outlet_label</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">active_pores</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">inlet_mask</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">outlet_mask</span><span class="p">)):</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+
+    <span class="n">in_comps</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">labels</span><span class="p">[</span><span class="n">inlet_mask</span><span class="p">])</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+    <span class="n">out_comps</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">labels</span><span class="p">[</span><span class="n">outlet_mask</span><span class="p">])</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+    <span class="n">span_comps</span> <span class="o">=</span> <span class="n">in_comps</span> <span class="o">&amp;</span> <span class="n">out_comps</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">span_comps</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">0.0</span>
+
+    <span class="n">span_mask</span> <span class="o">=</span> <span class="n">active_pores</span> <span class="o">&amp;</span> <span class="n">np</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">labels</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">span_comps</span><span class="p">))</span>
+    <span class="n">in_p</span> <span class="o">=</span> <span class="n">span_mask</span> <span class="o">&amp;</span> <span class="n">inlet_mask</span>
+    <span class="n">out_p</span> <span class="o">=</span> <span class="n">span_mask</span> <span class="o">&amp;</span> <span class="n">outlet_mask</span> <span class="o">&amp;</span> <span class="p">(</span><span class="o">~</span><span class="n">in_p</span><span class="p">)</span>
+    <span class="n">int_p</span> <span class="o">=</span> <span class="n">span_mask</span> <span class="o">&amp;</span> <span class="p">(</span><span class="o">~</span><span class="n">in_p</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="o">~</span><span class="n">out_p</span><span class="p">)</span>
+
+    <span class="n">t_act</span> <span class="o">=</span> <span class="n">t_open</span> <span class="o">&amp;</span> <span class="n">span_mask</span><span class="p">[</span><span class="n">p0</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">span_mask</span><span class="p">[</span><span class="n">p1</span><span class="p">]</span>
+    <span class="n">ap0</span> <span class="o">=</span> <span class="n">p0</span><span class="p">[</span><span class="n">t_act</span><span class="p">]</span>
+    <span class="n">ap1</span> <span class="o">=</span> <span class="n">p1</span><span class="p">[</span><span class="n">t_act</span><span class="p">]</span>
+    <span class="n">ag</span> <span class="o">=</span> <span class="n">g_hyd</span><span class="p">[</span><span class="n">t_act</span><span class="p">]</span>
+
+    <span class="n">direct_io</span> <span class="o">=</span> <span class="p">(</span><span class="n">in_p</span><span class="p">[</span><span class="n">ap0</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">out_p</span><span class="p">[</span><span class="n">ap1</span><span class="p">])</span> <span class="o">|</span> <span class="p">(</span><span class="n">in_p</span><span class="p">[</span><span class="n">ap1</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">out_p</span><span class="p">[</span><span class="n">ap0</span><span class="p">])</span>
+    <span class="n">q_direct</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">ag</span><span class="p">[</span><span class="n">direct_io</span><span class="p">]))</span>
+
+    <span class="n">int_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">int_p</span><span class="p">)</span>
+    <span class="n">n_int</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">int_idx</span><span class="o">.</span><span class="n">size</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">n_int</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">q_direct</span>
+
+    <span class="n">g2i</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">full</span><span class="p">(</span><span class="n">n_p</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)</span>
+    <span class="n">g2i</span><span class="p">[</span><span class="n">int_idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)</span>
+    <span class="n">i0</span> <span class="o">=</span> <span class="n">g2i</span><span class="p">[</span><span class="n">ap0</span><span class="p">]</span>
+    <span class="n">i1</span> <span class="o">=</span> <span class="n">g2i</span><span class="p">[</span><span class="n">ap1</span><span class="p">]</span>
+    <span class="n">m0</span> <span class="o">=</span> <span class="n">i0</span> <span class="o">&gt;=</span> <span class="mi">0</span>
+    <span class="n">m1</span> <span class="o">=</span> <span class="n">i1</span> <span class="o">&gt;=</span> <span class="mi">0</span>
+
+    <span class="n">diag</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">rhs_in</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">rhs_out</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">diag</span><span class="p">,</span> <span class="n">i0</span><span class="p">[</span><span class="n">m0</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m0</span><span class="p">])</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">diag</span><span class="p">,</span> <span class="n">i1</span><span class="p">[</span><span class="n">m1</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m1</span><span class="p">])</span>
+
+    <span class="n">both_int</span> <span class="o">=</span> <span class="n">m0</span> <span class="o">&amp;</span> <span class="n">m1</span>
+    <span class="n">r_mat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="n">i0</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="n">i1</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)])</span>
+    <span class="n">c_mat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="n">i1</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="n">i0</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)])</span>
+    <span class="n">v_mat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">([</span><span class="o">-</span><span class="n">ag</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="o">-</span><span class="n">ag</span><span class="p">[</span><span class="n">both_int</span><span class="p">],</span> <span class="n">diag</span><span class="p">])</span>
+    <span class="n">mat</span> <span class="o">=</span> <span class="n">coo_matrix</span><span class="p">((</span><span class="n">v_mat</span><span class="p">,</span> <span class="p">(</span><span class="n">r_mat</span><span class="p">,</span> <span class="n">c_mat</span><span class="p">)),</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="n">n_int</span><span class="p">,</span> <span class="n">n_int</span><span class="p">))</span><span class="o">.</span><span class="n">tocsc</span><span class="p">()</span>
+
+    <span class="n">m0_in</span> <span class="o">=</span> <span class="n">m0</span> <span class="o">&amp;</span> <span class="n">in_p</span><span class="p">[</span><span class="n">ap1</span><span class="p">]</span>
+    <span class="n">m1_in</span> <span class="o">=</span> <span class="n">m1</span> <span class="o">&amp;</span> <span class="n">in_p</span><span class="p">[</span><span class="n">ap0</span><span class="p">]</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">rhs_in</span><span class="p">,</span> <span class="n">i0</span><span class="p">[</span><span class="n">m0_in</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m0_in</span><span class="p">])</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">rhs_in</span><span class="p">,</span> <span class="n">i1</span><span class="p">[</span><span class="n">m1_in</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m1_in</span><span class="p">])</span>
+
+    <span class="n">m0_out</span> <span class="o">=</span> <span class="n">m0</span> <span class="o">&amp;</span> <span class="n">out_p</span><span class="p">[</span><span class="n">ap1</span><span class="p">]</span>
+    <span class="n">m1_out</span> <span class="o">=</span> <span class="n">m1</span> <span class="o">&amp;</span> <span class="n">out_p</span><span class="p">[</span><span class="n">ap0</span><span class="p">]</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">rhs_out</span><span class="p">,</span> <span class="n">i0</span><span class="p">[</span><span class="n">m0_out</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m0_out</span><span class="p">])</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">add</span><span class="o">.</span><span class="n">at</span><span class="p">(</span><span class="n">rhs_out</span><span class="p">,</span> <span class="n">i1</span><span class="p">[</span><span class="n">m1_out</span><span class="p">],</span> <span class="n">ag</span><span class="p">[</span><span class="n">m1_out</span><span class="p">])</span>
+
+    <span class="n">inv_sqrt_d</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">diag</span><span class="p">)</span>
+    <span class="n">scale_op</span> <span class="o">=</span> <span class="n">diags</span><span class="p">(</span><span class="n">inv_sqrt_d</span><span class="p">,</span> <span class="nb">format</span><span class="o">=</span><span class="s2">"csc"</span><span class="p">)</span>
+    <span class="n">lu</span> <span class="o">=</span> <span class="n">splu</span><span class="p">((</span><span class="n">scale_op</span> <span class="o">@</span> <span class="n">mat</span> <span class="o">@</span> <span class="n">scale_op</span><span class="p">)</span><span class="o">.</span><span class="n">tocsc</span><span class="p">())</span>
+    <span class="n">p_int</span> <span class="o">=</span> <span class="n">inv_sqrt_d</span> <span class="o">*</span> <span class="n">lu</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">inv_sqrt_d</span> <span class="o">*</span> <span class="n">rhs_in</span><span class="p">)</span>
+    <span class="n">u_int</span> <span class="o">=</span> <span class="n">inv_sqrt_d</span> <span class="o">*</span> <span class="n">lu</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">inv_sqrt_d</span> <span class="o">*</span> <span class="n">rhs_out</span><span class="p">)</span>
+
+    <span class="n">q_in</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">rhs_in</span><span class="p">,</span> <span class="n">u_int</span><span class="p">))</span> <span class="o">+</span> <span class="n">q_direct</span>
+    <span class="n">q_out</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">dot</span><span class="p">(</span><span class="n">rhs_out</span><span class="p">,</span> <span class="n">p_int</span><span class="p">))</span> <span class="o">+</span> <span class="n">q_direct</span>
+    <span class="k">return</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">q_in</span> <span class="o">+</span> <span class="n">q_out</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="compute_liquid_relative_permeability">
+<a class="viewcode-back" href="../../../modules/micro.html#pemfrost.micro.compute_liquid_relative_permeability">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_liquid_relative_permeability</span><span class="p">(</span>
+    <span class="n">network</span><span class="p">:</span> <span class="n">PorousNetwork</span><span class="p">,</span>
+    <span class="n">invasion</span><span class="p">:</span> <span class="n">InvasionPercolationResult</span><span class="p">,</span>
+    <span class="n">sat_grid</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">inlet_label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"membrane"</span><span class="p">,</span>
+    <span class="n">outlet_label</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"gdl"</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">263.15</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Compute PNM Hagen–Poiseuille liquid relative permeability ``k_rl(s_l)`` along invasion sequence.</span>
+
+<span class="sd">    At each saturation knot ``s`` in ``sat_grid``, evaluates the steady-state</span>
+<span class="sd">    liquid flow across the spanning cluster of liquid-invaded pores using</span>
+<span class="sd">    cylindrical Poiseuille throat conductances</span>
+<span class="sd">    :math:`g_{l,t} = \\frac{\\pi r_t^4}{8\\mu_l(T) L_t}` and normalizes by the</span>
+<span class="sd">    fully liquid-saturated single-phase flow :math:`Q_{\\text{sat}}`.</span>
+<span class="sd">    """</span>
+    <span class="n">s_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">sat_grid</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">mu_l</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">water_viscosity_vft</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">))</span>
+    <span class="n">area_mult</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_props</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"area_multiplier"</span><span class="p">)</span>
+    <span class="n">scale</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_throats</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span> <span class="k">if</span> <span class="n">area_mult</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">area_mult</span>
+    <span class="n">g_sat</span> <span class="o">=</span> <span class="n">scale</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">throat_radius</span><span class="o">**</span><span class="mi">4</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mf">8.0</span> <span class="o">*</span> <span class="n">mu_l</span> <span class="o">*</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_length</span><span class="p">)</span>
+
+    <span class="n">all_open</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">network</span><span class="o">.</span><span class="n">n_pores</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
+    <span class="n">q_sat</span> <span class="o">=</span> <span class="n">_solve_hydraulic_spanning_flow</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="n">g_sat</span><span class="p">,</span> <span class="n">all_open</span><span class="p">,</span> <span class="n">inlet_label</span><span class="p">,</span> <span class="n">outlet_label</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">q_sat</span> <span class="o">&lt;=</span> <span class="mf">1e-30</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">s_arr</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+
+    <span class="n">p0</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_conns</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="n">p1</span> <span class="o">=</span> <span class="n">network</span><span class="o">.</span><span class="n">throat_conns</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">k_rl</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros_like</span><span class="p">(</span><span class="n">s_arr</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">s_val</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">s_arr</span><span class="p">):</span>
+        <span class="n">s_clamped</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">s_val</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">s_clamped</span> <span class="o">&lt;=</span> <span class="mf">1e-12</span><span class="p">:</span>
+            <span class="n">k_rl</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="k">elif</span> <span class="n">s_clamped</span> <span class="o">&gt;=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="mf">1e-9</span><span class="p">:</span>
+            <span class="n">k_rl</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">s_l_pore</span> <span class="o">=</span> <span class="n">invasion</span><span class="o">.</span><span class="n">saturation_field_at</span><span class="p">(</span><span class="n">s_clamped</span><span class="p">)</span>
+            <span class="n">liq_mask</span> <span class="o">=</span> <span class="n">s_l_pore</span> <span class="o">&gt;</span> <span class="mf">1e-6</span>
+            <span class="c1"># Active liquid throat conductance weighted by minimum endpoint fill</span>
+            <span class="n">s_throat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">s_l_pore</span><span class="p">[</span><span class="n">p0</span><span class="p">],</span> <span class="n">s_l_pore</span><span class="p">[</span><span class="n">p1</span><span class="p">])</span>
+            <span class="n">g_curr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">liq_mask</span><span class="p">[</span><span class="n">p0</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">liq_mask</span><span class="p">[</span><span class="n">p1</span><span class="p">],</span> <span class="n">g_sat</span> <span class="o">*</span> <span class="n">s_throat</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+            <span class="n">q_curr</span> <span class="o">=</span> <span class="n">_solve_hydraulic_spanning_flow</span><span class="p">(</span>
+                <span class="n">network</span><span class="p">,</span> <span class="n">g_curr</span><span class="p">,</span> <span class="n">liq_mask</span><span class="p">,</span> <span class="n">inlet_label</span><span class="p">,</span> <span class="n">outlet_label</span>
+            <span class="p">)</span>
+            <span class="n">k_rl</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">q_curr</span> <span class="o">/</span> <span class="n">q_sat</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">k_rl</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

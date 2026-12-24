@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.benchmarks.huo2019_tajiri2007 &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/benchmarks/huo2019_tajiri2007';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/benchmarks/huo2019_tajiri2007.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.benchmarks.huo2019_tajiri2007</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.benchmarks.huo2019_tajiri2007</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Digitized Huo (2019) / Tajiri (2007) -20 C cold-start reference curves and benchmark runner.</span>
+
+<span class="sd">All reference trajectories stored here are **digitized** from published figures</span>
+<span class="sd">with explicit estimated reading uncertainties and are never presented as</span>
+<span class="sd">original author raw datasets.</span>
+
+<span class="sd">References</span>
+<span class="sd">----------</span>
+<span class="sd">- S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788</span>
+<span class="sd">  (Fig. 4a: ``lambda_0 = 3.4``; Fig. 5a: ``lambda_0 = 2.9``; -20 C, 0.1 A/cm^2).</span>
+<span class="sd">- K. Tajiri, Y. Tabuchi, F. Kagami, S. Takahashi, K. Yoshizawa, C.-Y. Wang,</span>
+<span class="sd">  *J. Power Sources* 165 (2007) 279–286 (Fig. 9 experimental -20 C curves).</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.protocols</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConstantCurrent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.solver</span><span class="w"> </span><span class="kn">import</span> <span class="n">SolverOptions</span><span class="p">,</span> <span class="n">solve_macro</span>
+
+
+<div class="viewcode-block" id="DigitizedReferenceCurve">
+<a class="viewcode-back" href="../../../modules/benchmarks.html#pemfrost.benchmarks.DigitizedReferenceCurve">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DigitizedReferenceCurve</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Digitized literature voltage trajectory with explicit reading uncertainty metadata."""</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">citation</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">figure_label</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">curve_kind</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># "model" | "experiment"</span>
+    <span class="n">lambda_init</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">current_density_a_per_m2</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">times_s</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">voltages_v</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+    <span class="n">shutdown_time_s</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">data_provenance</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"digitized"</span>
+    <span class="n">time_uncertainty_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span>
+    <span class="n">voltage_uncertainty_v</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.01</span></div>
+
+
+
+<span class="c1"># Digitized checkpoints from Huo, Jiao &amp; Park (2019) Fig. 5a (lambda_0 = 2.9, -20 C, 1000 A/m^2)</span>
+<span class="n">HUO2019_FIG5A_LAM29_MODEL</span> <span class="o">=</span> <span class="n">DigitizedReferenceCurve</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s2">"huo2019_fig5a_lam2.9_model"</span><span class="p">,</span>
+    <span class="n">citation</span><span class="o">=</span><span class="s2">"S. Huo, K. Jiao, J. W. Park, Applied Energy 233-234 (2019) 776-788"</span><span class="p">,</span>
+    <span class="n">figure_label</span><span class="o">=</span><span class="s2">"Fig. 5a (model curve, lambda_0 = 2.9)"</span><span class="p">,</span>
+    <span class="n">curve_kind</span><span class="o">=</span><span class="s2">"model"</span><span class="p">,</span>
+    <span class="n">lambda_init</span><span class="o">=</span><span class="mf">2.9</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="o">=</span><span class="mf">253.15</span><span class="p">,</span>
+    <span class="n">current_density_a_per_m2</span><span class="o">=</span><span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">times_s</span><span class="o">=</span><span class="p">(</span><span class="mf">1.25</span><span class="p">,</span> <span class="mf">10.27</span><span class="p">,</span> <span class="mf">20.27</span><span class="p">,</span> <span class="mf">30.26</span><span class="p">,</span> <span class="mf">40.26</span><span class="p">,</span> <span class="mf">48.25</span><span class="p">,</span> <span class="mf">60.25</span><span class="p">,</span> <span class="mf">70.25</span><span class="p">,</span> <span class="mf">77.75</span><span class="p">),</span>
+    <span class="n">voltages_v</span><span class="o">=</span><span class="p">(</span><span class="mf">0.634</span><span class="p">,</span> <span class="mf">0.632</span><span class="p">,</span> <span class="mf">0.649</span><span class="p">,</span> <span class="mf">0.660</span><span class="p">,</span> <span class="mf">0.666</span><span class="p">,</span> <span class="mf">0.668</span><span class="p">,</span> <span class="mf">0.665</span><span class="p">,</span> <span class="mf">0.655</span><span class="p">,</span> <span class="mf">0.614</span><span class="p">),</span>
+    <span class="n">shutdown_time_s</span><span class="o">=</span><span class="mf">79.5</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># Digitized checkpoints from Huo, Jiao &amp; Park (2019) Fig. 4a (lambda_0 = 3.4, -20 C, 1000 A/m^2)</span>
+<span class="n">HUO2019_FIG4A_LAM34_MODEL</span> <span class="o">=</span> <span class="n">DigitizedReferenceCurve</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s2">"huo2019_fig4a_lam3.4_model"</span><span class="p">,</span>
+    <span class="n">citation</span><span class="o">=</span><span class="s2">"S. Huo, K. Jiao, J. W. Park, Applied Energy 233-234 (2019) 776-788"</span><span class="p">,</span>
+    <span class="n">figure_label</span><span class="o">=</span><span class="s2">"Fig. 4a (model curve, lambda_0 = 3.4)"</span><span class="p">,</span>
+    <span class="n">curve_kind</span><span class="o">=</span><span class="s2">"model"</span><span class="p">,</span>
+    <span class="n">lambda_init</span><span class="o">=</span><span class="mf">3.4</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="o">=</span><span class="mf">253.15</span><span class="p">,</span>
+    <span class="n">current_density_a_per_m2</span><span class="o">=</span><span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">times_s</span><span class="o">=</span><span class="p">(</span><span class="mf">0.89</span><span class="p">,</span> <span class="mf">10.24</span><span class="p">,</span> <span class="mf">20.25</span><span class="p">,</span> <span class="mf">31.24</span><span class="p">,</span> <span class="mf">40.24</span><span class="p">,</span> <span class="mf">50.24</span><span class="p">,</span> <span class="mf">58.24</span><span class="p">,</span> <span class="mf">61.24</span><span class="p">),</span>
+    <span class="n">voltages_v</span><span class="o">=</span><span class="p">(</span><span class="mf">0.653</span><span class="p">,</span> <span class="mf">0.648</span><span class="p">,</span> <span class="mf">0.656</span><span class="p">,</span> <span class="mf">0.662</span><span class="p">,</span> <span class="mf">0.662</span><span class="p">,</span> <span class="mf">0.657</span><span class="p">,</span> <span class="mf">0.636</span><span class="p">,</span> <span class="mf">0.587</span><span class="p">),</span>
+    <span class="n">shutdown_time_s</span><span class="o">=</span><span class="mf">62.5</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># Digitized experimental checkpoints from Tajiri et al. (2007) Fig. 9 (re-plotted in Huo Fig. 5a)</span>
+<span class="n">TAJIRI2007_FIG9_LAM29_EXP</span> <span class="o">=</span> <span class="n">DigitizedReferenceCurve</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s2">"tajiri2007_fig9_lam2.9_exp"</span><span class="p">,</span>
+    <span class="n">citation</span><span class="o">=</span><span class="s2">"K. Tajiri et al., J. Power Sources 165 (2007) 279-286"</span><span class="p">,</span>
+    <span class="n">figure_label</span><span class="o">=</span><span class="s2">"Fig. 9 (60 s dry purge, lambda_0 = 2.9)"</span><span class="p">,</span>
+    <span class="n">curve_kind</span><span class="o">=</span><span class="s2">"experiment"</span><span class="p">,</span>
+    <span class="n">lambda_init</span><span class="o">=</span><span class="mf">2.9</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="o">=</span><span class="mf">253.15</span><span class="p">,</span>
+    <span class="n">current_density_a_per_m2</span><span class="o">=</span><span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">times_s</span><span class="o">=</span><span class="p">(</span><span class="mf">0.85</span><span class="p">,</span> <span class="mf">9.87</span><span class="p">,</span> <span class="mf">19.69</span><span class="p">,</span> <span class="mf">30.05</span><span class="p">,</span> <span class="mf">40.54</span><span class="p">,</span> <span class="mf">51.35</span><span class="p">,</span> <span class="mf">58.46</span><span class="p">,</span> <span class="mf">65.86</span><span class="p">,</span> <span class="mf">72.74</span><span class="p">,</span> <span class="mf">75.74</span><span class="p">),</span>
+    <span class="n">voltages_v</span><span class="o">=</span><span class="p">(</span><span class="mf">0.594</span><span class="p">,</span> <span class="mf">0.612</span><span class="p">,</span> <span class="mf">0.635</span><span class="p">,</span> <span class="mf">0.647</span><span class="p">,</span> <span class="mf">0.661</span><span class="p">,</span> <span class="mf">0.670</span><span class="p">,</span> <span class="mf">0.671</span><span class="p">,</span> <span class="mf">0.627</span><span class="p">,</span> <span class="mf">0.467</span><span class="p">,</span> <span class="mf">0.302</span><span class="p">),</span>
+    <span class="n">shutdown_time_s</span><span class="o">=</span><span class="mf">75.7</span><span class="p">,</span>
+    <span class="n">time_uncertainty_s</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="c1"># Digitized experimental checkpoints from Tajiri et al. (2007) Fig. 9 (re-plotted in Huo Fig. 4a)</span>
+<span class="n">TAJIRI2007_FIG9_LAM34_EXP</span> <span class="o">=</span> <span class="n">DigitizedReferenceCurve</span><span class="p">(</span>
+    <span class="n">name</span><span class="o">=</span><span class="s2">"tajiri2007_fig9_lam3.4_exp"</span><span class="p">,</span>
+    <span class="n">citation</span><span class="o">=</span><span class="s2">"K. Tajiri et al., J. Power Sources 165 (2007) 279-286"</span><span class="p">,</span>
+    <span class="n">figure_label</span><span class="o">=</span><span class="s2">"Fig. 9 (30 s dry purge, lambda_0 = 3.4)"</span><span class="p">,</span>
+    <span class="n">curve_kind</span><span class="o">=</span><span class="s2">"experiment"</span><span class="p">,</span>
+    <span class="n">lambda_init</span><span class="o">=</span><span class="mf">3.4</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="o">=</span><span class="mf">253.15</span><span class="p">,</span>
+    <span class="n">current_density_a_per_m2</span><span class="o">=</span><span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">times_s</span><span class="o">=</span><span class="p">(</span><span class="mf">0.80</span><span class="p">,</span> <span class="mf">10.24</span><span class="p">,</span> <span class="mf">19.94</span><span class="p">,</span> <span class="mf">31.15</span><span class="p">,</span> <span class="mf">38.64</span><span class="p">,</span> <span class="mf">45.67</span><span class="p">,</span> <span class="mf">50.74</span><span class="p">,</span> <span class="mf">55.52</span><span class="p">,</span> <span class="mf">59.24</span><span class="p">),</span>
+    <span class="n">voltages_v</span><span class="o">=</span><span class="p">(</span><span class="mf">0.623</span><span class="p">,</span> <span class="mf">0.640</span><span class="p">,</span> <span class="mf">0.654</span><span class="p">,</span> <span class="mf">0.662</span><span class="p">,</span> <span class="mf">0.663</span><span class="p">,</span> <span class="mf">0.645</span><span class="p">,</span> <span class="mf">0.620</span><span class="p">,</span> <span class="mf">0.508</span><span class="p">,</span> <span class="mf">0.286</span><span class="p">),</span>
+    <span class="n">shutdown_time_s</span><span class="o">=</span><span class="mf">59.0</span><span class="p">,</span>
+    <span class="n">time_uncertainty_s</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
+<span class="p">)</span>
+
+
+<div class="viewcode-block" id="BenchmarkComparisonResult">
+<a class="viewcode-back" href="../../../modules/benchmarks.html#pemfrost.benchmarks.BenchmarkComparisonResult">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BenchmarkComparisonResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Quantitative discrepancy report between a preset run and a digitized literature curve."""</span>
+
+    <span class="n">preset_name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">reference_name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">lambda_init</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">termination_status</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">termination_classification</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">stop_time_s</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">ref_shutdown_time_s</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">shutdown_time_diff_s</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">v_initial_v</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">v_peak_v</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">mean_voltage_bias_v</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">rmse_voltage_v</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">n_overlap_points</span><span class="p">:</span> <span class="nb">int</span>
+    <span class="n">water_rel_residual</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">energy_rel_residual</span><span class="p">:</span> <span class="nb">float</span></div>
+
+
+
+<div class="viewcode-block" id="run_huo2019_tajiri2007_benchmark">
+<a class="viewcode-back" href="../../../modules/benchmarks.html#pemfrost.benchmarks.run_huo2019_tajiri2007_benchmark">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">run_huo2019_tajiri2007_benchmark</span><span class="p">(</span>
+    <span class="n">preset_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"huo2019"</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">references</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">DigitizedReferenceCurve</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">HUO2019_FIG5A_LAM29_MODEL</span><span class="p">,</span>
+        <span class="n">HUO2019_FIG4A_LAM34_MODEL</span><span class="p">,</span>
+    <span class="p">),</span>
+    <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">t_end_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">120.0</span><span class="p">,</span>
+    <span class="n">solver_options</span><span class="p">:</span> <span class="n">SolverOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">BenchmarkComparisonResult</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Compare a macroscale preset against digitized Huo (2019) / Tajiri (2007) curves.</span>
+
+<span class="sd">    Reports voltage bias, RMSE over overlapping pre-shutdown checkpoints, and</span>
+<span class="sd">    shutdown-time discrepancy without modifying direct-prediction preset values.</span>
+<span class="sd">    """</span>
+    <span class="n">opts</span> <span class="o">=</span> <span class="n">solver_options</span> <span class="k">if</span> <span class="n">solver_options</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">SolverOptions</span><span class="p">()</span>
+    <span class="n">extra</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">overrides</span><span class="p">)</span> <span class="k">if</span> <span class="n">overrides</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="p">{}</span>
+    <span class="n">results</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">BenchmarkComparisonResult</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">for</span> <span class="n">ref</span> <span class="ow">in</span> <span class="n">references</span><span class="p">:</span>
+        <span class="n">merged</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"macro.t_init"</span><span class="p">:</span> <span class="n">ref</span><span class="o">.</span><span class="n">temperature_k</span><span class="p">,</span>
+            <span class="s2">"macro.t_ambient"</span><span class="p">:</span> <span class="n">ref</span><span class="o">.</span><span class="n">temperature_k</span><span class="p">,</span>
+            <span class="s2">"macro.lambda_init"</span><span class="p">:</span> <span class="n">ref</span><span class="o">.</span><span class="n">lambda_init</span><span class="p">,</span>
+            <span class="o">**</span><span class="n">extra</span><span class="p">,</span>
+        <span class="p">}</span>
+        <span class="n">sim</span> <span class="o">=</span> <span class="n">solve_macro</span><span class="p">(</span>
+            <span class="n">preset_name</span><span class="p">,</span>
+            <span class="n">t_end_s</span><span class="o">=</span><span class="n">t_end_s</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="n">merged</span><span class="p">,</span>
+            <span class="n">protocol</span><span class="o">=</span><span class="n">ConstantCurrent</span><span class="p">(</span><span class="n">ref</span><span class="o">.</span><span class="n">current_density_a_per_m2</span><span class="p">),</span>
+            <span class="n">solver_options</span><span class="o">=</span><span class="n">opts</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">t_sim</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">times_s</span>
+        <span class="n">v_sim</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]</span>
+        <span class="n">t_ref</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+        <span class="n">v_ref</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+
+        <span class="c1"># Evaluate discrepancy over digitized checkpoints strictly within [0, t_sim[-1]]</span>
+        <span class="n">valid</span> <span class="o">=</span> <span class="p">(</span><span class="n">t_ref</span> <span class="o">&gt;=</span> <span class="n">t_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">t_ref</span> <span class="o">&lt;=</span> <span class="n">t_sim</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+        <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">valid</span><span class="p">):</span>
+            <span class="n">v_interp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">interp</span><span class="p">(</span><span class="n">t_ref</span><span class="p">[</span><span class="n">valid</span><span class="p">],</span> <span class="n">t_sim</span><span class="p">,</span> <span class="n">v_sim</span><span class="p">)</span>
+            <span class="n">diff</span> <span class="o">=</span> <span class="n">v_interp</span> <span class="o">-</span> <span class="n">v_ref</span><span class="p">[</span><span class="n">valid</span><span class="p">]</span>
+            <span class="n">bias</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">diff</span><span class="p">))</span>
+            <span class="n">rmse</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">diff</span><span class="o">**</span><span class="mi">2</span><span class="p">)))</span>
+            <span class="n">n_ov</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">valid</span><span class="p">))</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">bias</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">)</span>
+            <span class="n">rmse</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">)</span>
+            <span class="n">n_ov</span> <span class="o">=</span> <span class="mi">0</span>
+
+        <span class="n">results</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+            <span class="n">BenchmarkComparisonResult</span><span class="p">(</span>
+                <span class="n">preset_name</span><span class="o">=</span><span class="n">preset_name</span><span class="p">,</span>
+                <span class="n">reference_name</span><span class="o">=</span><span class="n">ref</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+                <span class="n">lambda_init</span><span class="o">=</span><span class="n">ref</span><span class="o">.</span><span class="n">lambda_init</span><span class="p">,</span>
+                <span class="n">termination_status</span><span class="o">=</span><span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
+                <span class="n">termination_classification</span><span class="o">=</span><span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">classification</span><span class="p">,</span>
+                <span class="n">stop_time_s</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">time_s</span><span class="p">),</span>
+                <span class="n">ref_shutdown_time_s</span><span class="o">=</span><span class="n">ref</span><span class="o">.</span><span class="n">shutdown_time_s</span><span class="p">,</span>
+                <span class="n">shutdown_time_diff_s</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">time_s</span> <span class="o">-</span> <span class="n">ref</span><span class="o">.</span><span class="n">shutdown_time_s</span><span class="p">),</span>
+                <span class="n">v_initial_v</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">v_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
+                <span class="n">v_peak_v</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">v_sim</span><span class="p">)),</span>
+                <span class="n">mean_voltage_bias_v</span><span class="o">=</span><span class="n">bias</span><span class="p">,</span>
+                <span class="n">rmse_voltage_v</span><span class="o">=</span><span class="n">rmse</span><span class="p">,</span>
+                <span class="n">n_overlap_points</span><span class="o">=</span><span class="n">n_ov</span><span class="p">,</span>
+                <span class="n">water_rel_residual</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">water_rel_residual</span><span class="p">),</span>
+                <span class="n">energy_rel_residual</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">energy_rel_residual</span><span class="p">),</span>
+            <span class="p">)</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="n">results</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

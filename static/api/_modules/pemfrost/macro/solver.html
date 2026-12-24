@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.macro.solver &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/macro/solver';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/macro/solver.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.macro.solver</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.macro.solver</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Monolithic CasADi + SUNDIALS IDAS solver pipeline for :class:`MacroModel`."""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.exceptions</span><span class="w"> </span><span class="kn">import</span> <span class="n">OptionalDependencyError</span><span class="p">,</span> <span class="n">SolverConvergenceError</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.manifest</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">BudgetReport</span><span class="p">,</span>
+    <span class="n">RunManifest</span><span class="p">,</span>
+    <span class="n">SimulationResult</span><span class="p">,</span>
+    <span class="n">TerminationInfo</span><span class="p">,</span>
+    <span class="n">array_sha256</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">EventSpec</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">MacroModel</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_import_casadi</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="kn">import</span><span class="w"> </span><span class="nn">casadi</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">ca</span>
+    <span class="k">except</span> <span class="ne">ImportError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">OptionalDependencyError</span><span class="p">(</span>
+            <span class="s2">"CasADi is required for pemfrost.macro. Install with `pip install pemfrost[macro]`."</span>
+        <span class="p">)</span> <span class="kn">from</span><span class="w"> </span><span class="nn">exc</span>
+    <span class="k">return</span> <span class="n">ca</span>
+
+
+<span class="n">_FIELD_ABSTOL_SCALES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"q_n"</span><span class="p">:</span> <span class="mf">1.0e4</span><span class="p">,</span>
+    <span class="s2">"q_f"</span><span class="p">:</span> <span class="mf">1.0e4</span><span class="p">,</span>
+    <span class="s2">"q_l"</span><span class="p">:</span> <span class="mf">1.0e3</span><span class="p">,</span>
+    <span class="s2">"q_i"</span><span class="p">:</span> <span class="mf">1.0e3</span><span class="p">,</span>
+    <span class="s2">"q_v"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+    <span class="s2">"q_h2"</span><span class="p">:</span> <span class="mf">10.0</span><span class="p">,</span>
+    <span class="s2">"q_o2"</span><span class="p">:</span> <span class="mf">10.0</span><span class="p">,</span>
+    <span class="s2">"q_n2"</span><span class="p">:</span> <span class="mf">10.0</span><span class="p">,</span>
+    <span class="s2">"T"</span><span class="p">:</span> <span class="mf">100.0</span><span class="p">,</span>
+<span class="p">}</span>
+
+
+<div class="viewcode-block" id="SolverOptions">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.SolverOptions">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">SolverOptions</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Numerical configuration for the CasADi + SUNDIALS IDAS solver."""</span>
+
+    <span class="n">reltol</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0e-10</span>
+    <span class="n">abstol</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0e-12</span>
+    <span class="n">use_scaled_abstol</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+    <span class="n">max_num_steps</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">5000</span>
+    <span class="n">linear_solver</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"csparse"</span>
+    <span class="n">homotopy_steps</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">event_refine_iters</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">12</span>
+    <span class="n">dt_initial_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span>
+    <span class="n">dt_max_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">5.0</span>
+    <span class="n">dt_min_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0e-5</span>
+
+<div class="viewcode-block" id="SolverOptions.to_dict">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.SolverOptions.to_dict">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_dict</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Serialize solver options to a JSON-safe dictionary for manifests."""</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"reltol"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">reltol</span><span class="p">,</span>
+            <span class="s2">"abstol"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">abstol</span><span class="p">,</span>
+            <span class="s2">"use_scaled_abstol"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">use_scaled_abstol</span><span class="p">,</span>
+            <span class="s2">"max_num_steps"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">max_num_steps</span><span class="p">,</span>
+            <span class="s2">"linear_solver"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear_solver</span><span class="p">,</span>
+            <span class="s2">"homotopy_steps"</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">homotopy_steps</span><span class="p">),</span>
+            <span class="s2">"event_refine_iters"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">event_refine_iters</span><span class="p">,</span>
+            <span class="s2">"dt_initial_s"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">dt_initial_s</span><span class="p">,</span>
+            <span class="s2">"dt_max_s"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">dt_max_s</span><span class="p">,</span>
+            <span class="s2">"dt_min_s"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">dt_min_s</span><span class="p">,</span>
+        <span class="p">}</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="ExternalCellFieldSpec">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.ExternalCellFieldSpec">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ExternalCellFieldSpec</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Specification of runtime cell-level override parameters compiled into the CasADi DAE.</span>
+
+<span class="sd">    Each entry in ``fields`` pairs an override key accepted by</span>
+<span class="sd">    :meth:`MacroModel.evaluate_system` (e.g. ``"d_o2_rel_mol"``, ``"ecsa_c"``)</span>
+<span class="sd">    with an ordered tuple of global 1D cell indices. Values are packed flat in</span>
+<span class="sd">    the exact order declared by ``fields``.</span>
+<span class="sd">    """</span>
+
+    <span class="n">fields</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span> <span class="o">...</span><span class="p">]</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">n_params</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Total number of flat scalar external cell-field parameters."""</span>
+        <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">idxs</span><span class="p">)</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">idxs</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">fields</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="MacroSolver">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">MacroSolver</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Compiles and integrates a :class:`MacroModel` using CasADi AD + SUNDIALS IDAS."""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">model</span><span class="p">:</span> <span class="n">MacroModel</span><span class="p">,</span>
+        <span class="n">options</span><span class="p">:</span> <span class="n">SolverOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_param_spec</span><span class="p">:</span> <span class="n">ExternalCellFieldSpec</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">model</span> <span class="o">=</span> <span class="n">model</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">options</span> <span class="o">=</span> <span class="n">options</span> <span class="k">if</span> <span class="n">options</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">SolverOptions</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">ext_param_spec</span><span class="p">:</span> <span class="n">ExternalCellFieldSpec</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="n">ext_param_spec</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">ext_param_spec</span><span class="o">.</span><span class="n">n_params</span> <span class="k">if</span> <span class="n">ext_param_spec</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_ca</span> <span class="o">=</span> <span class="n">_import_casadi</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_compile</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_compile</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">ca</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ca</span>
+        <span class="n">reg</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">registry</span>
+        <span class="n">opts</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span>
+
+        <span class="c1"># Symbolic vectors</span>
+        <span class="n">t_tau</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"tau"</span><span class="p">)</span>  <span class="c1"># normalized step time in [0, 1]</span>
+        <span class="n">p_time</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"p_time"</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>  <span class="c1"># [t_start, dt]</span>
+        <span class="n">t_phys</span> <span class="o">=</span> <span class="n">p_time</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">p_time</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">t_tau</span>
+
+        <span class="n">x_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">reg</span><span class="o">.</span><span class="n">nx</span><span class="p">)</span>
+        <span class="n">z_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"z"</span><span class="p">,</span> <span class="n">reg</span><span class="o">.</span><span class="n">nz</span><span class="p">)</span>
+        <span class="n">load_scale_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"load_scale"</span><span class="p">)</span>
+        <span class="n">t_init_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"t_init"</span><span class="p">)</span>
+
+        <span class="n">p_ext_sym</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="n">cell_overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">ext_param_spec</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">p_ext_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"p_ext"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span><span class="p">)</span>
+            <span class="n">cell_overrides</span> <span class="o">=</span> <span class="p">{}</span>
+            <span class="n">cursor</span> <span class="o">=</span> <span class="mi">0</span>
+            <span class="k">for</span> <span class="n">field_name</span><span class="p">,</span> <span class="n">idxs</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">ext_param_spec</span><span class="o">.</span><span class="n">fields</span><span class="p">:</span>
+                <span class="n">bucket</span> <span class="o">=</span> <span class="n">cell_overrides</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="n">field_name</span><span class="p">,</span> <span class="p">{})</span>
+                <span class="k">for</span> <span class="n">cid</span> <span class="ow">in</span> <span class="n">idxs</span><span class="p">:</span>
+                    <span class="n">bucket</span><span class="p">[</span><span class="nb">int</span><span class="p">(</span><span class="n">cid</span><span class="p">)]</span> <span class="o">=</span> <span class="n">p_ext_sym</span><span class="p">[</span><span class="n">cursor</span><span class="p">]</span>
+                    <span class="n">cursor</span> <span class="o">+=</span> <span class="mi">1</span>
+
+        <span class="c1"># 1. Compile algebraic rootfinder for homotopy consistent initialization &amp; re-sync</span>
+        <span class="n">sys_init</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">evaluate_system</span><span class="p">(</span>
+            <span class="n">t_init_sym</span><span class="p">,</span>
+            <span class="n">x_sym</span><span class="p">,</span>
+            <span class="n">z_sym</span><span class="p">,</span>
+            <span class="n">load_scale</span><span class="o">=</span><span class="n">load_scale_sym</span><span class="p">,</span>
+            <span class="n">cell_overrides</span><span class="o">=</span><span class="n">cell_overrides</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">rf_inputs</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="p">[</span><span class="n">z_sym</span><span class="p">,</span> <span class="n">x_sym</span><span class="p">,</span> <span class="n">load_scale_sym</span><span class="p">,</span> <span class="n">t_init_sym</span><span class="p">,</span> <span class="n">p_ext_sym</span><span class="p">]</span>
+            <span class="k">if</span> <span class="n">p_ext_sym</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+            <span class="k">else</span> <span class="p">[</span><span class="n">z_sym</span><span class="p">,</span> <span class="n">x_sym</span><span class="p">,</span> <span class="n">load_scale_sym</span><span class="p">,</span> <span class="n">t_init_sym</span><span class="p">]</span>
+        <span class="p">)</span>
+        <span class="n">alg_row_scales</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_compute_alg_row_scales</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_alg_row_scales</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">=</span> <span class="n">alg_row_scales</span>
+        <span class="n">alg_fn</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">Function</span><span class="p">(</span><span class="s2">"alg_init"</span><span class="p">,</span> <span class="n">rf_inputs</span><span class="p">,</span> <span class="p">[</span><span class="n">sys_init</span><span class="o">.</span><span class="n">alg</span> <span class="o">/</span> <span class="n">ca</span><span class="o">.</span><span class="n">DM</span><span class="p">(</span><span class="n">alg_row_scales</span><span class="p">)])</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_rootfinder</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">rootfinder</span><span class="p">(</span>
+            <span class="s2">"init_rf"</span><span class="p">,</span>
+            <span class="s2">"newton"</span><span class="p">,</span>
+            <span class="n">alg_fn</span><span class="p">,</span>
+            <span class="p">{</span>
+                <span class="s2">"linear_solver"</span><span class="p">:</span> <span class="n">opts</span><span class="o">.</span><span class="n">linear_solver</span><span class="p">,</span>
+                <span class="s2">"abstol"</span><span class="p">:</span> <span class="mf">1.0e-8</span><span class="p">,</span>
+                <span class="s2">"abstolStep"</span><span class="p">:</span> <span class="mf">1.0e-12</span><span class="p">,</span>
+                <span class="s2">"max_iter"</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span>
+                <span class="s2">"line_search"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+                <span class="s2">"error_on_fail"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+            <span class="p">},</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Per-variable physical-magnitude diagonal scaling vector for IDAS abstol</span>
+        <span class="n">x_scale</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones</span><span class="p">(</span><span class="n">reg</span><span class="o">.</span><span class="n">nx</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">opts</span><span class="o">.</span><span class="n">use_scaled_abstol</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">fs</span> <span class="ow">in</span> <span class="n">reg</span><span class="o">.</span><span class="n">diff_fields</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+                <span class="n">x_scale</span><span class="p">[</span><span class="n">fs</span><span class="o">.</span><span class="n">slc</span><span class="p">]</span> <span class="o">=</span> <span class="n">_FIELD_ABSTOL_SCALES</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_x_scale</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">=</span> <span class="n">x_scale</span>
+        <span class="n">x_scale_dm</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">DM</span><span class="p">(</span><span class="n">x_scale</span><span class="p">)</span>
+
+        <span class="c1"># 2. Compile full DAE + conservation quadratures over normalized tau in [0, 1]</span>
+        <span class="n">x_scaled_sym</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"x_s"</span><span class="p">,</span> <span class="n">reg</span><span class="o">.</span><span class="n">nx</span><span class="p">)</span>
+        <span class="n">x_phys_expr</span> <span class="o">=</span> <span class="n">x_scaled_sym</span> <span class="o">*</span> <span class="n">x_scale_dm</span>
+        <span class="n">sys_dae</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">evaluate_system</span><span class="p">(</span>
+            <span class="n">t_phys</span><span class="p">,</span>
+            <span class="n">x_phys_expr</span><span class="p">,</span>
+            <span class="n">z_sym</span><span class="p">,</span>
+            <span class="n">load_scale</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span>
+            <span class="n">cell_overrides</span><span class="o">=</span><span class="n">cell_overrides</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">p_dae</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="n">p_time</span><span class="p">,</span> <span class="n">p_ext_sym</span><span class="p">)</span> <span class="k">if</span> <span class="n">p_ext_sym</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">p_time</span>
+        <span class="n">dae_dict</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"x"</span><span class="p">:</span> <span class="n">x_scaled_sym</span><span class="p">,</span>
+            <span class="s2">"z"</span><span class="p">:</span> <span class="n">z_sym</span><span class="p">,</span>
+            <span class="s2">"p"</span><span class="p">:</span> <span class="n">p_dae</span><span class="p">,</span>
+            <span class="s2">"t"</span><span class="p">:</span> <span class="n">t_tau</span><span class="p">,</span>
+            <span class="s2">"ode"</span><span class="p">:</span> <span class="p">(</span><span class="n">p_time</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">sys_dae</span><span class="o">.</span><span class="n">ode</span><span class="p">)</span> <span class="o">/</span> <span class="n">x_scale_dm</span><span class="p">,</span>
+            <span class="s2">"alg"</span><span class="p">:</span> <span class="n">sys_dae</span><span class="o">.</span><span class="n">alg</span><span class="p">,</span>
+            <span class="s2">"quad"</span><span class="p">:</span> <span class="n">p_time</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">sys_dae</span><span class="o">.</span><span class="n">quad</span><span class="p">,</span>
+        <span class="p">}</span>
+        <span class="n">idas_opts</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"reltol"</span><span class="p">:</span> <span class="n">opts</span><span class="o">.</span><span class="n">reltol</span><span class="p">,</span>
+            <span class="s2">"abstol"</span><span class="p">:</span> <span class="n">opts</span><span class="o">.</span><span class="n">abstol</span><span class="p">,</span>
+            <span class="s2">"max_num_steps"</span><span class="p">:</span> <span class="n">opts</span><span class="o">.</span><span class="n">max_num_steps</span><span class="p">,</span>
+            <span class="s2">"linear_solver"</span><span class="p">:</span> <span class="n">opts</span><span class="o">.</span><span class="n">linear_solver</span><span class="p">,</span>
+            <span class="s2">"calc_ic"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+            <span class="s2">"quad_err_con"</span><span class="p">:</span> <span class="kc">True</span><span class="p">,</span>
+        <span class="p">}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_integrator</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">integrator</span><span class="p">(</span><span class="s2">"idas_step"</span><span class="p">,</span> <span class="s2">"idas"</span><span class="p">,</span> <span class="n">dae_dict</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">idas_opts</span><span class="p">)</span>
+
+        <span class="c1"># 3. Fast compiled observable evaluator (V_cell, I_load, T, s_l, s_i, lam, P_gas, c_o2, eta_cell)</span>
+        <span class="n">t_obs</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="o">.</span><span class="n">sym</span><span class="p">(</span><span class="s2">"t_obs"</span><span class="p">)</span>
+        <span class="n">sys_obs</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">evaluate_system</span><span class="p">(</span>
+            <span class="n">t_obs</span><span class="p">,</span> <span class="n">x_sym</span><span class="p">,</span> <span class="n">z_sym</span><span class="p">,</span> <span class="n">load_scale</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">cell_overrides</span><span class="o">=</span><span class="n">cell_overrides</span>
+        <span class="p">)</span>
+        <span class="n">obs</span> <span class="o">=</span> <span class="n">sys_obs</span><span class="o">.</span><span class="n">observables</span>
+        <span class="n">obs_inputs</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="p">[</span><span class="n">t_obs</span><span class="p">,</span> <span class="n">x_sym</span><span class="p">,</span> <span class="n">z_sym</span><span class="p">,</span> <span class="n">p_ext_sym</span><span class="p">]</span> <span class="k">if</span> <span class="n">p_ext_sym</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="p">[</span><span class="n">t_obs</span><span class="p">,</span> <span class="n">x_sym</span><span class="p">,</span> <span class="n">z_sym</span><span class="p">]</span>
+        <span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_obs_fn</span> <span class="o">=</span> <span class="n">ca</span><span class="o">.</span><span class="n">Function</span><span class="p">(</span>
+            <span class="s2">"obs_eval"</span><span class="p">,</span>
+            <span class="n">obs_inputs</span><span class="p">,</span>
+            <span class="p">[</span>
+                <span class="n">sys_obs</span><span class="o">.</span><span class="n">voltage_v</span><span class="p">,</span>
+                <span class="n">sys_obs</span><span class="o">.</span><span class="n">current_a_per_m2</span><span class="p">,</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"T"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"s_l"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"s_i"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"P_gas"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"c_o2"</span><span class="p">]),</span>
+                <span class="n">ca</span><span class="o">.</span><span class="n">vertcat</span><span class="p">(</span><span class="o">*</span><span class="n">obs</span><span class="p">[</span><span class="s2">"eta_cell"</span><span class="p">]),</span>
+            <span class="p">],</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_compute_alg_row_scales</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Compute fixed positive physical conductance row scales for ``init_rf``.</span>
+
+<span class="sd">        High-conductivity electronic cells (``sigma_s / dx_m ~ 1e8 A/(m^2*V)``)</span>
+<span class="sd">        have an irreducible IEEE-754 float64 residual floor of</span>
+<span class="sd">        ``O(eps_mach * G_s * 1 V) ~ 2e-8 A/m^2`` on the unscaled current balance.</span>
+<span class="sd">        Dividing each row by ``max(G_row * 1e-6, 1.0)`` keeps ``D^-1 F_alg = 0``</span>
+<span class="sd">        mathematically equivalent to ``F_alg = 0``, keeps the scaled ULP floor</span>
+<span class="sd">        near ``2e-10 &lt;&lt; abstol = 1e-8`` across CPU architectures and grid</span>
+<span class="sd">        refinements, and guarantees potential accuracy ``&lt;= 1e-14 V``.</span>
+<span class="sd">        """</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">stack</span>
+        <span class="n">reg</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">registry</span>
+        <span class="n">scales</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">fs</span> <span class="ow">in</span> <span class="n">reg</span><span class="o">.</span><span class="n">alg_fields</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">name</span> <span class="o">==</span> <span class="s2">"phi_s"</span><span class="p">:</span>
+                <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">fs</span><span class="o">.</span><span class="n">cell_indices</span><span class="p">:</span>
+                    <span class="n">gi</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+                    <span class="n">diag</span> <span class="o">=</span> <span class="mf">0.0</span>
+                    <span class="k">if</span> <span class="n">gi</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                        <span class="n">diag</span> <span class="o">+=</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sigma_s</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span>
+                    <span class="k">elif</span> <span class="n">s</span><span class="o">.</span><span class="n">has_electronic</span><span class="p">[</span><span class="n">gi</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]:</span>
+                        <span class="n">diag</span> <span class="o">+=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="p">(</span>
+                            <span class="mf">0.5</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span> <span class="o">-</span> <span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sigma_s</span><span class="p">[</span><span class="n">gi</span> <span class="o">-</span> <span class="mi">1</span><span class="p">])</span>
+                            <span class="o">+</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sigma_s</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span>
+                        <span class="p">)</span>
+                    <span class="k">if</span> <span class="n">gi</span> <span class="o">&lt;</span> <span class="n">s</span><span class="o">.</span><span class="n">n_cells</span> <span class="o">-</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">s</span><span class="o">.</span><span class="n">has_electronic</span><span class="p">[</span><span class="n">gi</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]:</span>
+                        <span class="n">diag</span> <span class="o">+=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="p">(</span>
+                            <span class="mf">0.5</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sigma_s</span><span class="p">[</span><span class="n">gi</span><span class="p">])</span>
+                            <span class="o">+</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span> <span class="o">+</span> <span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">sigma_s</span><span class="p">[</span><span class="n">gi</span> <span class="o">+</span> <span class="mi">1</span><span class="p">])</span>
+                        <span class="p">)</span>
+                    <span class="n">scales</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">diag</span> <span class="o">*</span> <span class="mf">1.0e-6</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+            <span class="k">elif</span> <span class="n">name</span> <span class="o">==</span> <span class="s2">"phi_m"</span><span class="p">:</span>
+                <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">fs</span><span class="o">.</span><span class="n">cell_indices</span><span class="p">:</span>
+                    <span class="n">gi</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+                    <span class="n">scales</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">max</span><span class="p">((</span><span class="mf">1.0</span> <span class="o">/</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span><span class="p">[</span><span class="n">gi</span><span class="p">]))</span> <span class="o">*</span> <span class="mf">1.0e-6</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+            <span class="k">elif</span> <span class="n">name</span> <span class="o">==</span> <span class="s2">"I_load"</span><span class="p">:</span>
+                <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">protocol</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"power"</span><span class="p">:</span>
+                    <span class="n">proto</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">protocol</span>
+                    <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">proto</span><span class="p">,</span> <span class="s2">"values"</span><span class="p">):</span>
+                        <span class="n">p_ref</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">v</span><span class="p">))</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">proto</span><span class="o">.</span><span class="n">values</span><span class="p">)</span>
+                    <span class="k">else</span><span class="p">:</span>
+                        <span class="n">p_ref</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">proto</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)))</span>
+                    <span class="n">scales</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">max</span><span class="p">(</span><span class="n">p_ref</span> <span class="o">*</span> <span class="mf">1.0e-6</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">scales</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mf">1.0</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">scales</span><span class="o">.</span><span class="n">extend</span><span class="p">([</span><span class="mf">1.0</span><span class="p">]</span> <span class="o">*</span> <span class="n">fs</span><span class="o">.</span><span class="n">size</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">scales</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_validate_ext_params</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">ext_params</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">ext_params</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"ext_params passed to MacroSolver without ext_param_spec."</span><span class="p">)</span>
+            <span class="k">return</span> <span class="kc">None</span>
+        <span class="k">if</span> <span class="n">ext_params</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"ext_params of length </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span><span class="si">}</span><span class="s2"> is required when ext_param_spec is set."</span>
+            <span class="p">)</span>
+        <span class="n">arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ext_params</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">arr</span><span class="o">.</span><span class="n">size</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Expected ext_params of length </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_n_ext</span><span class="si">}</span><span class="s2">, got </span><span class="si">{</span><span class="n">arr</span><span class="o">.</span><span class="n">size</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">arr</span>
+
+<div class="viewcode-block" id="MacroSolver.initialize_algebraic">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.initialize_algebraic">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">initialize_algebraic</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">x0</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">t_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Solve ``F_alg(t_s, x0, z0) = 0`` via load homotopy continuation."""</span>
+        <span class="n">p_ext</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_validate_ext_params</span><span class="p">(</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="n">z_curr</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">initial_algebraic_guess</span><span class="p">(</span><span class="n">x0</span><span class="p">)</span>
+        <span class="n">steps</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">homotopy_steps</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">protocol</span><span class="o">.</span><span class="n">mode</span> <span class="o">!=</span> <span class="s2">"voltage"</span> <span class="k">else</span> <span class="p">(</span><span class="mf">1.0</span><span class="p">,)</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">for</span> <span class="n">frac</span> <span class="ow">in</span> <span class="n">steps</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">p_ext</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="n">z_sol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_rootfinder</span><span class="p">(</span><span class="n">z_curr</span><span class="p">,</span> <span class="n">x0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">frac</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">t_s</span><span class="p">),</span> <span class="n">p_ext</span><span class="p">)</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">z_sol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_rootfinder</span><span class="p">(</span><span class="n">z_curr</span><span class="p">,</span> <span class="n">x0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">frac</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">t_s</span><span class="p">))</span>
+                <span class="n">z_curr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">z_sol</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">SolverConvergenceError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"Consistent algebraic initialization failed during load homotopy: </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">"</span>
+            <span class="p">)</span> <span class="kn">from</span><span class="w"> </span><span class="nn">exc</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">z_curr</span><span class="p">)):</span>
+            <span class="k">raise</span> <span class="n">SolverConvergenceError</span><span class="p">(</span>
+                <span class="s2">"Consistent initialization produced non-finite algebraic states."</span>
+            <span class="p">)</span>
+        <span class="k">return</span> <span class="n">z_curr</span></div>
+
+
+<div class="viewcode-block" id="MacroSolver.reinitialize_algebraic">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.reinitialize_algebraic">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">reinitialize_algebraic</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z_guess</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">t_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Re-synchronize algebraic state ``z`` after runtime external-parameter updates."""</span>
+        <span class="n">p_ext</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_validate_ext_params</span><span class="p">(</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">p_ext</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">z_sol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_rootfinder</span><span class="p">(</span><span class="n">z_guess</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">t_s</span><span class="p">),</span> <span class="n">p_ext</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">z_sol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_rootfinder</span><span class="p">(</span><span class="n">z_guess</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">t_s</span><span class="p">))</span>
+            <span class="n">z_out</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">z_sol</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+            <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">z_out</span><span class="p">)):</span>
+                <span class="k">return</span> <span class="n">z_out</span>
+        <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+            <span class="k">pass</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">initialize_algebraic</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">p_ext</span><span class="p">,</span> <span class="n">t_s</span><span class="o">=</span><span class="n">t_s</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="MacroSolver.eval_diagnostics">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.eval_diagnostics">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">eval_diagnostics</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_s</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Evaluate physical diagnostics and per-cell observables at ``(t_s, x, z)``."""</span>
+        <span class="n">p_ext</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_validate_ext_params</span><span class="p">(</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">stack</span>
+        <span class="n">out</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_obs_fn</span><span class="p">(</span><span class="n">t_s</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">z</span><span class="p">,</span> <span class="n">p_ext</span><span class="p">)</span> <span class="k">if</span> <span class="n">p_ext</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_obs_fn</span><span class="p">(</span><span class="n">t_s</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">z</span><span class="p">)</span>
+        <span class="n">v_cell</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+        <span class="n">i_load</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+        <span class="n">t_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">sl_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">si_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">4</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">lam_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">5</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">pgas_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">6</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">co2_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">7</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">eta_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">out</span><span class="p">[</span><span class="mi">8</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+
+        <span class="n">ccl</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">is_cathode_cl</span>
+        <span class="n">cl_both</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">is_anode_cl</span> <span class="o">|</span> <span class="n">s</span><span class="o">.</span><span class="n">is_cathode_cl</span>
+        <span class="n">gas_mask</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">has_gas</span>
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">"time_s"</span><span class="p">:</span> <span class="n">t_s</span><span class="p">,</span>
+            <span class="s2">"voltage_v"</span><span class="p">:</span> <span class="n">v_cell</span><span class="p">,</span>
+            <span class="s2">"current_a_per_m2"</span><span class="p">:</span> <span class="n">i_load</span><span class="p">,</span>
+            <span class="s2">"T"</span><span class="p">:</span> <span class="n">t_arr</span><span class="p">,</span>
+            <span class="s2">"s_l"</span><span class="p">:</span> <span class="n">sl_arr</span><span class="p">,</span>
+            <span class="s2">"s_i"</span><span class="p">:</span> <span class="n">si_arr</span><span class="p">,</span>
+            <span class="s2">"lam"</span><span class="p">:</span> <span class="n">lam_arr</span><span class="p">,</span>
+            <span class="s2">"P_gas"</span><span class="p">:</span> <span class="n">pgas_arr</span><span class="p">,</span>
+            <span class="s2">"c_o2"</span><span class="p">:</span> <span class="n">co2_arr</span><span class="p">,</span>
+            <span class="s2">"eta_cell"</span><span class="p">:</span> <span class="n">eta_arr</span><span class="p">,</span>
+            <span class="s2">"max_ccl_ice"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">si_arr</span><span class="p">[</span><span class="n">ccl</span><span class="p">])),</span>
+            <span class="s2">"max_ccl_liquid"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">sl_arr</span><span class="p">[</span><span class="n">ccl</span><span class="p">])),</span>
+            <span class="s2">"max_ccl_total_sat"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">si_arr</span><span class="p">[</span><span class="n">ccl</span><span class="p">]</span> <span class="o">+</span> <span class="n">sl_arr</span><span class="p">[</span><span class="n">ccl</span><span class="p">])),</span>
+            <span class="s2">"max_total_sat"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">si_arr</span><span class="p">[</span><span class="n">gas_mask</span><span class="p">]</span> <span class="o">+</span> <span class="n">sl_arr</span><span class="p">[</span><span class="n">gas_mask</span><span class="p">])),</span>
+            <span class="s2">"min_cl_temp_k"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">t_arr</span><span class="p">[</span><span class="n">cl_both</span><span class="p">])),</span>
+            <span class="s2">"mean_temp_k"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">dx_m</span> <span class="o">*</span> <span class="n">t_arr</span><span class="p">)</span> <span class="o">/</span> <span class="n">s</span><span class="o">.</span><span class="n">total_thickness_m</span><span class="p">),</span>
+            <span class="s2">"min_temp_k"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">t_arr</span><span class="p">)),</span>
+            <span class="s2">"max_temp_k"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">t_arr</span><span class="p">)),</span>
+            <span class="s2">"min_pressure_pa"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">pgas_arr</span><span class="p">[</span><span class="n">gas_mask</span><span class="p">])),</span>
+            <span class="s2">"max_pressure_pa"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">pgas_arr</span><span class="p">[</span><span class="n">gas_mask</span><span class="p">])),</span>
+        <span class="p">}</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_eval_diagnostics</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_s</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">eval_diagnostics</span><span class="p">(</span><span class="n">t_s</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">z</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_step_idas</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_start</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">dt</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]:</span>
+        <span class="n">p_ext</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_validate_ext_params</span><span class="p">(</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="n">p_vec</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">(([</span><span class="n">t_start</span><span class="p">,</span> <span class="n">dt</span><span class="p">],</span> <span class="n">p_ext</span><span class="p">))</span> <span class="k">if</span> <span class="n">p_ext</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="p">[</span><span class="n">t_start</span><span class="p">,</span> <span class="n">dt</span><span class="p">]</span>
+        <span class="n">res</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_integrator</span><span class="p">(</span><span class="n">x0</span><span class="o">=</span><span class="n">x</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x_scale</span><span class="p">,</span> <span class="n">z0</span><span class="o">=</span><span class="n">z</span><span class="p">,</span> <span class="n">p</span><span class="o">=</span><span class="n">p_vec</span><span class="p">)</span>
+        <span class="n">xf</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">res</span><span class="p">[</span><span class="s2">"xf"</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x_scale</span>
+        <span class="n">zf</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">res</span><span class="p">[</span><span class="s2">"zf"</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="n">qf</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">res</span><span class="p">[</span><span class="s2">"qf"</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">xf</span><span class="p">))</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">zf</span><span class="p">))</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">qf</span><span class="p">))):</span>
+            <span class="k">raise</span> <span class="n">SolverConvergenceError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"Non-finite state returned by IDAS at t=</span><span class="si">{</span><span class="n">t_start</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">dt</span><span class="si">:</span><span class="s2">.6g</span><span class="si">}</span><span class="s2">s."</span>
+            <span class="p">)</span>
+        <span class="k">return</span> <span class="n">xf</span><span class="p">,</span> <span class="n">zf</span><span class="p">,</span> <span class="n">qf</span>
+
+<div class="viewcode-block" id="MacroSolver.step_once">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.step_once">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">step_once</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_start</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">dt</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""Advance the compiled DAE by ``dt`` seconds with optional external parameters."""</span>
+        <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">q_step</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_step_idas</span><span class="p">(</span><span class="n">t_start</span><span class="p">,</span> <span class="n">dt</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">z</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="n">diag_next</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">eval_diagnostics</span><span class="p">(</span><span class="n">t_start</span> <span class="o">+</span> <span class="n">dt</span><span class="p">,</span> <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">q_step</span><span class="p">,</span> <span class="n">diag_next</span></div>
+
+
+<div class="viewcode-block" id="MacroSolver.refine_event">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.refine_event">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">refine_event</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_lo</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x_lo</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z_lo</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">dt_full</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">event</span><span class="p">:</span> <span class="n">EventSpec</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">ext_params</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">"""Refine the exact event crossing in ``(t_lo, t_lo + dt_full]`` via bisection."""</span>
+        <span class="n">a</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="n">b</span> <span class="o">=</span> <span class="n">dt_full</span>
+        <span class="n">x_best</span><span class="p">,</span> <span class="n">z_best</span><span class="p">,</span> <span class="n">q_best</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_step_idas</span><span class="p">(</span><span class="n">t_lo</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">x_lo</span><span class="p">,</span> <span class="n">z_lo</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+        <span class="n">diag_best</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">eval_diagnostics</span><span class="p">(</span><span class="n">t_lo</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="n">x_best</span><span class="p">,</span> <span class="n">z_best</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+
+        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">event_refine_iters</span><span class="p">):</span>
+            <span class="n">mid</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">mid</span> <span class="o">&lt;=</span> <span class="mf">1e-12</span><span class="p">:</span>
+                <span class="k">break</span>
+            <span class="k">try</span><span class="p">:</span>
+                <span class="n">xm</span><span class="p">,</span> <span class="n">zm</span><span class="p">,</span> <span class="n">qm</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_step_idas</span><span class="p">(</span><span class="n">t_lo</span><span class="p">,</span> <span class="n">mid</span><span class="p">,</span> <span class="n">x_lo</span><span class="p">,</span> <span class="n">z_lo</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+                <span class="n">dm</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">eval_diagnostics</span><span class="p">(</span><span class="n">t_lo</span> <span class="o">+</span> <span class="n">mid</span><span class="p">,</span> <span class="n">xm</span><span class="p">,</span> <span class="n">zm</span><span class="p">,</span> <span class="n">ext_params</span><span class="o">=</span><span class="n">ext_params</span><span class="p">)</span>
+            <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+                <span class="c1"># Preserve the best valid upper bracket already confirmed to cross the event</span>
+                <span class="k">break</span>
+            <span class="k">if</span> <span class="n">event</span><span class="o">.</span><span class="n">indicator</span><span class="p">(</span><span class="n">dm</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+                <span class="n">b</span> <span class="o">=</span> <span class="n">mid</span>
+                <span class="n">x_best</span><span class="p">,</span> <span class="n">z_best</span><span class="p">,</span> <span class="n">q_best</span><span class="p">,</span> <span class="n">diag_best</span> <span class="o">=</span> <span class="n">xm</span><span class="p">,</span> <span class="n">zm</span><span class="p">,</span> <span class="n">qm</span><span class="p">,</span> <span class="n">dm</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">a</span> <span class="o">=</span> <span class="n">mid</span>
+        <span class="k">return</span> <span class="n">t_lo</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="n">x_best</span><span class="p">,</span> <span class="n">z_best</span><span class="p">,</span> <span class="n">q_best</span><span class="p">,</span> <span class="n">diag_best</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_refine_event</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_lo</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">x_lo</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">z_lo</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">dt_full</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">event</span><span class="p">:</span> <span class="n">EventSpec</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">refine_event</span><span class="p">(</span><span class="n">t_lo</span><span class="p">,</span> <span class="n">x_lo</span><span class="p">,</span> <span class="n">z_lo</span><span class="p">,</span> <span class="n">dt_full</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span>
+
+<div class="viewcode-block" id="MacroSolver.solve">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.solve">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">solve</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">t_end_s</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">t_eval_s</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">x0</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SimulationResult</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Integrate the macro cold-start DAE from ``t = 0`` to ``t_end_s``."""</span>
+        <span class="n">t_wall_start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">t_end_s</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"t_end_s must be positive, got </span><span class="si">{</span><span class="n">t_end_s</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+
+        <span class="n">x_curr</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">initial_differential_state</span><span class="p">()</span>
+            <span class="k">if</span> <span class="n">x0</span> <span class="ow">is</span> <span class="kc">None</span>
+            <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">x0</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="p">)</span>
+        <span class="n">z_curr</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">initialize_algebraic</span><span class="p">(</span><span class="n">x_curr</span><span class="p">)</span>
+        <span class="n">t_curr</span> <span class="o">=</span> <span class="mf">0.0</span>
+        <span class="n">quad_cum</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+
+        <span class="n">inv0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">stored_inventories</span><span class="p">(</span><span class="n">x_curr</span><span class="p">)</span>
+        <span class="n">diag0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eval_diagnostics</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">x_curr</span><span class="p">,</span> <span class="n">z_curr</span><span class="p">)</span>
+
+        <span class="c1"># Check if any terminal domain guard is already violated at t = 0</span>
+        <span class="n">times</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">]</span>
+        <span class="n">x_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">x_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">()]</span>
+        <span class="n">z_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="n">z_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">()]</span>
+        <span class="n">diag_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[</span><span class="n">diag0</span><span class="p">]</span>
+
+        <span class="c1"># Build sorted, deduplicated step targets</span>
+        <span class="k">if</span> <span class="n">t_eval_s</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">grid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">t_eval_s</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+            <span class="n">raw_targets</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">({</span><span class="nb">float</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">grid</span> <span class="k">if</span> <span class="mf">0.0</span> <span class="o">&lt;</span> <span class="n">v</span> <span class="o">&lt;=</span> <span class="n">t_end_s</span><span class="p">})</span>
+            <span class="n">targets</span> <span class="o">=</span> <span class="n">raw_targets</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">targets</span> <span class="ow">or</span> <span class="n">targets</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">t_end_s</span> <span class="o">-</span> <span class="mf">1e-12</span><span class="p">:</span>
+                <span class="n">targets</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t_end_s</span><span class="p">))</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">targets</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="n">dt</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">dt_initial_s</span><span class="p">,</span> <span class="n">t_end_s</span><span class="p">)</span>
+        <span class="n">target_idx</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="n">last_diag</span> <span class="o">=</span> <span class="n">diag0</span>
+        <span class="n">n_substep_backoffs</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="n">termination</span><span class="p">:</span> <span class="n">TerminationInfo</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+
+        <span class="k">while</span> <span class="n">t_curr</span> <span class="o">&lt;</span> <span class="n">t_end_s</span> <span class="o">-</span> <span class="mf">1e-12</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">targets</span><span class="p">:</span>
+                <span class="n">next_t</span> <span class="o">=</span> <span class="n">targets</span><span class="p">[</span><span class="n">target_idx</span><span class="p">]</span>
+                <span class="n">rem</span> <span class="o">=</span> <span class="n">next_t</span> <span class="o">-</span> <span class="n">t_curr</span>
+                <span class="n">step_dt</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">dt</span><span class="p">,</span> <span class="n">rem</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">next_t</span> <span class="o">=</span> <span class="n">t_end_s</span>
+                <span class="n">rem</span> <span class="o">=</span> <span class="n">t_end_s</span> <span class="o">-</span> <span class="n">t_curr</span>
+                <span class="n">step_dt</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">dt</span><span class="p">,</span> <span class="n">rem</span><span class="p">)</span>
+
+            <span class="k">try</span><span class="p">:</span>
+                <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">q_step</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_step_idas</span><span class="p">(</span><span class="n">t_curr</span><span class="p">,</span> <span class="n">step_dt</span><span class="p">,</span> <span class="n">x_curr</span><span class="p">,</span> <span class="n">z_curr</span><span class="p">)</span>
+                <span class="n">diag_next</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eval_diagnostics</span><span class="p">(</span><span class="n">t_curr</span> <span class="o">+</span> <span class="n">step_dt</span><span class="p">,</span> <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">)</span>
+                <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span>
+                    <span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">diag_next</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">])</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">isfinite</span><span class="p">(</span><span class="n">diag_next</span><span class="p">[</span><span class="s2">"max_total_sat"</span><span class="p">])</span>
+                <span class="p">):</span>
+                    <span class="k">raise</span> <span class="n">SolverConvergenceError</span><span class="p">(</span>
+                        <span class="sa">f</span><span class="s2">"Non-finite diagnostics at t=</span><span class="si">{</span><span class="n">t_curr</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">step_dt</span><span class="si">:</span><span class="s2">.6g</span><span class="si">}</span><span class="s2">s."</span>
+                    <span class="p">)</span>
+            <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+                <span class="c1"># Adaptive substep backoff on stiff transients in both free-step and t_eval_s modes</span>
+                <span class="k">if</span> <span class="n">step_dt</span> <span class="o">&gt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">dt_min_s</span> <span class="o">*</span> <span class="mf">1.01</span><span class="p">:</span>
+                    <span class="n">dt</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">step_dt</span> <span class="o">*</span> <span class="mf">0.5</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">dt_min_s</span><span class="p">)</span>
+                    <span class="n">n_substep_backoffs</span> <span class="o">+=</span> <span class="mi">1</span>
+                    <span class="k">continue</span>
+                <span class="k">if</span> <span class="n">t_curr</span> <span class="o">&gt;</span> <span class="n">times</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mf">1e-12</span><span class="p">:</span>
+                    <span class="c1"># Append final accepted substep so budget inventories match quad_cum &amp; termination time</span>
+                    <span class="n">times</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t_curr</span><span class="p">)</span>
+                    <span class="n">x_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">x_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                    <span class="n">z_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">z_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                    <span class="n">diag_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">last_diag</span><span class="p">)</span>
+                <span class="n">termination</span> <span class="o">=</span> <span class="n">TerminationInfo</span><span class="p">(</span>
+                    <span class="n">status</span><span class="o">=</span><span class="s2">"numerical_failure"</span><span class="p">,</span>
+                    <span class="n">classification</span><span class="o">=</span><span class="s2">"numerical"</span><span class="p">,</span>
+                    <span class="n">event_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+                    <span class="n">time_s</span><span class="o">=</span><span class="n">t_curr</span><span class="p">,</span>
+                    <span class="n">message</span><span class="o">=</span><span class="sa">f</span><span class="s2">"IDAS step failed at t=</span><span class="si">{</span><span class="n">t_curr</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">s (dt=</span><span class="si">{</span><span class="n">step_dt</span><span class="si">:</span><span class="s2">.4g</span><span class="si">}</span><span class="s2">s): </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+                <span class="p">)</span>
+                <span class="k">break</span>
+
+            <span class="c1"># Check terminal events for zero-crossing (positive -&gt; &lt;= 0) against previous substep</span>
+            <span class="n">triggered</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">EventSpec</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+            <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">events</span><span class="p">:</span>
+                <span class="k">if</span> <span class="ow">not</span> <span class="n">ev</span><span class="o">.</span><span class="n">terminal</span><span class="p">:</span>
+                    <span class="k">continue</span>
+                <span class="n">g_prev</span> <span class="o">=</span> <span class="n">ev</span><span class="o">.</span><span class="n">indicator</span><span class="p">(</span><span class="n">last_diag</span><span class="p">)</span>
+                <span class="n">g_next</span> <span class="o">=</span> <span class="n">ev</span><span class="o">.</span><span class="n">indicator</span><span class="p">(</span><span class="n">diag_next</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">g_next</span> <span class="o">&lt;=</span> <span class="mf">0.0</span> <span class="ow">and</span> <span class="p">(</span><span class="n">g_prev</span> <span class="o">&gt;</span> <span class="mf">0.0</span> <span class="ow">or</span> <span class="n">t_curr</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">):</span>
+                    <span class="n">triggered</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">ev</span><span class="p">)</span>
+
+            <span class="k">if</span> <span class="n">triggered</span><span class="p">:</span>
+                <span class="c1"># Refine earliest crossing among all triggered terminal events</span>
+                <span class="n">best_t</span> <span class="o">=</span> <span class="n">t_curr</span> <span class="o">+</span> <span class="n">step_dt</span> <span class="o">+</span> <span class="mf">1.0</span>
+                <span class="n">best_ev</span> <span class="o">=</span> <span class="n">triggered</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+                <span class="n">best_bundle</span> <span class="o">=</span> <span class="p">(</span><span class="n">t_curr</span> <span class="o">+</span> <span class="n">step_dt</span><span class="p">,</span> <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">q_step</span><span class="p">,</span> <span class="n">diag_next</span><span class="p">)</span>
+                <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="n">triggered</span><span class="p">:</span>
+                    <span class="k">try</span><span class="p">:</span>
+                        <span class="n">bundle</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_refine_event</span><span class="p">(</span><span class="n">t_curr</span><span class="p">,</span> <span class="n">x_curr</span><span class="p">,</span> <span class="n">z_curr</span><span class="p">,</span> <span class="n">step_dt</span><span class="p">,</span> <span class="n">ev</span><span class="p">)</span>
+                    <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+                        <span class="n">bundle</span> <span class="o">=</span> <span class="p">(</span><span class="n">t_curr</span> <span class="o">+</span> <span class="n">step_dt</span><span class="p">,</span> <span class="n">x_next</span><span class="p">,</span> <span class="n">z_next</span><span class="p">,</span> <span class="n">q_step</span><span class="p">,</span> <span class="n">diag_next</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">bundle</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">best_t</span><span class="p">:</span>
+                        <span class="n">best_t</span> <span class="o">=</span> <span class="n">bundle</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+                        <span class="n">best_ev</span> <span class="o">=</span> <span class="n">ev</span>
+                        <span class="n">best_bundle</span> <span class="o">=</span> <span class="n">bundle</span>
+                <span class="n">t_ev</span><span class="p">,</span> <span class="n">x_ev</span><span class="p">,</span> <span class="n">z_ev</span><span class="p">,</span> <span class="n">q_ev</span><span class="p">,</span> <span class="n">diag_ev</span> <span class="o">=</span> <span class="n">best_bundle</span>
+                <span class="n">t_curr</span> <span class="o">=</span> <span class="n">t_ev</span>
+                <span class="n">x_curr</span> <span class="o">=</span> <span class="n">x_ev</span>
+                <span class="n">z_curr</span> <span class="o">=</span> <span class="n">z_ev</span>
+                <span class="n">quad_cum</span> <span class="o">=</span> <span class="n">quad_cum</span> <span class="o">+</span> <span class="n">q_ev</span>
+                <span class="n">times</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t_curr</span><span class="p">)</span>
+                <span class="n">x_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">x_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                <span class="n">z_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">z_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                <span class="n">diag_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">diag_ev</span><span class="p">)</span>
+                <span class="n">termination</span> <span class="o">=</span> <span class="n">TerminationInfo</span><span class="p">(</span>
+                    <span class="n">status</span><span class="o">=</span><span class="sa">f</span><span class="s2">"event:</span><span class="si">{</span><span class="n">best_ev</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+                    <span class="n">classification</span><span class="o">=</span><span class="n">best_ev</span><span class="o">.</span><span class="n">classification</span><span class="p">,</span>
+                    <span class="n">event_name</span><span class="o">=</span><span class="n">best_ev</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+                    <span class="n">time_s</span><span class="o">=</span><span class="n">t_curr</span><span class="p">,</span>
+                    <span class="n">message</span><span class="o">=</span><span class="n">best_ev</span><span class="o">.</span><span class="n">description</span><span class="p">,</span>
+                <span class="p">)</span>
+                <span class="k">break</span>
+
+            <span class="c1"># Accept substep</span>
+            <span class="n">t_curr</span> <span class="o">+=</span> <span class="n">step_dt</span>
+            <span class="n">x_curr</span> <span class="o">=</span> <span class="n">x_next</span>
+            <span class="n">z_curr</span> <span class="o">=</span> <span class="n">z_next</span>
+            <span class="n">quad_cum</span> <span class="o">=</span> <span class="n">quad_cum</span> <span class="o">+</span> <span class="n">q_step</span>
+            <span class="n">last_diag</span> <span class="o">=</span> <span class="n">diag_next</span>
+
+            <span class="k">if</span> <span class="n">targets</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">t_curr</span> <span class="o">&gt;=</span> <span class="n">next_t</span> <span class="o">-</span> <span class="mf">1e-11</span><span class="p">:</span>
+                    <span class="n">times</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t_curr</span><span class="p">)</span>
+                    <span class="n">x_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">x_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                    <span class="n">z_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">z_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                    <span class="n">diag_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">diag_next</span><span class="p">)</span>
+                    <span class="n">target_idx</span> <span class="o">+=</span> <span class="mi">1</span>
+                    <span class="k">if</span> <span class="n">target_idx</span> <span class="o">&gt;=</span> <span class="nb">len</span><span class="p">(</span><span class="n">targets</span><span class="p">):</span>
+                        <span class="k">break</span>
+                <span class="k">if</span> <span class="n">step_dt</span> <span class="o">&gt;=</span> <span class="mf">0.99</span> <span class="o">*</span> <span class="n">dt</span><span class="p">:</span>
+                    <span class="n">dt</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">dt</span> <span class="o">*</span> <span class="mf">1.4</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">dt_max_s</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">times</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t_curr</span><span class="p">)</span>
+                <span class="n">x_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">x_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                <span class="n">z_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">z_curr</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span>
+                <span class="n">diag_hist</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">diag_next</span><span class="p">)</span>
+                <span class="n">dt</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">step_dt</span> <span class="o">*</span> <span class="mf">1.4</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">dt_max_s</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">termination</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">termination</span> <span class="o">=</span> <span class="n">TerminationInfo</span><span class="p">(</span>
+                <span class="n">status</span><span class="o">=</span><span class="s2">"completed"</span><span class="p">,</span>
+                <span class="n">classification</span><span class="o">=</span><span class="s2">"physical"</span><span class="p">,</span>
+                <span class="n">event_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+                <span class="n">time_s</span><span class="o">=</span><span class="n">t_curr</span><span class="p">,</span>
+                <span class="n">message</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Reached target end time t = </span><span class="si">{</span><span class="n">t_curr</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> s."</span><span class="p">,</span>
+            <span class="p">)</span>
+
+        <span class="n">wall_s</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span> <span class="o">-</span> <span class="n">t_wall_start</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">assemble_result</span><span class="p">(</span>
+            <span class="n">times</span><span class="o">=</span><span class="n">times</span><span class="p">,</span>
+            <span class="n">x_hist</span><span class="o">=</span><span class="n">x_hist</span><span class="p">,</span>
+            <span class="n">z_hist</span><span class="o">=</span><span class="n">z_hist</span><span class="p">,</span>
+            <span class="n">diag_hist</span><span class="o">=</span><span class="n">diag_hist</span><span class="p">,</span>
+            <span class="n">inv0</span><span class="o">=</span><span class="n">inv0</span><span class="p">,</span>
+            <span class="n">quad_cum</span><span class="o">=</span><span class="n">quad_cum</span><span class="p">,</span>
+            <span class="n">termination</span><span class="o">=</span><span class="n">termination</span><span class="p">,</span>
+            <span class="n">wall_s</span><span class="o">=</span><span class="n">wall_s</span><span class="p">,</span>
+            <span class="n">extra_closures</span><span class="o">=</span><span class="p">{</span><span class="s2">"n_substep_backoffs"</span><span class="p">:</span> <span class="n">n_substep_backoffs</span><span class="p">},</span>
+        <span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="MacroSolver.assemble_result">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.MacroSolver.assemble_result">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">assemble_result</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="o">*</span><span class="p">,</span>
+        <span class="n">times</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">],</span>
+        <span class="n">x_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">],</span>
+        <span class="n">z_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">],</span>
+        <span class="n">diag_hist</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]],</span>
+        <span class="n">inv0</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span>
+        <span class="n">quad_cum</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+        <span class="n">termination</span><span class="p">:</span> <span class="n">TerminationInfo</span><span class="p">,</span>
+        <span class="n">wall_s</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+        <span class="n">extra_closures</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">model_protocol_override</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">seed</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SimulationResult</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Assemble a :class:`SimulationResult` with exact IDAS conservation budgets."""</span>
+        <span class="n">times_arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">times</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+        <span class="n">x_mat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">(</span><span class="n">x_hist</span><span class="p">)</span>
+        <span class="n">z_mat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">(</span><span class="n">z_hist</span><span class="p">)</span>
+
+        <span class="c1"># Assemble fields &amp; scalar time series</span>
+        <span class="n">reg</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">registry</span>
+        <span class="n">fields</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">fs</span> <span class="ow">in</span> <span class="n">reg</span><span class="o">.</span><span class="n">diff_fields</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="n">fields</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">x_mat</span><span class="p">[:,</span> <span class="n">fs</span><span class="o">.</span><span class="n">slc</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">fs</span> <span class="ow">in</span> <span class="n">reg</span><span class="o">.</span><span class="n">alg_fields</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="n">fields</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">z_mat</span><span class="p">[:,</span> <span class="n">fs</span><span class="o">.</span><span class="n">slc</span><span class="p">]</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"T_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"T"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"s_l_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"s_l"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"s_i_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"s_i"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"lam_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"P_gas_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"P_gas"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"c_o2_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"c_o2"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+        <span class="n">fields</span><span class="p">[</span><span class="s2">"eta_all"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"eta_cell"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">])</span>
+
+        <span class="n">scalars</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"voltage_v"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"current_a_per_m2"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"current_a_per_m2"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"max_ccl_ice"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"max_ccl_ice"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"max_ccl_liquid"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"max_ccl_liquid"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"mean_temp_k"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"mean_temp_k"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"min_cl_temp_k"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"min_cl_temp_k"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+            <span class="s2">"max_pressure_pa"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">([</span><span class="n">d</span><span class="p">[</span><span class="s2">"max_pressure_pa"</span><span class="p">]</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">diag_hist</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">),</span>
+        <span class="p">}</span>
+
+        <span class="c1"># Conservation budget audit from exact IDAS quadratures</span>
+        <span class="n">inv_end</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">stored_inventories</span><span class="p">(</span><span class="n">x_hist</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+        <span class="n">budget</span> <span class="o">=</span> <span class="n">_build_budget_report</span><span class="p">(</span><span class="n">inv0</span><span class="p">,</span> <span class="n">inv_end</span><span class="p">,</span> <span class="n">quad_cum</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">thermal_coupled</span><span class="p">)</span>
+
+        <span class="c1"># Build RunManifest with output hashes</span>
+        <span class="n">output_hashes</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"times_s"</span><span class="p">:</span> <span class="n">array_sha256</span><span class="p">(</span><span class="n">times_arr</span><span class="p">),</span>
+            <span class="s2">"voltage_v"</span><span class="p">:</span> <span class="n">array_sha256</span><span class="p">(</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]),</span>
+            <span class="s2">"max_ccl_ice"</span><span class="p">:</span> <span class="n">array_sha256</span><span class="p">(</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"max_ccl_ice"</span><span class="p">]),</span>
+        <span class="p">}</span>
+        <span class="n">closures</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">"phase_edges"</span><span class="p">:</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">donor</span><span class="si">}</span><span class="s2">-&gt;</span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">acceptor</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">phase_graph</span><span class="o">.</span><span class="n">edges</span><span class="p">],</span>
+            <span class="s2">"gas_transport"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">gas_transport_mode</span><span class="p">,</span>
+            <span class="s2">"thermal_mode"</span><span class="p">:</span> <span class="s2">"coupled"</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">thermal_coupled</span> <span class="k">else</span> <span class="s2">"isothermal"</span><span class="p">,</span>
+            <span class="s2">"protocol"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">protocol</span><span class="o">.</span><span class="n">description</span><span class="p">(),</span>
+            <span class="s2">"preset"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">preset</span><span class="o">.</span><span class="n">name</span><span class="p">,</span>
+        <span class="p">}</span>
+        <span class="k">if</span> <span class="n">extra_closures</span><span class="p">:</span>
+            <span class="n">closures</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">extra_closures</span><span class="p">)</span>
+        <span class="n">manifest</span> <span class="o">=</span> <span class="n">RunManifest</span><span class="o">.</span><span class="n">create</span><span class="p">(</span>
+            <span class="n">model_protocol</span><span class="o">=</span><span class="p">(</span>
+                <span class="n">model_protocol_override</span>
+                <span class="k">if</span> <span class="n">model_protocol_override</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
+                <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">preset</span><span class="o">.</span><span class="n">model_protocol</span>
+            <span class="p">),</span>
+            <span class="n">resolved_parameters</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">to_manifest_dict</span><span class="p">(),</span>
+            <span class="n">closures</span><span class="o">=</span><span class="n">closures</span><span class="p">,</span>
+            <span class="n">solver_options</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">to_dict</span><span class="p">(),</span>
+            <span class="n">config_hash</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">config_hash</span><span class="p">(),</span>
+            <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">,</span>
+            <span class="n">calibration_status</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">preset</span><span class="o">.</span><span class="n">calibration_status</span><span class="p">,</span>
+            <span class="n">output_hashes</span><span class="o">=</span><span class="n">output_hashes</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">SimulationResult</span><span class="p">(</span>
+            <span class="n">times_s</span><span class="o">=</span><span class="n">times_arr</span><span class="p">,</span>
+            <span class="n">x_centers_m</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">model</span><span class="o">.</span><span class="n">stack</span><span class="o">.</span><span class="n">x_centers_m</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span>
+            <span class="n">fields</span><span class="o">=</span><span class="n">fields</span><span class="p">,</span>
+            <span class="n">scalars</span><span class="o">=</span><span class="n">scalars</span><span class="p">,</span>
+            <span class="n">termination</span><span class="o">=</span><span class="n">termination</span><span class="p">,</span>
+            <span class="n">budget</span><span class="o">=</span><span class="n">budget</span><span class="p">,</span>
+            <span class="n">manifest</span><span class="o">=</span><span class="n">manifest</span><span class="p">,</span>
+            <span class="n">wall_time_s</span><span class="o">=</span><span class="n">wall_s</span><span class="p">,</span>
+            <span class="n">convergence</span><span class="o">=</span><span class="s2">"not_established_by_single_run"</span><span class="p">,</span>
+        <span class="p">)</span></div>
+</div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_rel_residual</span><span class="p">(</span><span class="n">delta_stored</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">expected_change</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">scale_floor</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+    <span class="n">denom</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">delta_stored</span><span class="p">),</span> <span class="nb">abs</span><span class="p">(</span><span class="n">expected_change</span><span class="p">),</span> <span class="n">scale_floor</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">abs</span><span class="p">(</span><span class="n">delta_stored</span> <span class="o">-</span> <span class="n">expected_change</span><span class="p">)</span> <span class="o">/</span> <span class="n">denom</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build_budget_report</span><span class="p">(</span>
+    <span class="n">inv0</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span>
+    <span class="n">inv_end</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">],</span>
+    <span class="n">q</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+    <span class="n">thermal_coupled</span><span class="p">:</span> <span class="nb">bool</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">BudgetReport</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Compare stored inventory changes against exact IDAS integrated fluxes/sources."""</span>
+    <span class="n">q_w_bdry</span><span class="p">,</span> <span class="n">q_w_rxn</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+    <span class="n">q_h2_bdry</span><span class="p">,</span> <span class="n">q_h2_rxn</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">2</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">3</span><span class="p">])</span>
+    <span class="n">q_o2_bdry</span><span class="p">,</span> <span class="n">q_o2_rxn</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">4</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">5</span><span class="p">])</span>
+    <span class="n">q_n2_bdry</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">6</span><span class="p">])</span>
+    <span class="n">q_e_bdry</span><span class="p">,</span> <span class="n">q_e_rxn</span><span class="p">,</span> <span class="n">q_e_elec</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">7</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">8</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">9</span><span class="p">])</span>
+    <span class="n">q_chg_an</span><span class="p">,</span> <span class="n">q_chg_ca</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">10</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">11</span><span class="p">])</span>
+
+    <span class="n">dw</span> <span class="o">=</span> <span class="n">inv_end</span><span class="p">[</span><span class="s2">"water_mol_per_m2"</span><span class="p">]</span> <span class="o">-</span> <span class="n">inv0</span><span class="p">[</span><span class="s2">"water_mol_per_m2"</span><span class="p">]</span>
+    <span class="n">w_res</span> <span class="o">=</span> <span class="n">_rel_residual</span><span class="p">(</span><span class="n">dw</span><span class="p">,</span> <span class="n">q_w_bdry</span> <span class="o">+</span> <span class="n">q_w_rxn</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">inv0</span><span class="p">[</span><span class="s2">"water_mol_per_m2"</span><span class="p">]),</span> <span class="mf">1e-6</span><span class="p">))</span>
+
+    <span class="n">dh2</span> <span class="o">=</span> <span class="n">inv_end</span><span class="p">[</span><span class="s2">"h2_mol_per_m2"</span><span class="p">]</span> <span class="o">-</span> <span class="n">inv0</span><span class="p">[</span><span class="s2">"h2_mol_per_m2"</span><span class="p">]</span>
+    <span class="n">h2_res</span> <span class="o">=</span> <span class="n">_rel_residual</span><span class="p">(</span><span class="n">dh2</span><span class="p">,</span> <span class="n">q_h2_bdry</span> <span class="o">+</span> <span class="n">q_h2_rxn</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">inv0</span><span class="p">[</span><span class="s2">"h2_mol_per_m2"</span><span class="p">]),</span> <span class="mf">1e-6</span><span class="p">))</span>
+
+    <span class="n">do2</span> <span class="o">=</span> <span class="n">inv_end</span><span class="p">[</span><span class="s2">"o2_mol_per_m2"</span><span class="p">]</span> <span class="o">-</span> <span class="n">inv0</span><span class="p">[</span><span class="s2">"o2_mol_per_m2"</span><span class="p">]</span>
+    <span class="n">o2_res</span> <span class="o">=</span> <span class="n">_rel_residual</span><span class="p">(</span><span class="n">do2</span><span class="p">,</span> <span class="n">q_o2_bdry</span> <span class="o">+</span> <span class="n">q_o2_rxn</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">inv0</span><span class="p">[</span><span class="s2">"o2_mol_per_m2"</span><span class="p">]),</span> <span class="mf">1e-6</span><span class="p">))</span>
+
+    <span class="n">dn2</span> <span class="o">=</span> <span class="n">inv_end</span><span class="p">[</span><span class="s2">"n2_mol_per_m2"</span><span class="p">]</span> <span class="o">-</span> <span class="n">inv0</span><span class="p">[</span><span class="s2">"n2_mol_per_m2"</span><span class="p">]</span>
+    <span class="n">n2_res</span> <span class="o">=</span> <span class="n">_rel_residual</span><span class="p">(</span><span class="n">dn2</span><span class="p">,</span> <span class="n">q_n2_bdry</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">inv0</span><span class="p">[</span><span class="s2">"n2_mol_per_m2"</span><span class="p">]),</span> <span class="mf">1e-6</span><span class="p">))</span>
+
+    <span class="n">dE</span> <span class="o">=</span> <span class="n">inv_end</span><span class="p">[</span><span class="s2">"enthalpy_j_per_m2"</span><span class="p">]</span> <span class="o">-</span> <span class="n">inv0</span><span class="p">[</span><span class="s2">"enthalpy_j_per_m2"</span><span class="p">]</span>
+    <span class="n">e_expected_raw</span> <span class="o">=</span> <span class="n">q_e_bdry</span> <span class="o">+</span> <span class="n">q_e_rxn</span> <span class="o">-</span> <span class="n">q_e_elec</span>
+    <span class="k">if</span> <span class="n">thermal_coupled</span><span class="p">:</span>
+        <span class="n">e_expected</span> <span class="o">=</span> <span class="n">e_expected_raw</span>
+        <span class="n">e_scale</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">inv0</span><span class="p">[</span><span class="s2">"enthalpy_j_per_m2"</span><span class="p">]),</span> <span class="nb">abs</span><span class="p">(</span><span class="n">q_e_rxn</span><span class="p">),</span> <span class="mf">1.0</span><span class="p">)</span>
+        <span class="n">e_res</span> <span class="o">=</span> <span class="n">_rel_residual</span><span class="p">(</span><span class="n">dE</span><span class="p">,</span> <span class="n">e_expected</span><span class="p">,</span> <span class="n">e_scale</span><span class="p">)</span>
+        <span class="n">thermostat_heat</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="c1"># In isothermal mode the thermostat extracts (e_expected_raw - dE) to hold T constant</span>
+        <span class="n">thermostat_heat</span> <span class="o">=</span> <span class="n">e_expected_raw</span> <span class="o">-</span> <span class="n">dE</span>
+        <span class="n">e_expected</span> <span class="o">=</span> <span class="n">dE</span>
+        <span class="n">e_res</span> <span class="o">=</span> <span class="mf">0.0</span>
+
+    <span class="n">chg_res</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">q_chg_an</span> <span class="o">-</span> <span class="n">q_chg_ca</span><span class="p">)</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">q_chg_an</span><span class="p">),</span> <span class="nb">abs</span><span class="p">(</span><span class="n">q_chg_ca</span><span class="p">),</span> <span class="mf">1e-6</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">BudgetReport</span><span class="p">(</span>
+        <span class="n">water_rel_residual</span><span class="o">=</span><span class="n">w_res</span><span class="p">,</span>
+        <span class="n">species_rel_residuals</span><span class="o">=</span><span class="p">{</span><span class="s2">"h2"</span><span class="p">:</span> <span class="n">h2_res</span><span class="p">,</span> <span class="s2">"o2"</span><span class="p">:</span> <span class="n">o2_res</span><span class="p">,</span> <span class="s2">"n2"</span><span class="p">:</span> <span class="n">n2_res</span><span class="p">},</span>
+        <span class="n">energy_rel_residual</span><span class="o">=</span><span class="n">e_res</span><span class="p">,</span>
+        <span class="n">charge_rel_residual</span><span class="o">=</span><span class="n">chg_res</span><span class="p">,</span>
+        <span class="n">details</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"delta_water_mol_per_m2"</span><span class="p">:</span> <span class="n">dw</span><span class="p">,</span>
+            <span class="s2">"expected_water_mol_per_m2"</span><span class="p">:</span> <span class="n">q_w_bdry</span> <span class="o">+</span> <span class="n">q_w_rxn</span><span class="p">,</span>
+            <span class="s2">"water_rxn_mol_per_m2"</span><span class="p">:</span> <span class="n">q_w_rxn</span><span class="p">,</span>
+            <span class="s2">"water_bdry_mol_per_m2"</span><span class="p">:</span> <span class="n">q_w_bdry</span><span class="p">,</span>
+            <span class="s2">"delta_enthalpy_j_per_m2"</span><span class="p">:</span> <span class="n">dE</span><span class="p">,</span>
+            <span class="s2">"expected_enthalpy_j_per_m2"</span><span class="p">:</span> <span class="n">e_expected</span><span class="p">,</span>
+            <span class="s2">"energy_bdry_j_per_m2"</span><span class="p">:</span> <span class="n">q_e_bdry</span><span class="p">,</span>
+            <span class="s2">"energy_rxn_j_per_m2"</span><span class="p">:</span> <span class="n">q_e_rxn</span><span class="p">,</span>
+            <span class="s2">"energy_elec_j_per_m2"</span><span class="p">:</span> <span class="n">q_e_elec</span><span class="p">,</span>
+            <span class="s2">"thermostat_heat_j_per_m2"</span><span class="p">:</span> <span class="n">thermostat_heat</span><span class="p">,</span>
+            <span class="s2">"charge_anode_c_per_m2"</span><span class="p">:</span> <span class="n">q_chg_an</span><span class="p">,</span>
+            <span class="s2">"charge_cathode_c_per_m2"</span><span class="p">:</span> <span class="n">q_chg_ca</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+
+
+<div class="viewcode-block" id="solve_macro">
+<a class="viewcode-back" href="../../../modules/macro.html#pemfrost.macro.solve_macro">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">solve_macro</span><span class="p">(</span>
+    <span class="n">preset</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"standard"</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">t_end_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">300.0</span><span class="p">,</span>
+    <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">stack</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">protocol</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">phase_graph</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">events</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">EventSpec</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">solver_options</span><span class="p">:</span> <span class="n">SolverOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">t_eval_s</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">SimulationResult</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Convenience one-liner to build and solve a 1D macro cold-start simulation."""</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">MacroModel</span><span class="p">(</span>
+        <span class="n">preset</span><span class="o">=</span><span class="n">preset</span><span class="p">,</span>
+        <span class="n">overrides</span><span class="o">=</span><span class="n">overrides</span><span class="p">,</span>
+        <span class="n">stack</span><span class="o">=</span><span class="n">stack</span><span class="p">,</span>
+        <span class="n">protocol</span><span class="o">=</span><span class="n">protocol</span><span class="p">,</span>
+        <span class="n">phase_graph</span><span class="o">=</span><span class="n">phase_graph</span><span class="p">,</span>
+        <span class="n">events</span><span class="o">=</span><span class="n">events</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">solver</span> <span class="o">=</span> <span class="n">MacroSolver</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">options</span><span class="o">=</span><span class="n">solver_options</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">solver</span><span class="o">.</span><span class="n">solve</span><span class="p">(</span><span class="n">t_end_s</span><span class="o">=</span><span class="n">t_end_s</span><span class="p">,</span> <span class="n">t_eval_s</span><span class="o">=</span><span class="n">t_eval_s</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

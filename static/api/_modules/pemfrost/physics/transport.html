@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.physics.transport &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/physics/transport';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/physics/transport.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.physics.transport</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.physics.transport</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Gas, supercooled liquid, capillary, and ionomer transport closures.</span>
+
+<span class="sd">All functions are pointwise, topology-free, pure SI, and operate on both NumPy</span>
+<span class="sd">and CasADi via :mod:`pemfrost.core.ops`.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core</span><span class="w"> </span><span class="kn">import</span> <span class="n">ops</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.registry</span><span class="w"> </span><span class="kn">import</span> <span class="n">register_correlation</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.physics.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">M_H2</span><span class="p">,</span> <span class="n">M_H2O</span><span class="p">,</span> <span class="n">M_N2</span><span class="p">,</span> <span class="n">M_O2</span><span class="p">,</span> <span class="n">P_ATM</span><span class="p">,</span> <span class="n">R_GAS</span><span class="p">,</span> <span class="n">T_MELT_WATER</span>
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Binary gas molecular diffusivities [m^2/s]</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+<span class="c1"># Reference diffusivities at T_ref = 353.15 K, P_ref = 101325 Pa</span>
+<span class="c1"># Source: Jiao &amp; Li, Electrochim. Acta 54 (2009) 6876-6891</span>
+<span class="n">_REF_T_DIFF</span> <span class="o">=</span> <span class="mf">353.15</span>
+<span class="n">_D0_JIAO</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"h2"</span><span class="p">:</span> <span class="mf">1.055e-4</span><span class="p">,</span>
+    <span class="s2">"o2"</span><span class="p">:</span> <span class="mf">2.652e-5</span><span class="p">,</span>
+    <span class="s2">"n2"</span><span class="p">:</span> <span class="mf">2.652e-5</span><span class="p">,</span>
+    <span class="s2">"vapor"</span><span class="p">:</span> <span class="mf">2.982e-5</span><span class="p">,</span>
+    <span class="s2">"vapor_anode"</span><span class="p">:</span> <span class="mf">1.055e-4</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="c1"># Reference diffusivities at T_ref = 333.15 K, P_ref = 101325 Pa</span>
+<span class="c1"># Source: Huo, Jiao &amp; Park, Applied Energy 233-234 (2019) 776-788, Table 3</span>
+<span class="n">_REF_T_DIFF_HUO</span> <span class="o">=</span> <span class="mf">333.15</span>
+<span class="n">_D0_HUO_TABLE3</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"h2"</span><span class="p">:</span> <span class="mf">1.005e-4</span><span class="p">,</span>
+    <span class="s2">"o2"</span><span class="p">:</span> <span class="mf">2.652e-5</span><span class="p">,</span>
+    <span class="s2">"n2"</span><span class="p">:</span> <span class="mf">2.652e-5</span><span class="p">,</span>
+    <span class="s2">"vapor"</span><span class="p">:</span> <span class="mf">2.982e-5</span><span class="p">,</span>
+    <span class="s2">"vapor_anode"</span><span class="p">:</span> <span class="mf">1.055e-4</span><span class="p">,</span>
+<span class="p">}</span>
+
+<span class="c1"># Fuller atomic diffusion volumes [cm^3/mol] and molar masses [g/mol]</span>
+<span class="n">_FULLER_VOL</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"h2"</span><span class="p">:</span> <span class="mf">7.07</span><span class="p">,</span>
+    <span class="s2">"o2"</span><span class="p">:</span> <span class="mf">16.6</span><span class="p">,</span>
+    <span class="s2">"n2"</span><span class="p">:</span> <span class="mf">17.9</span><span class="p">,</span>
+    <span class="s2">"vapor"</span><span class="p">:</span> <span class="mf">12.7</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">_MOLAR_MASS_G</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"h2"</span><span class="p">:</span> <span class="n">M_H2</span> <span class="o">*</span> <span class="mf">1000.0</span><span class="p">,</span>
+    <span class="s2">"o2"</span><span class="p">:</span> <span class="n">M_O2</span> <span class="o">*</span> <span class="mf">1000.0</span><span class="p">,</span>
+    <span class="s2">"n2"</span><span class="p">:</span> <span class="n">M_N2</span> <span class="o">*</span> <span class="mf">1000.0</span><span class="p">,</span>
+    <span class="s2">"vapor"</span><span class="p">:</span> <span class="n">M_H2O</span> <span class="o">*</span> <span class="mf">1000.0</span><span class="p">,</span>
+<span class="p">}</span>
+
+
+<div class="viewcode-block" id="gas_diffusivity_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.gas_diffusivity_power_law">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gas_diffusivity_power_law</span><span class="p">(</span>
+    <span class="n">species</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">d0_m2_per_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">t_ref_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">_REF_T_DIFF</span><span class="p">,</span>
+    <span class="n">p_ref_pa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">P_ATM</span><span class="p">,</span>
+    <span class="n">exponent</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.5</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Power-law binary gas diffusivity :math:`D(T, P) = D_0 (T/T_0)^{1.5} (P_0/P)` [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891;</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788.</span>
+<span class="sd">    """</span>
+    <span class="n">d0</span> <span class="o">=</span> <span class="n">_D0_JIAO</span><span class="p">[</span><span class="n">species</span><span class="p">]</span> <span class="k">if</span> <span class="n">d0_m2_per_s</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">d0_m2_per_s</span>
+    <span class="k">return</span> <span class="n">d0</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">temperature_k</span> <span class="o">/</span> <span class="n">t_ref_k</span><span class="p">,</span> <span class="n">exponent</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">p_ref_pa</span> <span class="o">/</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="gas_diffusivity_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.gas_diffusivity_fuller">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">gas_diffusivity_fuller</span><span class="p">(</span>
+    <span class="n">species_a</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">species_b</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Fuller–Schettler–Giddings binary gas diffusivity [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{AB} = \\frac{1.013\\times 10^{-2}\\, T^{1.75} \\sqrt{1/M_A + 1/M_B}}</span>
+<span class="sd">        {P \\left((\\Sigma v)_A^{1/3} + (\\Sigma v)_B^{1/3}\\right)^2}</span>
+
+<span class="sd">    with :math:`P` in Pa and :math:`M` in g/mol, returning :math:`D_{AB}` in m^2/s.</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="n">ma</span> <span class="o">=</span> <span class="n">_MOLAR_MASS_G</span><span class="p">[</span><span class="n">species_a</span><span class="p">]</span>
+    <span class="n">mb</span> <span class="o">=</span> <span class="n">_MOLAR_MASS_G</span><span class="p">[</span><span class="n">species_b</span><span class="p">]</span>
+    <span class="n">va</span> <span class="o">=</span> <span class="n">_FULLER_VOL</span><span class="p">[</span><span class="n">species_a</span><span class="p">]</span>
+    <span class="n">vb</span> <span class="o">=</span> <span class="n">_FULLER_VOL</span><span class="p">[</span><span class="n">species_b</span><span class="p">]</span>
+    <span class="n">denom</span> <span class="o">=</span> <span class="p">(</span><span class="n">va</span> <span class="o">**</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">3.0</span><span class="p">)</span> <span class="o">+</span> <span class="n">vb</span> <span class="o">**</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">3.0</span><span class="p">))</span> <span class="o">**</span> <span class="mi">2</span>
+    <span class="n">num_coeff</span> <span class="o">=</span> <span class="mf">1.013e-2</span> <span class="o">*</span> <span class="p">((</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">ma</span> <span class="o">+</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">mb</span><span class="p">)</span> <span class="o">**</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">/</span> <span class="n">denom</span>
+    <span class="k">return</span> <span class="n">num_coeff</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">,</span> <span class="mf">1.75</span><span class="p">)</span> <span class="o">/</span> <span class="n">pressure_pa</span></div>
+
+
+
+<div class="viewcode-block" id="d_h2_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_h2_power_law">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.h2"</span><span class="p">,</span> <span class="s2">"power_law"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_h2_power_law</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Power-law binary molecular diffusivity of H2 in anode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{H_2}}(T, P) = D_0 \left(\frac{T}{T_{\mathrm{ref}}}\right)^{1.5}</span>
+<span class="sd">        \left(\frac{P_{\mathrm{ref}}}{P}\right)</span>
+
+<span class="sd">    with :math:`D_0 = 1.055 \times 10^{-4}\ \mathrm{m^2/s}`,</span>
+<span class="sd">    :math:`T_{\mathrm{ref}} = 353.15\ \mathrm{K}`, and</span>
+<span class="sd">    :math:`P_{\mathrm{ref}} = 101325\ \mathrm{Pa}`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the ideal-gas PEMFC regime (220 K to 400 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive; ideal-gas low-to-moderate pressure).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary H2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891;</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"h2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_o2_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_o2_power_law">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.o2"</span><span class="p">,</span> <span class="s2">"power_law"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_o2_power_law</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Power-law binary molecular diffusivity of O2 in cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{O_2}}(T, P) = D_0 \left(\frac{T}{T_{\mathrm{ref}}}\right)^{1.5}</span>
+<span class="sd">        \left(\frac{P_{\mathrm{ref}}}{P}\right)</span>
+
+<span class="sd">    with :math:`D_0 = 2.652 \times 10^{-5}\ \mathrm{m^2/s}`,</span>
+<span class="sd">    :math:`T_{\mathrm{ref}} = 353.15\ \mathrm{K}`, and</span>
+<span class="sd">    :math:`P_{\mathrm{ref}} = 101325\ \mathrm{Pa}`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the ideal-gas PEMFC regime (220 K to 400 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive; ideal-gas low-to-moderate pressure).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary O2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891;</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"o2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_n2_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_n2_power_law">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.n2"</span><span class="p">,</span> <span class="s2">"power_law"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_n2_power_law</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Power-law binary molecular diffusivity of N2 in cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{N_2}}(T, P) = D_0 \left(\frac{T}{T_{\mathrm{ref}}}\right)^{1.5}</span>
+<span class="sd">        \left(\frac{P_{\mathrm{ref}}}{P}\right)</span>
+
+<span class="sd">    with :math:`D_0 = 2.652 \times 10^{-5}\ \mathrm{m^2/s}`,</span>
+<span class="sd">    :math:`T_{\mathrm{ref}} = 353.15\ \mathrm{K}`, and</span>
+<span class="sd">    :math:`P_{\mathrm{ref}} = 101325\ \mathrm{Pa}`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the ideal-gas PEMFC regime (220 K to 400 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive; ideal-gas low-to-moderate pressure).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary N2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891;</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"n2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_power_law">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor"</span><span class="p">,</span> <span class="s2">"power_law"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_power_law</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Power-law binary molecular diffusivity of water vapor in cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{H_2O}}(T, P) = D_0 \left(\frac{T}{T_{\mathrm{ref}}}\right)^{1.5}</span>
+<span class="sd">        \left(\frac{P_{\mathrm{ref}}}{P}\right)</span>
+
+<span class="sd">    with :math:`D_0 = 2.982 \times 10^{-5}\ \mathrm{m^2/s}`,</span>
+<span class="sd">    :math:`T_{\mathrm{ref}} = 353.15\ \mathrm{K}`, and</span>
+<span class="sd">    :math:`P_{\mathrm{ref}} = 101325\ \mathrm{Pa}`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the ideal-gas PEMFC regime (220 K to 400 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive; ideal-gas low-to-moderate pressure).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary cathode water-vapor molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891;</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"vapor"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_anode_cathode_match">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_anode_cathode_match">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">,</span> <span class="s2">"cathode_match"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_anode_cathode_match</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Anode water vapor diffusivity matching cathode ``gas.diffusivity.vapor``."""</span>
+    <span class="k">if</span> <span class="n">params</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">params</span><span class="p">,</span> <span class="s2">"evaluate"</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">params</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">,</span> <span class="n">params</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"vapor"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_anode_power_law">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_anode_power_law">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">,</span> <span class="s2">"power_law"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_anode_power_law</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Binary H2O-H2 anode water vapor diffusivity with ``T_ref = 353.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span><span class="s2">"vapor_anode"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_h2_power_law_huo2019">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_h2_power_law_huo2019">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.h2"</span><span class="p">,</span> <span class="s2">"power_law_huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_h2_power_law_huo2019</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Huo et al. (2019) Table 3 H2 diffusivity with ``T_ref = 333.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span>
+        <span class="s2">"h2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">,</span> <span class="n">d0_m2_per_s</span><span class="o">=</span><span class="n">_D0_HUO_TABLE3</span><span class="p">[</span><span class="s2">"h2"</span><span class="p">],</span> <span class="n">t_ref_k</span><span class="o">=</span><span class="n">_REF_T_DIFF_HUO</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_o2_power_law_huo2019">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_o2_power_law_huo2019">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.o2"</span><span class="p">,</span> <span class="s2">"power_law_huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_o2_power_law_huo2019</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Huo et al. (2019) Table 3 O2 diffusivity with ``T_ref = 333.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span>
+        <span class="s2">"o2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">,</span> <span class="n">d0_m2_per_s</span><span class="o">=</span><span class="n">_D0_HUO_TABLE3</span><span class="p">[</span><span class="s2">"o2"</span><span class="p">],</span> <span class="n">t_ref_k</span><span class="o">=</span><span class="n">_REF_T_DIFF_HUO</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_n2_power_law_huo2019">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_n2_power_law_huo2019">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.n2"</span><span class="p">,</span> <span class="s2">"power_law_huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_n2_power_law_huo2019</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Huo et al. (2019) Table 3 N2 diffusivity with ``T_ref = 333.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span>
+        <span class="s2">"n2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">,</span> <span class="n">d0_m2_per_s</span><span class="o">=</span><span class="n">_D0_HUO_TABLE3</span><span class="p">[</span><span class="s2">"n2"</span><span class="p">],</span> <span class="n">t_ref_k</span><span class="o">=</span><span class="n">_REF_T_DIFF_HUO</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_power_law_huo2019">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_power_law_huo2019">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor"</span><span class="p">,</span> <span class="s2">"power_law_huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_power_law_huo2019</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Huo et al. (2019) Table 3 cathode water vapor diffusivity with ``T_ref = 333.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span>
+        <span class="s2">"vapor"</span><span class="p">,</span>
+        <span class="n">temperature_k</span><span class="p">,</span>
+        <span class="n">pressure_pa</span><span class="p">,</span>
+        <span class="n">d0_m2_per_s</span><span class="o">=</span><span class="n">_D0_HUO_TABLE3</span><span class="p">[</span><span class="s2">"vapor"</span><span class="p">],</span>
+        <span class="n">t_ref_k</span><span class="o">=</span><span class="n">_REF_T_DIFF_HUO</span><span class="p">,</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_anode_power_law_huo2019">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_anode_power_law_huo2019">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">,</span> <span class="s2">"power_law_huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_anode_power_law_huo2019</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Huo et al. (2019) Table 3 anode H2O-H2 vapor diffusivity with ``T_ref = 333.15 K`` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_power_law</span><span class="p">(</span>
+        <span class="s2">"vapor_anode"</span><span class="p">,</span>
+        <span class="n">temperature_k</span><span class="p">,</span>
+        <span class="n">pressure_pa</span><span class="p">,</span>
+        <span class="n">d0_m2_per_s</span><span class="o">=</span><span class="n">_D0_HUO_TABLE3</span><span class="p">[</span><span class="s2">"vapor_anode"</span><span class="p">],</span>
+        <span class="n">t_ref_k</span><span class="o">=</span><span class="n">_REF_T_DIFF_HUO</span><span class="p">,</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_h2_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_h2_fuller">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.h2"</span><span class="p">,</span> <span class="s2">"fuller"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_h2_fuller</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Fuller–Schettler–Giddings binary diffusivity of H2 in H2–H2O anode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{H_2\text{-}H_2O}}(T, P) =</span>
+<span class="sd">        \frac{1.013 \times 10^{-2}\, T^{1.75} \sqrt{1/M_{\mathrm{H_2}} + 1/M_{\mathrm{H_2O}}}}</span>
+<span class="sd">        {P \left((\Sigma v)_{\mathrm{H_2}}^{1/3} + (\Sigma v)_{\mathrm{H_2O}}^{1/3}\right)^2}</span>
+
+<span class="sd">    using atomic diffusion volumes :math:`(\Sigma v)_{\mathrm{H_2}} = 7.07\ \mathrm{cm^3/mol}`</span>
+<span class="sd">    and :math:`(\Sigma v)_{\mathrm{H_2O}} = 12.7\ \mathrm{cm^3/mol}`, with molar masses</span>
+<span class="sd">    in g/mol and pressure in Pa.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the low-to-moderate pressure gas regime (200 K to 1000 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary H2–H2O molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_fuller</span><span class="p">(</span><span class="s2">"h2"</span><span class="p">,</span> <span class="s2">"vapor"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_o2_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_o2_fuller">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.o2"</span><span class="p">,</span> <span class="s2">"fuller"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_o2_fuller</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Fuller–Schettler–Giddings binary diffusivity of O2 in O2–N2 cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{O_2\text{-}N_2}}(T, P) =</span>
+<span class="sd">        \frac{1.013 \times 10^{-2}\, T^{1.75} \sqrt{1/M_{\mathrm{O_2}} + 1/M_{\mathrm{N_2}}}}</span>
+<span class="sd">        {P \left((\Sigma v)_{\mathrm{O_2}}^{1/3} + (\Sigma v)_{\mathrm{N_2}}^{1/3}\right)^2}</span>
+
+<span class="sd">    using atomic diffusion volumes :math:`(\Sigma v)_{\mathrm{O_2}} = 16.6\ \mathrm{cm^3/mol}`</span>
+<span class="sd">    and :math:`(\Sigma v)_{\mathrm{N_2}} = 17.9\ \mathrm{cm^3/mol}`, with molar masses</span>
+<span class="sd">    in g/mol and pressure in Pa.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the low-to-moderate pressure gas regime (200 K to 1000 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary O2–N2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_fuller</span><span class="p">(</span><span class="s2">"o2"</span><span class="p">,</span> <span class="s2">"n2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_n2_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_n2_fuller">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.n2"</span><span class="p">,</span> <span class="s2">"fuller"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_n2_fuller</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Fuller–Schettler–Giddings binary diffusivity of N2 in N2–O2 cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{N_2\text{-}O_2}}(T, P) =</span>
+<span class="sd">        \frac{1.013 \times 10^{-2}\, T^{1.75} \sqrt{1/M_{\mathrm{N_2}} + 1/M_{\mathrm{O_2}}}}</span>
+<span class="sd">        {P \left((\Sigma v)_{\mathrm{N_2}}^{1/3} + (\Sigma v)_{\mathrm{O_2}}^{1/3}\right)^2}</span>
+
+<span class="sd">    using atomic diffusion volumes :math:`(\Sigma v)_{\mathrm{N_2}} = 17.9\ \mathrm{cm^3/mol}`</span>
+<span class="sd">    and :math:`(\Sigma v)_{\mathrm{O_2}} = 16.6\ \mathrm{cm^3/mol}`, with molar masses</span>
+<span class="sd">    in g/mol and pressure in Pa.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the low-to-moderate pressure gas regime (200 K to 1000 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary N2–O2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_fuller</span><span class="p">(</span><span class="s2">"n2"</span><span class="p">,</span> <span class="s2">"o2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_fuller">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor"</span><span class="p">,</span> <span class="s2">"fuller"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_fuller</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Fuller–Schettler–Giddings binary diffusivity of water vapor in H2O–N2 cathode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{H_2O\text{-}N_2}}(T, P) =</span>
+<span class="sd">        \frac{1.013 \times 10^{-2}\, T^{1.75} \sqrt{1/M_{\mathrm{H_2O}} + 1/M_{\mathrm{N_2}}}}</span>
+<span class="sd">        {P \left((\Sigma v)_{\mathrm{H_2O}}^{1/3} + (\Sigma v)_{\mathrm{N_2}}^{1/3}\right)^2}</span>
+
+<span class="sd">    using atomic diffusion volumes :math:`(\Sigma v)_{\mathrm{H_2O}} = 12.7\ \mathrm{cm^3/mol}`</span>
+<span class="sd">    and :math:`(\Sigma v)_{\mathrm{N_2}} = 17.9\ \mathrm{cm^3/mol}`, with molar masses</span>
+<span class="sd">    in g/mol and pressure in Pa.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the low-to-moderate pressure gas regime (200 K to 1000 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary H2O–N2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_fuller</span><span class="p">(</span><span class="s2">"vapor"</span><span class="p">,</span> <span class="s2">"n2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="d_vapor_anode_fuller">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.d_vapor_anode_fuller">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">,</span> <span class="s2">"fuller"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">d_vapor_anode_fuller</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">"""Fuller–Schettler–Giddings binary diffusivity of water vapor in H2O–H2 anode gas [m^2/s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        D_{\mathrm{H_2O\text{-}H_2}}(T, P) =</span>
+<span class="sd">        \frac{1.013 \times 10^{-2}\, T^{1.75} \sqrt{1/M_{\mathrm{H_2O}} + 1/M_{\mathrm{H_2}}}}</span>
+<span class="sd">        {P \left((\Sigma v)_{\mathrm{H_2O}}^{1/3} + (\Sigma v)_{\mathrm{H_2}}^{1/3}\right)^2}</span>
+
+<span class="sd">    using atomic diffusion volumes :math:`(\Sigma v)_{\mathrm{H_2O}} = 12.7\ \mathrm{cm^3/mol}`</span>
+<span class="sd">    and :math:`(\Sigma v)_{\mathrm{H_2}} = 7.07\ \mathrm{cm^3/mol}`, with molar masses</span>
+<span class="sd">    in g/mol and pressure in Pa.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    temperature_k : float, ndarray, or CasADi expression</span>
+<span class="sd">        Gas temperature [K]. Valid in the low-to-moderate pressure gas regime (200 K to 1000 K).</span>
+<span class="sd">    pressure_pa : float, ndarray, or CasADi expression</span>
+<span class="sd">        Total gas pressure [Pa] (strictly positive).</span>
+<span class="sd">    params : Any, optional</span>
+<span class="sd">        Unused parameter bundle (accepted for uniform correlation signature).</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float, ndarray, or CasADi expression</span>
+<span class="sd">        Binary H2O–H2 molecular diffusivity [m^2/s].</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    E. N. Fuller, P. D. Schettler, J. C. Giddings, *Ind. Eng. Chem.* 58 (1966) 18–27.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">gas_diffusivity_fuller</span><span class="p">(</span><span class="s2">"vapor"</span><span class="p">,</span> <span class="s2">"h2"</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">pressure_pa</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Effective diffusivity factor &amp; Knudsen (Bosanquet) correction</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="effective_diffusivity_bruggeman">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.effective_diffusivity_bruggeman">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.effective_diffusivity_factor"</span><span class="p">,</span> <span class="s2">"bruggeman"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">effective_diffusivity_bruggeman</span><span class="p">(</span>
+    <span class="n">porosity</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">tau_porosity</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">tau_sat</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">eps_reg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-6</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smooth Bruggeman effective gas diffusivity factor :math:`\\varepsilon^{1.5}(1-s_l-s_i)^{1.5}`.</span>
+
+<span class="sd">    Uses ``smooth_pos`` for :math:`1 - s_l - s_i` to guarantee C2 derivatives near</span>
+<span class="sd">    complete pore blockage.</span>
+<span class="sd">    """</span>
+    <span class="n">open_frac</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_l</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="n">eps_reg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">porosity</span><span class="p">,</span> <span class="n">tau_porosity</span><span class="p">)</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">open_frac</span><span class="p">,</span> <span class="n">tau_sat</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="effective_diffusivity_percolation">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.effective_diffusivity_percolation">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.effective_diffusivity_factor"</span><span class="p">,</span> <span class="s2">"percolation"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">effective_diffusivity_percolation</span><span class="p">(</span>
+    <span class="n">porosity</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">eps_perc</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.08</span><span class="p">,</span>
+    <span class="n">exponent</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.8</span><span class="p">,</span>
+    <span class="n">eps_reg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-4</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Percolation-threshold effective gas diffusivity factor (Tomadakis–Sotirchos form)."""</span>
+    <span class="n">eps_gas</span> <span class="o">=</span> <span class="n">porosity</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_l</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">)</span>
+    <span class="n">excess</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">eps_gas</span> <span class="o">-</span> <span class="n">eps_perc</span><span class="p">,</span> <span class="n">eps_reg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">excess</span> <span class="o">/</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">eps_perc</span><span class="p">),</span> <span class="n">exponent</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="knudsen_diffusivity">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.knudsen_diffusivity">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">knudsen_diffusivity</span><span class="p">(</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">molar_mass_kg_per_mol</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Knudsen diffusivity in a cylindrical pore :math:`D_{\\text{Kn}} = \\frac{2}{3} r_p \\sqrt{\\frac{8RT}{\\pi M}}` [m^2/s]."""</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="p">(</span><span class="mf">2.0</span> <span class="o">/</span> <span class="mf">3.0</span><span class="p">)</span>
+        <span class="o">*</span> <span class="n">r_pore_m</span>
+        <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">sqrt</span><span class="p">((</span><span class="mf">8.0</span> <span class="o">*</span> <span class="n">R_GAS</span> <span class="o">*</span> <span class="n">temperature_k</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mf">3.141592653589793</span> <span class="o">*</span> <span class="n">molar_mass_kg_per_mol</span><span class="p">))</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="bosanquet_diffusivity">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.bosanquet_diffusivity">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">bosanquet_diffusivity</span><span class="p">(</span>
+    <span class="n">d_mol</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">r_pore_m</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">molar_mass_kg_per_mol</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Bosanquet combined molecular + Knudsen diffusivity :math:`(D_{\\text{mol}}^{-1} + D_{\\text{Kn}}^{-1})^{-1}` [m^2/s]."""</span>
+    <span class="n">d_kn</span> <span class="o">=</span> <span class="n">knudsen_diffusivity</span><span class="p">(</span><span class="n">r_pore_m</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">,</span> <span class="n">molar_mass_kg_per_mol</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">d_mol</span> <span class="o">*</span> <span class="n">d_kn</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">d_mol</span> <span class="o">+</span> <span class="n">d_kn</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Gas viscosity and gas relative permeability</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="gas_viscosity_constant">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.gas_viscosity_constant">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.viscosity"</span><span class="p">,</span> <span class="s2">"constant"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">gas_viscosity_constant</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">273.15</span><span class="p">,</span>
+    <span class="n">y_species</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">mu_pa_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.8e-5</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Constant reference gas mixture dynamic viscosity [Pa*s]."""</span>
+    <span class="k">return</span> <span class="n">mu_pa_s</span></div>
+
+
+
+<div class="viewcode-block" id="gas_viscosity_sutherland">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.gas_viscosity_sutherland">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.viscosity"</span><span class="p">,</span> <span class="s2">"sutherland"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">gas_viscosity_sutherland</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">y_species</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">mu0_pa_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.716e-5</span><span class="p">,</span>
+    <span class="n">t0_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">273.15</span><span class="p">,</span>
+    <span class="n">sutherland_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">110.4</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Sutherland law for air/cathode gas dynamic viscosity [Pa*s]."""</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">mu0_pa_s</span>
+        <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">temperature_k</span> <span class="o">/</span> <span class="n">t0_k</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">)</span>
+        <span class="o">*</span> <span class="p">(</span><span class="n">t0_k</span> <span class="o">+</span> <span class="n">sutherland_k</span><span class="p">)</span>
+        <span class="o">/</span> <span class="p">(</span><span class="n">temperature_k</span> <span class="o">+</span> <span class="n">sutherland_k</span><span class="p">)</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="gas_rel_permeability_cubic">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.gas_rel_permeability_cubic">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"gas.rel_permeability"</span><span class="p">,</span> <span class="s2">"cubic"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">gas_rel_permeability_cubic</span><span class="p">(</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">eps_reg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-6</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smooth cubic gas relative permeability :math:`k_{rg} = (1 - s_l - s_i)^3`."""</span>
+    <span class="n">open_frac</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_l</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="n">eps_reg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">open_frac</span> <span class="o">*</span> <span class="n">open_frac</span> <span class="o">*</span> <span class="n">open_frac</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Liquid (supercooled) &amp; ice densities and dynamic viscosity</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="water_density_liquid_constant">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.water_density_liquid_constant">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.density_liquid"</span><span class="p">,</span> <span class="s2">"constant"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.density_liquid"</span><span class="p">,</span> <span class="s2">"huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">water_density_liquid_constant</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">rho_kg_per_m3</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">997.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Liquid water mass density [kg/m^3] (Huo et al. 2019 constant 997 kg/m^3)."""</span>
+    <span class="k">return</span> <span class="n">rho_kg_per_m3</span></div>
+
+
+
+<div class="viewcode-block" id="water_density_ice_constant">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.water_density_ice_constant">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.density_ice"</span><span class="p">,</span> <span class="s2">"constant"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.density_ice"</span><span class="p">,</span> <span class="s2">"huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">water_density_ice_constant</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="n">T_MELT_WATER</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">rho_kg_per_m3</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">917.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ice Ih mass density [kg/m^3] (917 kg/m^3; ~8.7% freezing volume expansion)."""</span>
+    <span class="k">return</span> <span class="n">rho_kg_per_m3</span></div>
+
+
+
+<div class="viewcode-block" id="water_viscosity_vft">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.water_viscosity_vft">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.viscosity_liquid"</span><span class="p">,</span> <span class="s2">"vft_supercooled"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.viscosity_liquid"</span><span class="p">,</span> <span class="s2">"huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">water_viscosity_vft</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">mu0_pa_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">2.414e-5</span><span class="p">,</span>
+    <span class="n">b_log10_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">247.8</span><span class="p">,</span>
+    <span class="n">t_vft_k</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">140.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Vogel–Fulcher–Tammann dynamic viscosity of liquid / supercooled water [Pa*s].</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\mu_l(T) = 2.414\\times 10^{-5} \\cdot 10^{247.8 / (T - 140.0)}</span>
+
+<span class="sd">    Captures the sharp viscosity rise in the supercooled regime (1.00 mPa*s at</span>
+<span class="sd">    293.15 K, 1.75 mPa*s at 273.15 K, 3.74 mPa*s at 253.15 K).</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    T. Al-Shemmeri (2012); S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019).</span>
+<span class="sd">    """</span>
+    <span class="n">denom</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">temperature_k</span> <span class="o">-</span> <span class="n">t_vft_k</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">mu0_pa_s</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="mf">10.0</span><span class="p">,</span> <span class="n">b_log10_k</span> <span class="o">/</span> <span class="n">denom</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Surface tension, capillary pressure, liquid relative permeability</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="water_surface_tension_huo">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.water_surface_tension_huo">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"water.surface_tension"</span><span class="p">,</span> <span class="s2">"linear_huo"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">water_surface_tension_huo</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Liquid water surface tension [N/m] (Huo et al. 2019 / Jiao &amp; Li 2009).</span>
+
+<span class="sd">    .. math::</span>
+<span class="sd">        \\sigma(T) = -1.676\\times 10^{-4} T + 0.1218</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="o">-</span><span class="mf">1.676e-4</span> <span class="o">*</span> <span class="n">temperature_k</span> <span class="o">+</span> <span class="mf">0.1218</span></div>
+
+
+
+<div class="viewcode-block" id="capillary_pressure_leverett">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.capillary_pressure_leverett">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"capillary.pc_curve"</span><span class="p">,</span> <span class="s2">"leverett_j"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">capillary_pressure_leverett</span><span class="p">(</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">theta_rad</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">porosity</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">permeability_m2</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">sigma_n_per_m</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">delta_ice</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-3</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smooth, strictly increasing liquid excess capillary pressure :math:`p_c = p_l - p_g` [Pa].</span>
+
+<span class="sd">    Sign convention</span>
+<span class="sd">    ---------------</span>
+<span class="sd">    Defined as :math:`p_c = p_l - p_g`, which is **strictly increasing** with</span>
+<span class="sd">    effective liquid saturation :math:`S_l = s_l / \\mathrm{smooth\\_pos}(1 - s_i, \\delta)`</span>
+<span class="sd">    for both hydrophobic (:math:`\\theta &gt; \\pi/2`, :math:`p_c &gt; 0`) and</span>
+<span class="sd">    hydrophilic (:math:`\\theta &lt; \\pi/2`, :math:`p_c &lt; 0`) porous media. With</span>
+<span class="sd">    this convention, Darcy capillary flux :math:`N_l = -\\lambda_l \\nabla p_c`</span>
+<span class="sd">    always transports liquid down the liquid-pressure gradient without inner</span>
+<span class="sd">    root-finding.</span>
+<span class="sd">    """</span>
+    <span class="n">avail</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="n">delta_ice</span><span class="p">)</span>
+    <span class="n">s_eff</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">s_l</span> <span class="o">/</span> <span class="n">avail</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">cos_t</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta_rad</span><span class="p">)</span>
+    <span class="n">scale</span> <span class="o">=</span> <span class="n">sigma_n_per_m</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">porosity</span> <span class="o">/</span> <span class="n">permeability_m2</span><span class="p">)</span>
+
+    <span class="c1"># Hydrophobic branch (cos_t &lt; 0): p_l - p_g = (-cos_t) * scale * J(s_eff) &gt; 0</span>
+    <span class="n">j_phob</span> <span class="o">=</span> <span class="n">s_eff</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.417</span> <span class="o">+</span> <span class="n">s_eff</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.120</span> <span class="o">+</span> <span class="mf">1.263</span> <span class="o">*</span> <span class="n">s_eff</span><span class="p">))</span>
+    <span class="c1"># Hydrophilic branch (cos_t &gt; 0): p_l - p_g = (-cos_t) * scale * J(1 - s_eff) &lt; 0</span>
+    <span class="n">om</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_eff</span>
+    <span class="n">j_phil</span> <span class="o">=</span> <span class="n">om</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.417</span> <span class="o">+</span> <span class="n">om</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.120</span> <span class="o">+</span> <span class="mf">1.263</span> <span class="o">*</span> <span class="n">om</span><span class="p">))</span>
+
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">cos_t</span> <span class="o">&lt;</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="n">cos_t</span> <span class="o">*</span> <span class="n">scale</span> <span class="o">*</span> <span class="n">j_phob</span><span class="p">,</span> <span class="o">-</span><span class="n">cos_t</span> <span class="o">*</span> <span class="n">scale</span> <span class="o">*</span> <span class="n">j_phil</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="capillary_pressure_van_genuchten">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.capillary_pressure_van_genuchten">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"capillary.pc_curve"</span><span class="p">,</span> <span class="s2">"van_genuchten"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">capillary_pressure_van_genuchten</span><span class="p">(</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">theta_rad</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">porosity</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">permeability_m2</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">sigma_n_per_m</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">p_entry_pa</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">5000.0</span><span class="p">,</span>
+    <span class="n">n_vg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">3.0</span><span class="p">,</span>
+    <span class="n">delta_ice</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-3</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smooth van Genuchten liquid excess capillary pressure :math:`p_c = p_l - p_g` [Pa]."""</span>
+    <span class="n">avail</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="n">delta_ice</span><span class="p">)</span>
+    <span class="n">s_eff</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">s_l</span> <span class="o">/</span> <span class="n">avail</span><span class="p">,</span> <span class="mf">1e-4</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="mf">1e-4</span><span class="p">)</span>
+    <span class="n">m_vg</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">n_vg</span>
+    <span class="k">return</span> <span class="n">p_entry_pa</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_eff</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">m_vg</span><span class="p">)</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">n_vg</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="liquid_rel_permeability_cubic">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.liquid_rel_permeability_cubic">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"capillary.k_rl"</span><span class="p">,</span> <span class="s2">"cubic"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">liquid_rel_permeability_cubic</span><span class="p">(</span>
+    <span class="n">s_l</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">eps_reg</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-6</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Smooth cubic liquid relative permeability :math:`k_{rl} = s_l^3`."""</span>
+    <span class="n">s_pos</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">s_l</span><span class="p">,</span> <span class="n">eps_reg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">s_pos</span> <span class="o">*</span> <span class="n">s_pos</span> <span class="o">*</span> <span class="n">s_pos</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Ionomer water transport (diffusivity, lambda_eq, lambda_sat, drag)</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_ionomer_diff_branches</span><span class="p">(</span><span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+    <span class="n">arrh</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mf">2346.0</span> <span class="o">/</span> <span class="n">temperature_k</span><span class="p">)</span>
+    <span class="n">left</span> <span class="o">=</span> <span class="mf">3.1e-7</span> <span class="o">*</span> <span class="n">lam</span> <span class="o">*</span> <span class="p">(</span><span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">0.28</span> <span class="o">*</span> <span class="n">lam</span><span class="p">)</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">arrh</span>
+    <span class="n">right</span> <span class="o">=</span> <span class="mf">4.17e-8</span> <span class="o">*</span> <span class="n">lam</span> <span class="o">*</span> <span class="p">(</span><span class="mf">161.0</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">lam</span><span class="p">)</span> <span class="o">+</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">arrh</span>
+    <span class="k">return</span> <span class="n">left</span><span class="p">,</span> <span class="n">right</span>
+
+
+<div class="viewcode-block" id="ionomer_diffusivity_smooth">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_diffusivity_smooth">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"motupally_smooth"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"huo2019_smooth"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_diffusivity_smooth</span><span class="p">(</span>
+    <span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">blend_half_width</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2-regularized 2-branch ionomer water diffusivity [m^2/s] (Motupally 2000 / Jiao &amp; Li 2009).</span>
+
+<span class="sd">    Smoothly blends the two Motupally/Jiao–Li branches across</span>
+<span class="sd">    :math:`\\lambda = 2 \\pm 0.1` via :func:`pemfrost.core.ops.smooth_blend`</span>
+<span class="sd">    to eliminate the C0 jump at :math:`\\lambda = 2`.</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    S. Motupally, A. J. Becker, J. W. Weidner, *J. Electrochem. Soc.* 147 (2000) 3171–3177;</span>
+<span class="sd">    K. Jiao &amp; X. Li, *Electrochim. Acta* 54 (2009) 6876–6891.</span>
+<span class="sd">    """</span>
+    <span class="n">lam_pos</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="mf">1e-4</span><span class="p">)</span>
+    <span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="o">=</span> <span class="n">_ionomer_diff_branches</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">blend_half_width</span><span class="p">,</span> <span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ionomer_diffusivity_literal">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_diffusivity_literal">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"motupally_literal"</span><span class="p">)</span>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"huo2019_literal"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_diffusivity_literal</span><span class="p">(</span>
+    <span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Literal discontinuous 2-branch ionomer water diffusivity [m^2/s] (Motupally 2000 / Jiao &amp; Li 2009).</span>
+
+<span class="sd">    Retained as a non-default comparison option; flagged by</span>
+<span class="sd">    :func:`pemfrost.diagnostics.lint_model` for its C0 jump at ``lam = 2``.</span>
+<span class="sd">    """</span>
+    <span class="n">lam_pos</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">left</span><span class="p">,</span> <span class="n">right</span> <span class="o">=</span> <span class="n">_ionomer_diff_branches</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">lam_pos</span> <span class="o">&lt;</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">left</span><span class="p">,</span> <span class="n">right</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_huo2019_eq11_branches</span><span class="p">(</span><span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Any</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Four-branch ionomer diffusivity from Huo, Jiao &amp; Park (2019) Eq. (11) / Ju et al. (2005)."""</span>
+    <span class="n">arrh</span> <span class="o">=</span> <span class="mf">1.0e-10</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">2416.0</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">303.0</span> <span class="o">-</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">temperature_k</span><span class="p">))</span>
+    <span class="n">b1</span> <span class="o">=</span> <span class="mf">2.69266e-10</span> <span class="o">+</span> <span class="mf">0.0</span> <span class="o">*</span> <span class="n">lam</span>
+    <span class="n">b2</span> <span class="o">=</span> <span class="n">arrh</span> <span class="o">*</span> <span class="p">(</span><span class="mf">0.87</span> <span class="o">*</span> <span class="p">(</span><span class="mf">3.0</span> <span class="o">-</span> <span class="n">lam</span><span class="p">)</span> <span class="o">+</span> <span class="mf">2.95</span> <span class="o">*</span> <span class="p">(</span><span class="n">lam</span> <span class="o">-</span> <span class="mf">2.0</span><span class="p">))</span>
+    <span class="n">b3</span> <span class="o">=</span> <span class="n">arrh</span> <span class="o">*</span> <span class="p">(</span><span class="mf">2.9514</span> <span class="o">*</span> <span class="p">(</span><span class="mf">4.0</span> <span class="o">-</span> <span class="n">lam</span><span class="p">)</span> <span class="o">+</span> <span class="mf">1.642454</span> <span class="o">*</span> <span class="p">(</span><span class="n">lam</span> <span class="o">-</span> <span class="mf">3.0</span><span class="p">))</span>
+    <span class="n">poly4</span> <span class="o">=</span> <span class="mf">2.563</span> <span class="o">+</span> <span class="n">lam</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">0.33</span> <span class="o">+</span> <span class="n">lam</span> <span class="o">*</span> <span class="p">(</span><span class="mf">0.0264</span> <span class="o">-</span> <span class="mf">0.000671</span> <span class="o">*</span> <span class="n">lam</span><span class="p">))</span>
+    <span class="n">b4</span> <span class="o">=</span> <span class="n">arrh</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">poly4</span><span class="p">,</span> <span class="mf">1e-3</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">b1</span><span class="p">,</span> <span class="n">b2</span><span class="p">,</span> <span class="n">b3</span><span class="p">,</span> <span class="n">b4</span>
+
+
+<div class="viewcode-block" id="ionomer_diffusivity_huo2019_eq11_smooth">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_diffusivity_huo2019_eq11_smooth">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"huo2019_eq11_smooth"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_diffusivity_huo2019_eq11_smooth</span><span class="p">(</span>
+    <span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">blend_half_width</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2-regularized 4-branch ionomer water diffusivity [m^2/s] (Huo, Jiao &amp; Park 2019 Eq. 11).</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    S. Huo, K. Jiao, J. W. Park, *Applied Energy* 233–234 (2019) 776–788, Eq. (11);</span>
+<span class="sd">    H. Ju, C.-Y. Wang, S. Cleghorn, U. Beuscher, *J. Electrochem. Soc.* 152 (2005) A1645–A1653.</span>
+<span class="sd">    """</span>
+    <span class="n">lam_pos</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="mf">1e-4</span><span class="p">)</span>
+    <span class="n">b1</span><span class="p">,</span> <span class="n">b2</span><span class="p">,</span> <span class="n">b3</span><span class="p">,</span> <span class="n">b4</span> <span class="o">=</span> <span class="n">_huo2019_eq11_branches</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">)</span>
+    <span class="n">m12</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="n">blend_half_width</span><span class="p">,</span> <span class="n">b1</span><span class="p">,</span> <span class="n">b2</span><span class="p">)</span>
+    <span class="n">m123</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">,</span> <span class="n">blend_half_width</span><span class="p">,</span> <span class="n">m12</span><span class="p">,</span> <span class="n">b3</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">blend_half_width</span><span class="p">,</span> <span class="n">m123</span><span class="p">,</span> <span class="n">b4</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ionomer_diffusivity_huo2019_eq11_literal">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_diffusivity_huo2019_eq11_literal">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.diffusivity"</span><span class="p">,</span> <span class="s2">"huo2019_eq11_literal"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_diffusivity_huo2019_eq11_literal</span><span class="p">(</span>
+    <span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Literal discontinuous 4-branch ionomer water diffusivity [m^2/s] (Huo, Jiao &amp; Park 2019 Eq. 11).</span>
+
+<span class="sd">    Retained as a non-default comparison option; flagged by</span>
+<span class="sd">    :func:`pemfrost.diagnostics.lint_model` for its C0 jump at ``lam = 2``.</span>
+<span class="sd">    """</span>
+    <span class="n">lam_pos</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">b1</span><span class="p">,</span> <span class="n">b2</span><span class="p">,</span> <span class="n">b3</span><span class="p">,</span> <span class="n">b4</span> <span class="o">=</span> <span class="n">_huo2019_eq11_branches</span><span class="p">(</span><span class="n">lam_pos</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">where</span><span class="p">(</span>
+        <span class="n">lam_pos</span> <span class="o">&lt;=</span> <span class="mf">2.0</span><span class="p">,</span>
+        <span class="n">b1</span><span class="p">,</span>
+        <span class="n">ops</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">lam_pos</span> <span class="o">&lt;=</span> <span class="mf">3.0</span><span class="p">,</span> <span class="n">b2</span><span class="p">,</span> <span class="n">ops</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">lam_pos</span> <span class="o">&lt;=</span> <span class="mf">4.0</span><span class="p">,</span> <span class="n">b3</span><span class="p">,</span> <span class="n">b4</span><span class="p">)),</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ionomer_lambda_eq_springer">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_lambda_eq_springer">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.lambda_eq"</span><span class="p">,</span> <span class="s2">"springer"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_lambda_eq_springer</span><span class="p">(</span>
+    <span class="n">a_w</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">303.15</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">smooth_width</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.02</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Equilibrium ionomer water content :math:`\\lambda_{\\text{eq}}(a_w)` (Springer et al. 1991).</span>
+
+<span class="sd">    Smoothly blended across :math:`a_w = 1` over ``smooth_width`` and capped</span>
+<span class="sd">    smoothly near :math:`a_w = 3` (\\lambda = 16.8).</span>
+<span class="sd">    """</span>
+    <span class="n">a_clamped</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">a_w</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">)</span>
+    <span class="n">vapor_branch</span> <span class="o">=</span> <span class="mf">0.043</span> <span class="o">+</span> <span class="n">a_clamped</span> <span class="o">*</span> <span class="p">(</span><span class="mf">17.81</span> <span class="o">+</span> <span class="n">a_clamped</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">39.85</span> <span class="o">+</span> <span class="mf">36.0</span> <span class="o">*</span> <span class="n">a_clamped</span><span class="p">))</span>
+    <span class="n">liquid_branch</span> <span class="o">=</span> <span class="mf">14.0</span> <span class="o">+</span> <span class="mf">1.4</span> <span class="o">*</span> <span class="p">(</span><span class="n">a_clamped</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">a_clamped</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="n">smooth_width</span><span class="p">,</span> <span class="n">vapor_branch</span><span class="p">,</span> <span class="n">liquid_branch</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ionomer_lambda_sat_huo">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_lambda_sat_huo">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.lambda_sat"</span><span class="p">,</span> <span class="s2">"huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_lambda_sat_huo</span><span class="p">(</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">lam_min</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">4.837</span><span class="p">,</span>
+    <span class="n">lam_above_zero</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">14.0</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Maximum unfrozen membrane water content :math:`\\lambda_{\\text{sat}}(T)` (Jiao &amp; Li 2009 / Huo 2019).</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\lambda_{\\text{sat}}(T) = \\left(-1.304 + 0.01479 T - 3.594\\times 10^{-5} T^2\\right)^{-1}</span>
+
+<span class="sd">    for :math:`T \\in [223.15, 273.15]` K, smoothly bounded at 4.837 below 223.15 K</span>
+<span class="sd">    and transitioning smoothly to ``lam_above_zero`` above 273.15 K.</span>
+<span class="sd">    """</span>
+    <span class="n">t_clamped</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">,</span> <span class="mf">223.15</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">)</span>
+    <span class="n">denom</span> <span class="o">=</span> <span class="o">-</span><span class="mf">1.304</span> <span class="o">+</span> <span class="mf">0.01479</span> <span class="o">*</span> <span class="n">t_clamped</span> <span class="o">-</span> <span class="mf">3.594e-5</span> <span class="o">*</span> <span class="n">t_clamped</span> <span class="o">*</span> <span class="n">t_clamped</span>
+    <span class="n">subzero</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">ops</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">denom</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="mf">25.0</span><span class="p">)</span>
+    <span class="n">low_blended</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">,</span> <span class="mf">223.15</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">lam_min</span><span class="p">,</span> <span class="n">subzero</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_blend</span><span class="p">(</span><span class="n">temperature_k</span><span class="p">,</span> <span class="mf">273.15</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">low_blended</span><span class="p">,</span> <span class="n">lam_above_zero</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="ionomer_drag_springer">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_drag_springer">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.drag_coeff"</span><span class="p">,</span> <span class="s2">"springer"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_drag_springer</span><span class="p">(</span><span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span> <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">273.15</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Electro-osmotic drag coefficient :math:`n_d = 2.5 \\lambda / 22` (Springer et al. 1991)."""</span>
+    <span class="k">return</span> <span class="p">(</span><span class="mf">2.5</span> <span class="o">/</span> <span class="mf">22.0</span><span class="p">)</span> <span class="o">*</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="n">lam</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">)</span></div>
+
+
+
+<span class="c1"># ---------------------------------------------------------------------------</span>
+<span class="c1"># Ionomer proton conductivity [S/m]</span>
+<span class="c1"># ---------------------------------------------------------------------------</span>
+
+
+<div class="viewcode-block" id="ionomer_proton_conductivity_springer">
+<a class="viewcode-back" href="../../../modules/physics.html#pemfrost.physics.transport.ionomer_proton_conductivity_springer">[docs]</a>
+<span class="nd">@register_correlation</span><span class="p">(</span><span class="s2">"ionomer.proton_conductivity"</span><span class="p">,</span> <span class="s2">"springer"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">ionomer_proton_conductivity_springer</span><span class="p">(</span>
+    <span class="n">lam</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">temperature_k</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">s_i</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">ice_exponent</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span>
+    <span class="n">min_prefactor</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-3</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Ionomer proton conductivity :math:`\\kappa_m(\\lambda, T, s_i)` [S/m] (Springer et al. 1991).</span>
+
+<span class="sd">    Equation</span>
+<span class="sd">    --------</span>
+<span class="sd">    .. math::</span>
+<span class="sd">        \\kappa_m = (0.5139\\lambda - 0.326) \\exp\\left(1268\\left(\\frac{1}{303} - \\frac{1}{T}\\right)\\right) (1 - s_i)^{\\beta_i}</span>
+
+<span class="sd">    Uses ``smooth_pos`` on the linear prefactor so proton conductivity stays</span>
+<span class="sd">    strictly positive even at low hydration without hard clipping.</span>
+<span class="sd">    """</span>
+    <span class="n">prefactor</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">0.5139</span> <span class="o">*</span> <span class="n">lam</span> <span class="o">-</span> <span class="mf">0.326</span><span class="p">,</span> <span class="n">min_prefactor</span><span class="p">)</span>
+    <span class="n">temp_factor</span> <span class="o">=</span> <span class="n">ops</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">1268.0</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="mf">303.0</span> <span class="o">-</span> <span class="mf">1.0</span> <span class="o">/</span> <span class="n">temperature_k</span><span class="p">))</span>
+    <span class="n">ice_factor</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="mf">1.0</span> <span class="k">if</span> <span class="n">ice_exponent</span> <span class="o">==</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="n">ops</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">ops</span><span class="o">.</span><span class="n">smooth_pos</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">s_i</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">),</span> <span class="n">ice_exponent</span><span class="p">)</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">prefactor</span> <span class="o">*</span> <span class="n">temp_factor</span> <span class="o">*</span> <span class="n">ice_factor</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

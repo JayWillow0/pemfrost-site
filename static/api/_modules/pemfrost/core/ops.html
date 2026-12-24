@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.core.ops &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/core/ops';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/core/ops.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.core.ops</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.core.ops</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Unified math operator layer dispatching cleanly to NumPy or CasADi.</span>
+
+<span class="sd">All constitutive laws in :mod:`pemfrost.physics` use functions from this module</span>
+<span class="sd">so a single implementation serves both symbolic automatic differentiation in</span>
+<span class="sd">:mod:`pemfrost.macro` (CasADi ``SX``/``MX``/``DM``) and array execution in</span>
+<span class="sd">:mod:`pemfrost.micro` or diagnostics (NumPy / Python floats).</span>
+
+<span class="sd">CasADi is never imported eagerly: dispatch checks ``sys.modules.get("casadi")``</span>
+<span class="sd">so NumPy-only users can import and use ``pemfrost`` without CasADi installed.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="n">ScalarOrExpr</span> <span class="o">=</span> <span class="n">Any</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_get_casadi_if_loaded</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return the loaded ``casadi`` module if already imported, else ``None``."""</span>
+    <span class="k">return</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"casadi"</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="is_casadi">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.is_casadi">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">is_casadi</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Return ``True`` if any argument is a CasADi symbolic/matrix expression."""</span>
+    <span class="n">ca</span> <span class="o">=</span> <span class="n">_get_casadi_if_loaded</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">ca</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="n">casadi_types</span> <span class="o">=</span> <span class="p">(</span><span class="n">ca</span><span class="o">.</span><span class="n">SX</span><span class="p">,</span> <span class="n">ca</span><span class="o">.</span><span class="n">MX</span><span class="p">,</span> <span class="n">ca</span><span class="o">.</span><span class="n">DM</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">any</span><span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">casadi_types</span><span class="p">)</span> <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">args</span><span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_ca</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+    <span class="n">ca</span> <span class="o">=</span> <span class="n">_get_casadi_if_loaded</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">ca</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">"Internal dispatch error: casadi module not loaded."</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">ca</span>
+
+
+<div class="viewcode-block" id="exp">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.exp">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">exp</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Exponential function :math:`e^x`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="log">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.log">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">log</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Natural logarithm :math:`\\ln(x)`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="log10">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.log10">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">log10</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Base-10 logarithm :math:`\\log_{10}(x)`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="sqrt">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.sqrt">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Square root :math:`\\sqrt{x}`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="sinh">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.sinh">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">sinh</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Hyperbolic sine."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">sinh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sinh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="cosh">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.cosh">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cosh</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Hyperbolic cosine."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">cosh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">cosh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="tanh">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.tanh">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">tanh</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Hyperbolic tangent."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">tanh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">tanh</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="cos">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.cos">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cos</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Cosine (argument in radians)."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="sin">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.sin">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">sin</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Sine (argument in radians)."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="abs">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.abs">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">abs</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>  <span class="c1"># noqa: A001</span>
+<span class="w">    </span><span class="sd">"""Absolute value :math:`|x|`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">fabs</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">x</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="maximum">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.maximum">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">maximum</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Elementwise maximum of ``a`` and ``b``."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">fmax</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="minimum">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.minimum">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">minimum</span><span class="p">(</span><span class="n">a</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Elementwise minimum of ``a`` and ``b``."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">fmin</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">minimum</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="clip">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.clip">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">clip</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">low</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">high</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Elementwise clamp of ``x`` to ``[low, high]``."""</span>
+    <span class="k">return</span> <span class="n">minimum</span><span class="p">(</span><span class="n">maximum</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">low</span><span class="p">),</span> <span class="n">high</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="where">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.where">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">where</span><span class="p">(</span><span class="n">cond</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">x_true</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">x_false</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Elementwise conditional selection without Python branching."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">cond</span><span class="p">,</span> <span class="n">x_true</span><span class="p">,</span> <span class="n">x_false</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">if_else</span><span class="p">(</span><span class="n">cond</span><span class="p">,</span> <span class="n">x_true</span><span class="p">,</span> <span class="n">x_false</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">cond</span><span class="p">,</span> <span class="n">x_true</span><span class="p">,</span> <span class="n">x_false</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="power">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.power">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">power</span><span class="p">(</span><span class="n">base</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">exponent</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Elementwise power :math:`\\text{base}^{\\text{exponent}}`."""</span>
+    <span class="k">if</span> <span class="n">is_casadi</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="n">exponent</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">_ca</span><span class="p">()</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="n">exponent</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">power</span><span class="p">(</span><span class="n">base</span><span class="p">,</span> <span class="n">exponent</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="smooth_pos">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.smooth_pos">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_pos</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">eps</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-12</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C-infinity positive-part approximation.</span>
+
+<span class="sd">    .. math::</span>
+<span class="sd">        \\mathrm{smooth\\_pos}(x, \\varepsilon) = \\frac{1}{2}\\left(x + \\sqrt{x^2 + \\varepsilon^2}\\right)</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    x : float, ndarray, or CasADi expression</span>
+<span class="sd">        Input value.</span>
+<span class="sd">    eps : float, optional</span>
+<span class="sd">        Regularization scale (must be ``&gt;= 0``). Defaults to ``1e-12``.</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">x</span> <span class="o">+</span> <span class="n">sqrt</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">eps</span> <span class="o">*</span> <span class="n">eps</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="smooth_step">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.smooth_step">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_step</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">float</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2 quintic smootherstep transitioning from 0 to 1 over ``[0, width]``.</span>
+
+<span class="sd">    .. math::</span>
+<span class="sd">        S(u) = 6u^5 - 15u^4 + 10u^3, \\quad u = \\mathrm{clip}(x / w, 0, 1)</span>
+
+<span class="sd">    Satisfies :math:`S(0)=0, S(1)=1, S'(0)=S'(1)=S''(0)=S''(1)=0`.</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="n">width</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"smooth_step width must be positive, got </span><span class="si">{</span><span class="n">width</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+    <span class="n">u</span> <span class="o">=</span> <span class="n">clip</span><span class="p">(</span><span class="n">x</span> <span class="o">/</span> <span class="n">width</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">u</span> <span class="o">*</span> <span class="n">u</span> <span class="o">*</span> <span class="n">u</span> <span class="o">*</span> <span class="p">(</span><span class="mf">10.0</span> <span class="o">+</span> <span class="n">u</span> <span class="o">*</span> <span class="p">(</span><span class="o">-</span><span class="mf">15.0</span> <span class="o">+</span> <span class="mf">6.0</span> <span class="o">*</span> <span class="n">u</span><span class="p">))</span></div>
+
+
+
+<div class="viewcode-block" id="smooth_relu">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.smooth_relu">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_relu</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">width</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-6</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2 zero-exact smooth positive ramp: ``0`` for ``x &lt;= 0``, ``x`` for ``x &gt;= width``.</span>
+
+<span class="sd">    .. math::</span>
+<span class="sd">        \\mathrm{smooth\\_relu}(x, w) = x \\, S(\\mathrm{clip}(x / w, 0, 1))</span>
+
+<span class="sd">    where :math:`S` is the C2 quintic smootherstep. Because :math:`S(0) = S'(0) = 0`</span>
+<span class="sd">    and :math:`S(1) = 1, S'(1) = S''(1) = 0`, the ramp vanishes identically for</span>
+<span class="sd">    :math:`x \\le 0`, equals :math:`x` identically for :math:`x \\ge w`, is strictly</span>
+<span class="sd">    non-negative and monotone increasing, and is C2 continuous everywhere (avoiding</span>
+<span class="sd">    the derivative kink of ``maximum(x, 0)`` in stiff DAE Jacobians).</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    x : float, ndarray, or CasADi expression</span>
+<span class="sd">        Input driving force.</span>
+<span class="sd">    width : float, optional</span>
+<span class="sd">        Positive transition width over ``[0, width]`` (default ``1e-6``).</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="n">width</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"smooth_relu width must be positive, got </span><span class="si">{</span><span class="n">width</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">x</span> <span class="o">*</span> <span class="n">smooth_step</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">width</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="smooth_blend">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.smooth_blend">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_blend</span><span class="p">(</span>
+    <span class="n">x</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">x0</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">half_width</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">left</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">right</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""C2 local transition from ``left`` to ``right`` across ``[x0 - half_width, x0 + half_width]``."""</span>
+    <span class="k">if</span> <span class="n">half_width</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"smooth_blend half_width must be positive, got </span><span class="si">{</span><span class="n">half_width</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+    <span class="n">w</span> <span class="o">=</span> <span class="n">smooth_step</span><span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="p">(</span><span class="n">x0</span> <span class="o">-</span> <span class="n">half_width</span><span class="p">),</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">half_width</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">left</span> <span class="o">+</span> <span class="n">w</span> <span class="o">*</span> <span class="p">(</span><span class="n">right</span> <span class="o">-</span> <span class="n">left</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="smooth_donor">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.smooth_donor">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">smooth_donor</span><span class="p">(</span>
+    <span class="n">rate</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">donor_fwd</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">donor_rev</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span>
+    <span class="n">ref</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
+    <span class="n">rel_eps</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1e-8</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Bounded C2 donor-limiting factor for bidirectional phase-change rates.</span>
+
+<span class="sd">    Prevents negative inventories without post-step clipping:</span>
+<span class="sd">    - When ``donor_fwd &lt;= 0``, any positive (forward) rate is throttled to</span>
+<span class="sd">      exactly zero while reverse transfer into ``donor_fwd`` remains active.</span>
+<span class="sd">    - When ``donor_rev &lt;= 0``, any negative (reverse) rate is throttled to</span>
+<span class="sd">      exactly zero while forward transfer into ``donor_rev`` remains active.</span>
+<span class="sd">    - When both donors exceed ``ref * rel_eps``, returns ``rate`` identically</span>
+<span class="sd">      with unit Jacobian even across ``rate == 0``.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rate : float, ndarray, or CasADi expression</span>
+<span class="sd">        Unconstrained signed transfer rate [mol/(m^3*s)], positive from</span>
+<span class="sd">        ``donor_fwd`` to ``donor_rev``.</span>
+<span class="sd">    donor_fwd : float, ndarray, or CasADi expression</span>
+<span class="sd">        Forward donor inventory [mol/m^3].</span>
+<span class="sd">    donor_rev : float, ndarray, or CasADi expression</span>
+<span class="sd">        Reverse donor inventory [mol/m^3].</span>
+<span class="sd">    ref : float</span>
+<span class="sd">        Reference inventory scale [mol/m^3] (must be positive).</span>
+<span class="sd">    rel_eps : float, optional</span>
+<span class="sd">        Relative smoothing band width. Defaults to ``1e-8``.</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="n">ref</span> <span class="o">&lt;=</span> <span class="mf">0.0</span> <span class="ow">or</span> <span class="n">rel_eps</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ref and rel_eps must be positive, got ref=</span><span class="si">{</span><span class="n">ref</span><span class="si">}</span><span class="s2">, rel_eps=</span><span class="si">{</span><span class="n">rel_eps</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+    <span class="n">width</span> <span class="o">=</span> <span class="n">ref</span> <span class="o">*</span> <span class="n">rel_eps</span>
+    <span class="n">a_fwd</span> <span class="o">=</span> <span class="n">smooth_step</span><span class="p">(</span><span class="n">donor_fwd</span><span class="p">,</span> <span class="n">width</span><span class="p">)</span>
+    <span class="n">a_rev</span> <span class="o">=</span> <span class="n">smooth_step</span><span class="p">(</span><span class="n">donor_rev</span><span class="p">,</span> <span class="n">width</span><span class="p">)</span>
+    <span class="n">a_min</span> <span class="o">=</span> <span class="n">minimum</span><span class="p">(</span><span class="n">a_fwd</span><span class="p">,</span> <span class="n">a_rev</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">a_min</span> <span class="o">*</span> <span class="n">rate</span> <span class="o">+</span> <span class="p">(</span><span class="n">a_fwd</span> <span class="o">-</span> <span class="n">a_min</span><span class="p">)</span> <span class="o">*</span> <span class="n">maximum</span><span class="p">(</span><span class="n">rate</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span> <span class="o">-</span> <span class="p">(</span><span class="n">a_rev</span> <span class="o">-</span> <span class="n">a_min</span><span class="p">)</span> <span class="o">*</span> <span class="n">maximum</span><span class="p">(</span><span class="o">-</span><span class="n">rate</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="hermite_availability">
+<a class="viewcode-back" href="../../../modules/core.html#pemfrost.core.ops.hermite_availability">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">hermite_availability</span><span class="p">(</span><span class="n">sat</span><span class="p">:</span> <span class="n">ScalarOrExpr</span><span class="p">,</span> <span class="n">onset</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.95</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScalarOrExpr</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Bounded C1 Hermite pore-availability ramp vanishing with zero slope at ``sat = 1``.</span>
+
+<span class="sd">    Returns ``1`` for ``sat &lt;= onset``, smoothly decreases via the cubic Hermite</span>
+<span class="sd">    polynomial :math:`1 - (3u^2 - 2u^3)` over ``[onset, 1]``, and equals ``0``</span>
+<span class="sd">    for ``sat &gt;= 1``.</span>
+<span class="sd">    """</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mf">0.0</span> <span class="o">&lt;=</span> <span class="n">onset</span> <span class="o">&lt;</span> <span class="mf">1.0</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"onset must be in [0, 1), got </span><span class="si">{</span><span class="n">onset</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+    <span class="n">u</span> <span class="o">=</span> <span class="n">clip</span><span class="p">((</span><span class="n">sat</span> <span class="o">-</span> <span class="n">onset</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">onset</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">u</span> <span class="o">*</span> <span class="n">u</span> <span class="o">*</span> <span class="p">(</span><span class="mf">3.0</span> <span class="o">-</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">u</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.viz.macro_plots &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/viz/macro_plots';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/viz/macro_plots.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.viz.macro_plots</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.viz.macro_plots</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Nature-style publication figures for 1D macroscale PEMFC cold-start validation.</span>
+
+<span class="sd">Compares macroscale parameter and closure variants against digitized</span>
+<span class="sd">Tajiri et al. (2007) Fig. 9 experimental trajectories and Huo, Jiao &amp; Park (2019)</span>
+<span class="sd">Figs. 4a and 5a model trajectories (-20 degC, 0.1 A cm^-2, lambda_0 = 3.4 and 2.9).</span>
+
+<span class="sd">Visual conventions follow Nature-family publication standards:</span>
+<span class="sd">- Sans-serif typography (Arial / Helvetica / DejaVu Sans), editable SVG/PDF text</span>
+<span class="sd">  (``svg.fonttype = 'none'``, ``pdf.fonttype = 42``), physical double-column width</span>
+<span class="sd">  (183 mm = 7.20 in), rendered glyph floor &gt;= 5 pt, lowercase bold panel labels</span>
+<span class="sd">  (``a``, ``b``, ``c``, ``d``), frameless shared legend, and open top/right spines.</span>
+<span class="sd">- Colorblind-safe, grayscale-readable palette combining distinct hues and linestyles.</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">csv</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span><span class="p">,</span> <span class="n">field</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.benchmarks.huo2019_tajiri2007</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">HUO2019_FIG4A_LAM34_MODEL</span><span class="p">,</span>
+    <span class="n">HUO2019_FIG5A_LAM29_MODEL</span><span class="p">,</span>
+    <span class="n">TAJIRI2007_FIG9_LAM29_EXP</span><span class="p">,</span>
+    <span class="n">TAJIRI2007_FIG9_LAM34_EXP</span><span class="p">,</span>
+    <span class="n">DigitizedReferenceCurve</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.manifest</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimulationResult</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.protocols</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConstantCurrent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.macro.solver</span><span class="w"> </span><span class="kn">import</span> <span class="n">SolverOptions</span><span class="p">,</span> <span class="n">solve_macro</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.viz.micro_pyvista</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">NATURE_DOUBLE_COL_IN</span><span class="p">,</span>
+    <span class="n">NATURE_PALETTE</span><span class="p">,</span>
+    <span class="n">_import_matplotlib</span><span class="p">,</span>
+    <span class="n">apply_nature_style</span><span class="p">,</span>
+<span class="p">)</span>
+
+
+<div class="viewcode-block" id="MacroComparisonCase">
+<a class="viewcode-back" href="../../../modules/viz.html#pemfrost.viz.MacroComparisonCase">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">MacroComparisonCase</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One macroscale preset + closure override variant for benchmark comparison."""</span>
+
+    <span class="n">case_id</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">label</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">preset_name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+    <span class="n">color</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"#0F4D92"</span>
+    <span class="n">linestyle</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"-"</span>
+    <span class="n">linewidth</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.4</span>
+    <span class="n">zorder</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">4</span></div>
+
+
+
+<div class="viewcode-block" id="default_huo_tajiri_cases">
+<a class="viewcode-back" href="../../../modules/viz.html#pemfrost.viz.default_huo_tajiri_cases">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">default_huo_tajiri_cases</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">MacroComparisonCase</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Return the five orthogonal macroscale parameter/closure variants for Fig. 4 &amp; 5."""</span>
+    <span class="k">return</span> <span class="p">(</span>
+        <span class="n">MacroComparisonCase</span><span class="p">(</span>
+            <span class="n">case_id</span><span class="o">=</span><span class="s2">"calibrated_dead_end"</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Calibrated (-20 °C, dead-end BC)"</span><span class="p">,</span>
+            <span class="n">preset_name</span><span class="o">=</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="p">{},</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"blue_main"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"-"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.7</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">MacroComparisonCase</span><span class="p">(</span>
+            <span class="n">case_id</span><span class="o">=</span><span class="s2">"calibrated_percolation_ecsa"</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Calibrated + percolation ECSA cutoff"</span><span class="p">,</span>
+            <span class="n">preset_name</span><span class="o">=</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="p">{</span><span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"percolation_cutoff"</span><span class="p">},</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"teal_open"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"-"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">MacroComparisonCase</span><span class="p">(</span>
+            <span class="n">case_id</span><span class="o">=</span><span class="s2">"huo2019_direct"</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Huo 2019 direct (uncalibrated ORR)"</span><span class="p">,</span>
+            <span class="n">preset_name</span><span class="o">=</span><span class="s2">"huo2019"</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="p">{},</span>
+            <span class="n">color</span><span class="o">=</span><span class="s2">"#7C6CCF"</span><span class="p">,</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.25</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">MacroComparisonCase</span><span class="p">(</span>
+            <span class="n">case_id</span><span class="o">=</span><span class="s2">"calibrated_robin_bc"</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Calibrated + Robin vapor BC"</span><span class="p">,</span>
+            <span class="n">preset_name</span><span class="o">=</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="p">{</span><span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="s2">"robin_mass_transfer"</span><span class="p">},</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"amber"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"-."</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.25</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">MacroComparisonCase</span><span class="p">(</span>
+            <span class="n">case_id</span><span class="o">=</span><span class="s2">"calibrated_dirichlet_rh0"</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Calibrated + Dirichlet RH = 0%"</span><span class="p">,</span>
+            <span class="n">preset_name</span><span class="o">=</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+            <span class="n">overrides</span><span class="o">=</span><span class="p">{</span><span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="s2">"dirichlet_reservoir"</span><span class="p">},</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"vermilion"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.4</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">)</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_compute_voltage_metrics</span><span class="p">(</span>
+    <span class="n">sim</span><span class="p">:</span> <span class="n">SimulationResult</span><span class="p">,</span>
+    <span class="n">ref</span><span class="p">:</span> <span class="n">DigitizedReferenceCurve</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Return (mean_bias_v, rmse_v, n_overlap) against a digitized reference curve."""</span>
+    <span class="n">t_sim</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">times_s</span>
+    <span class="n">v_sim</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]</span>
+    <span class="n">t_ref</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">v_ref</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">diff</span><span class="p">(</span><span class="n">t_sim</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Simulation time grid must be strictly increasing for interpolation."</span><span class="p">)</span>
+    <span class="n">valid</span> <span class="o">=</span> <span class="p">(</span><span class="n">t_ref</span> <span class="o">&gt;=</span> <span class="n">t_sim</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">t_ref</span> <span class="o">&lt;=</span> <span class="n">t_sim</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">valid</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">),</span> <span class="mi">0</span>
+    <span class="n">v_interp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">interp</span><span class="p">(</span><span class="n">t_ref</span><span class="p">[</span><span class="n">valid</span><span class="p">],</span> <span class="n">t_sim</span><span class="p">,</span> <span class="n">v_sim</span><span class="p">)</span>
+    <span class="n">diff</span> <span class="o">=</span> <span class="n">v_interp</span> <span class="o">-</span> <span class="n">v_ref</span><span class="p">[</span><span class="n">valid</span><span class="p">]</span>
+    <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">diff</span><span class="p">)),</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">diff</span><span class="o">**</span><span class="mi">2</span><span class="p">))),</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">valid</span><span class="p">))</span>
+
+
+<div class="viewcode-block" id="run_macro_huo_tajiri_cases">
+<a class="viewcode-back" href="../../../modules/viz.html#pemfrost.viz.run_macro_huo_tajiri_cases">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">run_macro_huo_tajiri_cases</span><span class="p">(</span>
+    <span class="n">cases</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">MacroComparisonCase</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">t_end_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">120.0</span><span class="p">,</span>
+    <span class="n">solver_options</span><span class="p">:</span> <span class="n">SolverOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">SimulationResult</span><span class="p">]],</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]]:</span>
+<span class="w">    </span><span class="sd">"""Execute all macroscale comparison cases for lambda_0 = 3.4 (Fig. 4) and 2.9 (Fig. 5)."""</span>
+    <span class="n">active_cases</span> <span class="o">=</span> <span class="n">cases</span> <span class="k">if</span> <span class="n">cases</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">default_huo_tajiri_cases</span><span class="p">()</span>
+    <span class="n">opts</span> <span class="o">=</span> <span class="n">solver_options</span> <span class="k">if</span> <span class="n">solver_options</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">SolverOptions</span><span class="p">(</span><span class="n">dt_max_s</span><span class="o">=</span><span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">protocol</span> <span class="o">=</span> <span class="n">ConstantCurrent</span><span class="p">(</span><span class="mf">1000.0</span><span class="p">)</span>
+
+    <span class="n">ref_map</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">DigitizedReferenceCurve</span><span class="p">,</span> <span class="n">DigitizedReferenceCurve</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="mf">3.4</span><span class="p">:</span> <span class="p">(</span><span class="n">TAJIRI2007_FIG9_LAM34_EXP</span><span class="p">,</span> <span class="n">HUO2019_FIG4A_LAM34_MODEL</span><span class="p">),</span>
+        <span class="mf">2.9</span><span class="p">:</span> <span class="p">(</span><span class="n">TAJIRI2007_FIG9_LAM29_EXP</span><span class="p">,</span> <span class="n">HUO2019_FIG5A_LAM29_MODEL</span><span class="p">),</span>
+    <span class="p">}</span>
+
+    <span class="n">runs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">SimulationResult</span><span class="p">]]</span> <span class="o">=</span> <span class="p">{</span><span class="mf">3.4</span><span class="p">:</span> <span class="p">{},</span> <span class="mf">2.9</span><span class="p">:</span> <span class="p">{}}</span>
+    <span class="n">metrics_rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">for</span> <span class="n">lam0</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">3.4</span><span class="p">,</span> <span class="mf">2.9</span><span class="p">):</span>
+        <span class="n">exp_ref</span><span class="p">,</span> <span class="n">huo_ref</span> <span class="o">=</span> <span class="n">ref_map</span><span class="p">[</span><span class="n">lam0</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">case</span> <span class="ow">in</span> <span class="n">active_cases</span><span class="p">:</span>
+            <span class="n">merged</span> <span class="o">=</span> <span class="p">{</span>
+                <span class="s2">"macro.t_init"</span><span class="p">:</span> <span class="mf">253.15</span><span class="p">,</span>
+                <span class="s2">"macro.t_ambient"</span><span class="p">:</span> <span class="mf">253.15</span><span class="p">,</span>
+                <span class="s2">"macro.lambda_init"</span><span class="p">:</span> <span class="n">lam0</span><span class="p">,</span>
+                <span class="o">**</span><span class="n">case</span><span class="o">.</span><span class="n">overrides</span><span class="p">,</span>
+            <span class="p">}</span>
+            <span class="n">sim</span> <span class="o">=</span> <span class="n">solve_macro</span><span class="p">(</span>
+                <span class="k">case</span><span class="o">.</span><span class="n">preset_name</span><span class="p">,</span>
+                <span class="n">t_end_s</span><span class="o">=</span><span class="n">t_end_s</span><span class="p">,</span>
+                <span class="n">overrides</span><span class="o">=</span><span class="n">merged</span><span class="p">,</span>
+                <span class="n">protocol</span><span class="o">=</span><span class="n">protocol</span><span class="p">,</span>
+                <span class="n">solver_options</span><span class="o">=</span><span class="n">opts</span><span class="p">,</span>
+            <span class="p">)</span>
+            <span class="n">runs</span><span class="p">[</span><span class="n">lam0</span><span class="p">][</span><span class="n">case</span><span class="o">.</span><span class="n">case_id</span><span class="p">]</span> <span class="o">=</span> <span class="n">sim</span>
+            <span class="n">bias_huo</span><span class="p">,</span> <span class="n">rmse_huo</span><span class="p">,</span> <span class="n">n_huo</span> <span class="o">=</span> <span class="n">_compute_voltage_metrics</span><span class="p">(</span><span class="n">sim</span><span class="p">,</span> <span class="n">huo_ref</span><span class="p">)</span>
+            <span class="n">bias_exp</span><span class="p">,</span> <span class="n">rmse_exp</span><span class="p">,</span> <span class="n">n_exp</span> <span class="o">=</span> <span class="n">_compute_voltage_metrics</span><span class="p">(</span><span class="n">sim</span><span class="p">,</span> <span class="n">exp_ref</span><span class="p">)</span>
+            <span class="n">metrics_rows</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+                <span class="p">{</span>
+                    <span class="s2">"lambda_init"</span><span class="p">:</span> <span class="n">lam0</span><span class="p">,</span>
+                    <span class="s2">"case_id"</span><span class="p">:</span> <span class="n">case</span><span class="o">.</span><span class="n">case_id</span><span class="p">,</span>
+                    <span class="s2">"label"</span><span class="p">:</span> <span class="n">case</span><span class="o">.</span><span class="n">label</span><span class="p">,</span>
+                    <span class="s2">"preset"</span><span class="p">:</span> <span class="n">case</span><span class="o">.</span><span class="n">preset_name</span><span class="p">,</span>
+                    <span class="s2">"status"</span><span class="p">:</span> <span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">status</span><span class="p">,</span>
+                    <span class="s2">"stop_time_s"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">time_s</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span>
+                    <span class="s2">"v_init_v"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">][</span><span class="mi">0</span><span class="p">]),</span> <span class="mi">4</span><span class="p">),</span>
+                    <span class="s2">"v_peak_v"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">])),</span> <span class="mi">4</span><span class="p">),</span>
+                    <span class="s2">"v_end_v"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">][</span><span class="o">-</span><span class="mi">1</span><span class="p">]),</span> <span class="mi">4</span><span class="p">),</span>
+                    <span class="s2">"max_ccl_ice_end"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"max_ccl_ice"</span><span class="p">][</span><span class="o">-</span><span class="mi">1</span><span class="p">]),</span> <span class="mi">4</span><span class="p">),</span>
+                    <span class="s2">"bias_vs_huo_mv"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">bias_huo</span> <span class="o">*</span> <span class="mf">1e3</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+                    <span class="s2">"rmse_vs_huo_mv"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">rmse_huo</span> <span class="o">*</span> <span class="mf">1e3</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+                    <span class="s2">"n_overlap_huo"</span><span class="p">:</span> <span class="n">n_huo</span><span class="p">,</span>
+                    <span class="s2">"bias_vs_tajiri_mv"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">bias_exp</span> <span class="o">*</span> <span class="mf">1e3</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+                    <span class="s2">"rmse_vs_tajiri_mv"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="n">rmse_exp</span> <span class="o">*</span> <span class="mf">1e3</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+                    <span class="s2">"n_overlap_tajiri"</span><span class="p">:</span> <span class="n">n_exp</span><span class="p">,</span>
+                    <span class="s2">"water_rel_residual"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">water_rel_residual</span><span class="p">),</span>
+                    <span class="s2">"energy_rel_residual"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">energy_rel_residual</span><span class="p">),</span>
+                <span class="p">}</span>
+            <span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">runs</span><span class="p">,</span> <span class="n">metrics_rows</span></div>
+
+
+
+<div class="viewcode-block" id="plot_macro_huo_tajiri_comparison">
+<a class="viewcode-back" href="../../../modules/viz.html#pemfrost.viz.plot_macro_huo_tajiri_comparison">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">plot_macro_huo_tajiri_comparison</span><span class="p">(</span>
+    <span class="n">out_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">cases</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">MacroComparisonCase</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">runs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">SimulationResult</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">metrics_rows</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">t_end_s</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">120.0</span><span class="p">,</span>
+    <span class="n">solver_options</span><span class="p">:</span> <span class="n">SolverOptions</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">save_csv</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+    <span class="n">save_pdf</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">save_svg</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">dpi</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">300</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Render Nature double-column 2x2 comparison figure for Huo Figs. 4 &amp; 5 / Tajiri Fig. 9.</span>
+
+<span class="sd">    Layout (183 mm wide):</span>
+<span class="sd">    - Column 1 (``a``, ``c``): ``lambda_0 = 3.4`` (Tajiri 30 s dry purge / Huo Fig. 4a).</span>
+<span class="sd">    - Column 2 (``b``, ``d``): ``lambda_0 = 2.9`` (Tajiri 60 s dry purge / Huo Fig. 5a).</span>
+<span class="sd">    - Top row (``a``, ``b``): Cell voltage vs. time against digitized Tajiri (2007)</span>
+<span class="sd">      experimental checkpoints and Huo (2019) model curves.</span>
+<span class="sd">    - Bottom row (``c``, ``d``): Maximum cathode catalyst-layer ice saturation vs. time,</span>
+<span class="sd">      linking pore blockage and boundary-condition vapor retention to shutdown timing.</span>
+<span class="sd">    """</span>
+    <span class="n">plt</span> <span class="o">=</span> <span class="n">_import_matplotlib</span><span class="p">()</span>
+    <span class="n">apply_nature_style</span><span class="p">(</span><span class="n">font_size</span><span class="o">=</span><span class="mf">7.0</span><span class="p">,</span> <span class="n">axes_linewidth</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+
+    <span class="n">active_cases</span> <span class="o">=</span> <span class="n">cases</span> <span class="k">if</span> <span class="n">cases</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">default_huo_tajiri_cases</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">runs</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">runs</span><span class="p">,</span> <span class="n">metrics_rows</span> <span class="o">=</span> <span class="n">run_macro_huo_tajiri_cases</span><span class="p">(</span>
+            <span class="n">active_cases</span><span class="p">,</span> <span class="n">t_end_s</span><span class="o">=</span><span class="n">t_end_s</span><span class="p">,</span> <span class="n">solver_options</span><span class="o">=</span><span class="n">solver_options</span>
+        <span class="p">)</span>
+
+    <span class="n">out_png</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">out_path</span><span class="p">)</span>
+    <span class="n">out_png</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">save_csv</span> <span class="ow">and</span> <span class="n">metrics_rows</span><span class="p">:</span>
+        <span class="n">csv_path</span> <span class="o">=</span> <span class="n">out_png</span><span class="o">.</span><span class="n">with_name</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">out_png</span><span class="o">.</span><span class="n">stem</span><span class="si">}</span><span class="s2">_metrics.csv"</span><span class="p">)</span>
+        <span class="k">with</span> <span class="n">csv_path</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"w"</span><span class="p">,</span> <span class="n">newline</span><span class="o">=</span><span class="s2">""</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+            <span class="n">writer</span> <span class="o">=</span> <span class="n">csv</span><span class="o">.</span><span class="n">DictWriter</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">fieldnames</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">metrics_rows</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">keys</span><span class="p">()))</span>
+            <span class="n">writer</span><span class="o">.</span><span class="n">writeheader</span><span class="p">()</span>
+            <span class="n">writer</span><span class="o">.</span><span class="n">writerows</span><span class="p">(</span><span class="n">metrics_rows</span><span class="p">)</span>
+
+    <span class="n">fig_w</span> <span class="o">=</span> <span class="n">NATURE_DOUBLE_COL_IN</span>  <span class="c1"># 183 mm = 7.20 in</span>
+    <span class="n">fig_h</span> <span class="o">=</span> <span class="mf">120.0</span> <span class="o">/</span> <span class="mf">25.4</span>  <span class="c1"># 120 mm = 4.72 in</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span>
+        <span class="mi">2</span><span class="p">,</span>
+        <span class="mi">2</span><span class="p">,</span>
+        <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="n">fig_w</span><span class="p">,</span> <span class="n">fig_h</span><span class="p">),</span>
+        <span class="n">sharex</span><span class="o">=</span><span class="s2">"col"</span><span class="p">,</span>
+        <span class="n">sharey</span><span class="o">=</span><span class="s2">"row"</span><span class="p">,</span>
+        <span class="n">gridspec_kw</span><span class="o">=</span><span class="p">{</span><span class="s2">"height_ratios"</span><span class="p">:</span> <span class="p">[</span><span class="mf">1.18</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">],</span> <span class="s2">"hspace"</span><span class="p">:</span> <span class="mf">0.24</span><span class="p">,</span> <span class="s2">"wspace"</span><span class="p">:</span> <span class="mf">0.14</span><span class="p">},</span>
+    <span class="p">)</span>
+
+    <span class="n">col_specs</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span>
+            <span class="mi">0</span><span class="p">,</span>
+            <span class="mf">3.4</span><span class="p">,</span>
+            <span class="s2">"a"</span><span class="p">,</span>
+            <span class="s2">"c"</span><span class="p">,</span>
+            <span class="sa">r</span><span class="s2">"$\lambda_0 = 3.4$  (30 s purge; Huo Fig. 4a / Tajiri Fig. 9)"</span><span class="p">,</span>
+            <span class="n">TAJIRI2007_FIG9_LAM34_EXP</span><span class="p">,</span>
+            <span class="n">HUO2019_FIG4A_LAM34_MODEL</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="p">(</span>
+            <span class="mi">1</span><span class="p">,</span>
+            <span class="mf">2.9</span><span class="p">,</span>
+            <span class="s2">"b"</span><span class="p">,</span>
+            <span class="s2">"d"</span><span class="p">,</span>
+            <span class="sa">r</span><span class="s2">"$\lambda_0 = 2.9$  (60 s purge; Huo Fig. 5a / Tajiri Fig. 9)"</span><span class="p">,</span>
+            <span class="n">TAJIRI2007_FIG9_LAM29_EXP</span><span class="p">,</span>
+            <span class="n">HUO2019_FIG5A_LAM29_MODEL</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">]</span>
+
+    <span class="n">legend_handles</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">legend_labels</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">for</span> <span class="n">col_idx</span><span class="p">,</span> <span class="n">lam0</span><span class="p">,</span> <span class="n">lbl_v</span><span class="p">,</span> <span class="n">lbl_i</span><span class="p">,</span> <span class="n">col_title</span><span class="p">,</span> <span class="n">exp_ref</span><span class="p">,</span> <span class="n">huo_ref</span> <span class="ow">in</span> <span class="n">col_specs</span><span class="p">:</span>
+        <span class="n">ax_v</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">col_idx</span><span class="p">]</span>
+        <span class="n">ax_i</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">col_idx</span><span class="p">]</span>
+
+        <span class="c1"># 1. Digitized Tajiri et al. (2007) experimental checkpoints with reading uncertainty</span>
+        <span class="n">h_exp</span> <span class="o">=</span> <span class="n">ax_v</span><span class="o">.</span><span class="n">errorbar</span><span class="p">(</span>
+            <span class="n">exp_ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span>
+            <span class="n">exp_ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span>
+            <span class="n">yerr</span><span class="o">=</span><span class="n">exp_ref</span><span class="o">.</span><span class="n">voltage_uncertainty_v</span><span class="p">,</span>
+            <span class="n">fmt</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+            <span class="n">markerfacecolor</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+            <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+            <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span>
+            <span class="n">markersize</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span>
+            <span class="n">elinewidth</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span>
+            <span class="n">capsize</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+            <span class="n">capthick</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Tajiri et al. (2007) exp. (digitized, ±10 mV)"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="c1"># 2. Digitized Huo et al. (2019) reference model curve</span>
+        <span class="p">(</span><span class="n">h_huo</span><span class="p">,)</span> <span class="o">=</span> <span class="n">ax_v</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+            <span class="n">huo_ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span>
+            <span class="n">huo_ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.95</span><span class="p">,</span>
+            <span class="n">marker</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span>
+            <span class="n">markersize</span><span class="o">=</span><span class="mf">3.2</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+            <span class="n">markerfacecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+            <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="s2">"Huo et al. (2019) model (digitized)"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">col_idx</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">legend_handles</span><span class="o">.</span><span class="n">extend</span><span class="p">([</span><span class="n">h_exp</span><span class="p">,</span> <span class="n">h_huo</span><span class="p">])</span>
+            <span class="n">legend_labels</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span>
+                <span class="p">[</span>
+                    <span class="s2">"Tajiri et al. (2007) exp. (digitized, ±10 mV)"</span><span class="p">,</span>
+                    <span class="s2">"Huo et al. (2019) model (digitized)"</span><span class="p">,</span>
+                <span class="p">]</span>
+            <span class="p">)</span>
+
+        <span class="c1"># 3. Macroscale simulation variants</span>
+        <span class="k">for</span> <span class="n">case</span> <span class="ow">in</span> <span class="n">active_cases</span><span class="p">:</span>
+            <span class="n">sim</span> <span class="o">=</span> <span class="n">runs</span><span class="p">[</span><span class="n">lam0</span><span class="p">][</span><span class="n">case</span><span class="o">.</span><span class="n">case_id</span><span class="p">]</span>
+            <span class="n">t_arr</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">times_s</span>
+            <span class="n">v_arr</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]</span>
+            <span class="n">si_arr</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"max_ccl_ice"</span><span class="p">]</span>
+
+            <span class="p">(</span><span class="n">line_v</span><span class="p">,)</span> <span class="o">=</span> <span class="n">ax_v</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+                <span class="n">t_arr</span><span class="p">,</span>
+                <span class="n">v_arr</span><span class="p">,</span>
+                <span class="n">color</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">color</span><span class="p">,</span>
+                <span class="n">linestyle</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">linestyle</span><span class="p">,</span>
+                <span class="n">linewidth</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">linewidth</span><span class="p">,</span>
+                <span class="n">zorder</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">zorder</span><span class="p">,</span>
+                <span class="n">label</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">label</span><span class="p">,</span>
+            <span class="p">)</span>
+            <span class="n">ax_i</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+                <span class="n">t_arr</span><span class="p">,</span>
+                <span class="n">si_arr</span><span class="p">,</span>
+                <span class="n">color</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">color</span><span class="p">,</span>
+                <span class="n">linestyle</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">linestyle</span><span class="p">,</span>
+                <span class="n">linewidth</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">linewidth</span><span class="p">,</span>
+                <span class="n">zorder</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">zorder</span><span class="p">,</span>
+            <span class="p">)</span>
+
+            <span class="c1"># Terminal event marker when shutdown occurs before t_end_s</span>
+            <span class="k">if</span> <span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">status</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"event:"</span><span class="p">):</span>
+                <span class="n">ax_v</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+                    <span class="n">t_arr</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                    <span class="n">v_arr</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                    <span class="n">marker</span><span class="o">=</span><span class="s2">"v"</span> <span class="k">if</span> <span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">event_name</span> <span class="o">==</span> <span class="s2">"voltage_cutoff"</span> <span class="k">else</span> <span class="s2">"X"</span><span class="p">,</span>
+                    <span class="n">markersize</span><span class="o">=</span><span class="mf">3.8</span><span class="p">,</span>
+                    <span class="n">color</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">color</span><span class="p">,</span>
+                    <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+                    <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span>
+                    <span class="n">zorder</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">zorder</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span>
+                <span class="p">)</span>
+                <span class="n">ax_i</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+                    <span class="n">t_arr</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                    <span class="n">si_arr</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                    <span class="n">marker</span><span class="o">=</span><span class="s2">"v"</span> <span class="k">if</span> <span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">event_name</span> <span class="o">==</span> <span class="s2">"voltage_cutoff"</span> <span class="k">else</span> <span class="s2">"X"</span><span class="p">,</span>
+                    <span class="n">markersize</span><span class="o">=</span><span class="mf">3.8</span><span class="p">,</span>
+                    <span class="n">color</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">color</span><span class="p">,</span>
+                    <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+                    <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span>
+                    <span class="n">zorder</span><span class="o">=</span><span class="n">case</span><span class="o">.</span><span class="n">zorder</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span>
+                <span class="p">)</span>
+
+            <span class="k">if</span> <span class="n">col_idx</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">legend_handles</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">line_v</span><span class="p">)</span>
+                <span class="n">legend_labels</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">case</span><span class="o">.</span><span class="n">label</span><span class="p">)</span>
+
+        <span class="c1"># Reference shutdown markers &amp; threshold guides</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span>
+            <span class="mf">0.30</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_mid"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="mf">2.0</span><span class="p">,</span>
+            <span class="mf">0.312</span><span class="p">,</span>
+            <span class="s2">"Voltage cutoff (0.30 V)"</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.8</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span>
+            <span class="mf">0.98</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_mid"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="mf">2.0</span><span class="p">,</span>
+            <span class="mf">0.995</span><span class="p">,</span>
+            <span class="s2">"Pore-blockage threshold (0.98)"</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.8</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Subtle vertical reference line for Tajiri experimental shutdown time</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span>
+            <span class="n">exp_ref</span><span class="o">.</span><span class="n">shutdown_time_s</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_light"</span><span class="p">],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span>
+            <span class="n">zorder</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="n">exp_ref</span><span class="o">.</span><span class="n">shutdown_time_s</span> <span class="o">-</span> <span class="mf">1.5</span><span class="p">,</span>
+            <span class="mf">0.05</span><span class="p">,</span>
+            <span class="sa">f</span><span class="s2">"Exp. shutdown</span><span class="se">\n</span><span class="si">{</span><span class="n">exp_ref</span><span class="o">.</span><span class="n">shutdown_time_s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> s"</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"right"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Annotate Dirichlet RH=0% end state clearly below the dotted line (zero overlap)</span>
+        <span class="n">sim_dir</span> <span class="o">=</span> <span class="n">runs</span><span class="p">[</span><span class="n">lam0</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"calibrated_dirichlet_rh0"</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">sim_dir</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">si_dir_end</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">sim_dir</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"max_ccl_ice"</span><span class="p">][</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
+            <span class="n">ax_i</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+                <span class="mf">117.5</span><span class="p">,</span>
+                <span class="nb">max</span><span class="p">(</span><span class="n">si_dir_end</span> <span class="o">-</span> <span class="mf">0.19</span><span class="p">,</span> <span class="mf">0.42</span><span class="p">),</span>
+                <span class="sa">f</span><span class="s2">"RH = 0% stalls</span><span class="se">\n</span><span class="s2">(max ice = </span><span class="si">{</span><span class="n">si_dir_end</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">)"</span><span class="p">,</span>
+                <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.8</span><span class="p">,</span>
+                <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"vermilion"</span><span class="p">],</span>
+                <span class="n">ha</span><span class="o">=</span><span class="s2">"right"</span><span class="p">,</span>
+                <span class="n">va</span><span class="o">=</span><span class="s2">"top"</span><span class="p">,</span>
+            <span class="p">)</span>
+
+        <span class="c1"># Axes ranges, ticks, titles, and panel labels</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+            <span class="n">col_title</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.5</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="mf">5.0</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">]</span>
+        <span class="p">)</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">t_end_s</span><span class="p">)</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.24</span><span class="p">,</span> <span class="mf">0.77</span><span class="p">)</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">set_yticks</span><span class="p">([</span><span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">])</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">t_end_s</span><span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.08</span><span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">set_yticks</span><span class="p">([</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.50</span><span class="p">,</span> <span class="mf">0.75</span><span class="p">,</span> <span class="mf">1.00</span><span class="p">])</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">set_xticks</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">120</span><span class="p">])</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Time (s)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+
+        <span class="c1"># Lowercase bold Nature panel labels (8.5 pt)</span>
+        <span class="n">ax_v</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="o">-</span><span class="mf">0.11</span> <span class="k">if</span> <span class="n">col_idx</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="o">-</span><span class="mf">0.07</span><span class="p">,</span>
+            <span class="mf">1.04</span><span class="p">,</span>
+            <span class="n">lbl_v</span><span class="p">,</span>
+            <span class="n">transform</span><span class="o">=</span><span class="n">ax_v</span><span class="o">.</span><span class="n">transAxes</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">8.5</span><span class="p">,</span>
+            <span class="n">fontweight</span><span class="o">=</span><span class="s2">"bold"</span><span class="p">,</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">ax_i</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="o">-</span><span class="mf">0.11</span> <span class="k">if</span> <span class="n">col_idx</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="o">-</span><span class="mf">0.07</span><span class="p">,</span>
+            <span class="mf">1.02</span><span class="p">,</span>
+            <span class="n">lbl_i</span><span class="p">,</span>
+            <span class="n">transform</span><span class="o">=</span><span class="n">ax_i</span><span class="o">.</span><span class="n">transAxes</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">8.5</span><span class="p">,</span>
+            <span class="n">fontweight</span><span class="o">=</span><span class="s2">"bold"</span><span class="p">,</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+    <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Cell voltage (V)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Max CCL ice saturation"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+
+    <span class="c1"># Shared frameless legend centered above the two hero voltage panels</span>
+    <span class="n">fig</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">legend_handles</span><span class="p">,</span>
+        <span class="n">legend_labels</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"upper center"</span><span class="p">,</span>
+        <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">0.52</span><span class="p">,</span> <span class="mf">0.995</span><span class="p">),</span>
+        <span class="n">ncol</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">6.2</span><span class="p">,</span>
+        <span class="n">columnspacing</span><span class="o">=</span><span class="mf">1.1</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span>
+        <span class="n">handletextpad</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span>
+        <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.35</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="n">fig</span><span class="o">.</span><span class="n">subplots_adjust</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mf">0.085</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="mf">0.985</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mf">0.815</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mf">0.095</span><span class="p">)</span>
+
+    <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="n">dpi</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">save_pdf</span><span class="p">:</span>
+        <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="o">.</span><span class="n">with_suffix</span><span class="p">(</span><span class="s2">".pdf"</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">save_svg</span><span class="p">:</span>
+        <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="o">.</span><span class="n">with_suffix</span><span class="p">(</span><span class="s2">".svg"</span><span class="p">))</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">out_png</span></div>
+
+
+
+<div class="viewcode-block" id="plot_online_coupling_comparison">
+<a class="viewcode-back" href="../../../modules/viz.html#pemfrost.viz.plot_online_coupling_comparison">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">plot_online_coupling_comparison</span><span class="p">(</span>
+    <span class="n">out_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">,</span>
+    <span class="o">*</span><span class="p">,</span>
+    <span class="n">uncoupled_result</span><span class="p">:</span> <span class="n">SimulationResult</span><span class="p">,</span>
+    <span class="n">offline_bridge_result</span><span class="p">:</span> <span class="n">SimulationResult</span><span class="p">,</span>
+    <span class="n">explicit_coupled</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">picard_coupled</span><span class="p">:</span> <span class="n">Any</span><span class="p">,</span>
+    <span class="n">lambda_init</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">2.9</span><span class="p">,</span>
+    <span class="n">save_pdf</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">save_svg</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
+    <span class="n">dpi</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">300</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Path</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Render Nature double-column 2x2 comparison of uncoupled, offline-bridge, and online coupling.</span>
+
+<span class="sd">    Panels (183 mm wide):</span>
+<span class="sd">    - ``a``: Cell voltage vs. time comparing uncoupled macro, offline one-way bridge,</span>
+<span class="sd">      online event-triggered explicit coupling, and online in-step Picard tight coupling</span>
+<span class="sd">      against digitized Tajiri (2007) Fig. 9 &amp; Huo (2019) model checkpoints.</span>
+<span class="sd">    - ``b``: Spatial ice saturation evolution across coupled cathode CL &amp; MPL slices</span>
+<span class="sd">      during the online Picard run (showing CL/MPL interfacial freezing progression).</span>
+<span class="sd">    - ``c``: Online micro-to-macro normalized effective O2 diffusivity</span>
+<span class="sd">      ``D_eff,k / D_dry,k`` per cathode CL slice.</span>
+<span class="sd">    - ``d``: Online micro-to-macro cathode CL active-site availability ``f_ECSA,k``</span>
+<span class="sd">      per slice with coupling-iteration telemetry.</span>
+<span class="sd">    """</span>
+    <span class="n">plt</span> <span class="o">=</span> <span class="n">_import_matplotlib</span><span class="p">()</span>
+    <span class="n">apply_nature_style</span><span class="p">(</span><span class="n">font_size</span><span class="o">=</span><span class="mf">7.0</span><span class="p">,</span> <span class="n">axes_linewidth</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+
+    <span class="n">out_png</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">out_path</span><span class="p">)</span>
+    <span class="n">out_png</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+    <span class="n">exp_ref</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">TAJIRI2007_FIG9_LAM29_EXP</span> <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">lambda_init</span> <span class="o">-</span> <span class="mf">2.9</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.25</span> <span class="k">else</span> <span class="n">TAJIRI2007_FIG9_LAM34_EXP</span>
+    <span class="p">)</span>
+    <span class="n">huo_ref</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">HUO2019_FIG5A_LAM29_MODEL</span> <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">lambda_init</span> <span class="o">-</span> <span class="mf">2.9</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.25</span> <span class="k">else</span> <span class="n">HUO2019_FIG4A_LAM34_MODEL</span>
+    <span class="p">)</span>
+
+    <span class="n">fig_w</span> <span class="o">=</span> <span class="n">NATURE_DOUBLE_COL_IN</span>  <span class="c1"># 183 mm = 7.20 in</span>
+    <span class="n">fig_h</span> <span class="o">=</span> <span class="mf">126.0</span> <span class="o">/</span> <span class="mf">25.4</span>  <span class="c1"># 126 mm = 4.96 in</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span>
+        <span class="mi">2</span><span class="p">,</span>
+        <span class="mi">2</span><span class="p">,</span>
+        <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="n">fig_w</span><span class="p">,</span> <span class="n">fig_h</span><span class="p">),</span>
+        <span class="n">gridspec_kw</span><span class="o">=</span><span class="p">{</span><span class="s2">"hspace"</span><span class="p">:</span> <span class="mf">0.34</span><span class="p">,</span> <span class="s2">"wspace"</span><span class="p">:</span> <span class="mf">0.24</span><span class="p">},</span>
+    <span class="p">)</span>
+    <span class="n">ax_a</span><span class="p">,</span> <span class="n">ax_b</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">ax_c</span><span class="p">,</span> <span class="n">ax_d</span> <span class="o">=</span> <span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+
+    <span class="c1"># --- Panel a: Voltage comparison across coupling strategies ---</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">errorbar</span><span class="p">(</span>
+        <span class="n">exp_ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span>
+        <span class="n">exp_ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span>
+        <span class="n">yerr</span><span class="o">=</span><span class="n">exp_ref</span><span class="o">.</span><span class="n">voltage_uncertainty_v</span><span class="p">,</span>
+        <span class="n">fmt</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+        <span class="n">markerfacecolor</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+        <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+        <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span>
+        <span class="n">markersize</span><span class="o">=</span><span class="mf">3.6</span><span class="p">,</span>
+        <span class="n">elinewidth</span><span class="o">=</span><span class="mf">0.65</span><span class="p">,</span>
+        <span class="n">capsize</span><span class="o">=</span><span class="mf">1.4</span><span class="p">,</span>
+        <span class="n">capthick</span><span class="o">=</span><span class="mf">0.55</span><span class="p">,</span>
+        <span class="n">zorder</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span>
+        <span class="n">label</span><span class="o">=</span><span class="s2">"Tajiri (2007) exp. (±10 mV)"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+        <span class="n">huo_ref</span><span class="o">.</span><span class="n">times_s</span><span class="p">,</span>
+        <span class="n">huo_ref</span><span class="o">.</span><span class="n">voltages_v</span><span class="p">,</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+        <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.85</span><span class="p">,</span>
+        <span class="n">marker</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span>
+        <span class="n">markersize</span><span class="o">=</span><span class="mf">2.8</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+        <span class="n">markerfacecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+        <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span>
+        <span class="n">zorder</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span>
+        <span class="n">label</span><span class="o">=</span><span class="s2">"Huo (2019) model (digitized)"</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="n">series_a</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="p">(</span>
+            <span class="n">uncoupled_result</span><span class="p">,</span>
+            <span class="s2">"Uncoupled macro (Bruggeman)"</span><span class="p">,</span>
+            <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_mid"</span><span class="p">],</span>
+            <span class="s2">":"</span><span class="p">,</span>
+            <span class="mf">1.3</span><span class="p">,</span>
+            <span class="mi">3</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="p">(</span>
+            <span class="n">offline_bridge_result</span><span class="p">,</span>
+            <span class="s2">"Offline 1-way bridge (PCHIP)"</span><span class="p">,</span>
+            <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"amber"</span><span class="p">],</span>
+            <span class="s2">"-."</span><span class="p">,</span>
+            <span class="mf">1.3</span><span class="p">,</span>
+            <span class="mi">4</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="p">(</span>
+            <span class="n">explicit_coupled</span><span class="o">.</span><span class="n">macro_result</span><span class="p">,</span>
+            <span class="sa">f</span><span class="s2">"Online explicit (</span><span class="si">{</span><span class="n">explicit_coupled</span><span class="o">.</span><span class="n">n_micro_updates</span><span class="si">}</span><span class="s2"> PNM calls)"</span><span class="p">,</span>
+            <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"teal_open"</span><span class="p">],</span>
+            <span class="s2">"--"</span><span class="p">,</span>
+            <span class="mf">1.35</span><span class="p">,</span>
+            <span class="mi">5</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="p">(</span>
+            <span class="n">picard_coupled</span><span class="o">.</span><span class="n">macro_result</span><span class="p">,</span>
+            <span class="sa">f</span><span class="s2">"Online Picard tight (</span><span class="si">{</span><span class="n">picard_coupled</span><span class="o">.</span><span class="n">n_picard_iters_total</span><span class="si">}</span><span class="s2"> iters)"</span><span class="p">,</span>
+            <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"blue_main"</span><span class="p">],</span>
+            <span class="s2">"-"</span><span class="p">,</span>
+            <span class="mf">1.65</span><span class="p">,</span>
+            <span class="mi">6</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">]</span>
+    <span class="n">t_max_plot</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="k">for</span> <span class="n">sim</span><span class="p">,</span> <span class="n">lbl</span><span class="p">,</span> <span class="n">col</span><span class="p">,</span> <span class="n">ls</span><span class="p">,</span> <span class="n">lw</span><span class="p">,</span> <span class="n">zo</span> <span class="ow">in</span> <span class="n">series_a</span><span class="p">:</span>
+        <span class="n">t_s</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">times_s</span>
+        <span class="n">v_s</span> <span class="o">=</span> <span class="n">sim</span><span class="o">.</span><span class="n">scalars</span><span class="p">[</span><span class="s2">"voltage_v"</span><span class="p">]</span>
+        <span class="n">t_max_plot</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">t_max_plot</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">t_s</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]))</span>
+        <span class="n">ax_a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t_s</span><span class="p">,</span> <span class="n">v_s</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">col</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="n">ls</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="n">lw</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="n">zo</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">lbl</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">sim</span><span class="o">.</span><span class="n">termination</span><span class="o">.</span><span class="n">status</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"event:"</span><span class="p">):</span>
+            <span class="n">ax_a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+                <span class="n">t_s</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                <span class="n">v_s</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span>
+                <span class="n">marker</span><span class="o">=</span><span class="s2">"X"</span><span class="p">,</span>
+                <span class="n">markersize</span><span class="o">=</span><span class="mf">3.6</span><span class="p">,</span>
+                <span class="n">color</span><span class="o">=</span><span class="n">col</span><span class="p">,</span>
+                <span class="n">markeredgecolor</span><span class="o">=</span><span class="s2">"white"</span><span class="p">,</span>
+                <span class="n">markeredgewidth</span><span class="o">=</span><span class="mf">0.35</span><span class="p">,</span>
+                <span class="n">zorder</span><span class="o">=</span><span class="n">zo</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span>
+            <span class="p">)</span>
+
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="n">t_max_plot</span> <span class="o">*</span> <span class="mf">1.04</span><span class="p">,</span> <span class="mf">95.0</span><span class="p">))</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.28</span><span class="p">,</span> <span class="mf">0.72</span><span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Time (s)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Cell voltage (V)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+        <span class="sa">rf</span><span class="s2">"Coupling comparison ($\lambda_0 = </span><span class="si">{</span><span class="n">lambda_init</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">$, $-20\ ^\circ$C)"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.3</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">pad</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+    <span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax_a</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"lower left"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">1.8</span><span class="p">,</span>
+        <span class="n">handletextpad</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span>
+        <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.28</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="c1"># --- Panel b: Spatial ice saturation evolution across coupled slices (Picard run) ---</span>
+    <span class="n">m_pic</span> <span class="o">=</span> <span class="n">picard_coupled</span><span class="o">.</span><span class="n">macro_result</span>
+    <span class="n">sm</span> <span class="o">=</span> <span class="n">picard_coupled</span><span class="o">.</span><span class="n">slice_map</span>
+    <span class="n">t_pic</span> <span class="o">=</span> <span class="n">m_pic</span><span class="o">.</span><span class="n">times_s</span>
+    <span class="n">slice_colors</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"blue_main"</span><span class="p">],</span>
+        <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"teal_open"</span><span class="p">],</span>
+        <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"vermilion"</span><span class="p">],</span>
+        <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"amber"</span><span class="p">],</span>
+        <span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+    <span class="p">]</span>
+    <span class="n">slice_styles</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"-"</span><span class="p">,</span> <span class="s2">"--"</span><span class="p">,</span> <span class="s2">"-."</span><span class="p">,</span> <span class="s2">":"</span><span class="p">,</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))]</span>
+
+    <span class="n">cl_labels</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="sa">f</span><span class="s2">"CL slice </span><span class="si">{</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="s1">'mem'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">(</span><span class="s1">'iface'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">k</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">'mid'</span><span class="p">)</span><span class="si">}</span><span class="s2">)"</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span><span class="p">)</span>
+    <span class="p">]</span>
+    <span class="n">mpl_labels</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"MPL slice </span><span class="si">{</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">sm</span><span class="o">.</span><span class="n">cmpl_cell_indices</span><span class="p">))]</span>
+    <span class="n">all_labels</span> <span class="o">=</span> <span class="n">cl_labels</span> <span class="o">+</span> <span class="n">mpl_labels</span>
+
+    <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">cid</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">sm</span><span class="o">.</span><span class="n">coupled_cell_indices</span><span class="p">):</span>
+        <span class="n">si_k</span> <span class="o">=</span> <span class="n">m_pic</span><span class="o">.</span><span class="n">fields</span><span class="p">[</span><span class="s2">"s_i_all"</span><span class="p">][:,</span> <span class="n">cid</span><span class="p">]</span>
+        <span class="n">ax_b</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+            <span class="n">t_pic</span><span class="p">,</span>
+            <span class="n">si_k</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">slice_colors</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_colors</span><span class="p">)],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="n">slice_styles</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_styles</span><span class="p">)],</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.4</span> <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span> <span class="k">else</span> <span class="mf">1.1</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="n">all_labels</span><span class="p">[</span><span class="n">k</span><span class="p">],</span>
+        <span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mf">0.98</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_mid"</span><span class="p">],</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+        <span class="mf">2.0</span><span class="p">,</span>
+        <span class="mf">0.995</span><span class="p">,</span>
+        <span class="s2">"Blockage (0.98)"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+        <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t_pic</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="o">*</span> <span class="mf">1.04</span><span class="p">,</span> <span class="mf">95.0</span><span class="p">))</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.08</span><span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Time (s)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Slice ice saturation"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+        <span class="s2">"Through-plane ice heterogeneity (online Picard)"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.3</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">pad</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+    <span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax_b</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"upper left"</span><span class="p">,</span>
+        <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.90</span><span class="p">),</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">1.8</span><span class="p">,</span>
+        <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="c1"># --- Panel c: Online micro-&gt;macro normalized slice O2 diffusivity ---</span>
+    <span class="n">d_hist</span> <span class="o">=</span> <span class="n">picard_coupled</span><span class="o">.</span><span class="n">d_o2_rel_history</span>
+    <span class="n">d_dry</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">maximum</span><span class="p">(</span><span class="n">d_hist</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="p">:</span> <span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span><span class="p">],</span> <span class="mf">1e-12</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span><span class="p">):</span>
+        <span class="n">ax_c</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+            <span class="n">t_pic</span><span class="p">,</span>
+            <span class="n">d_hist</span><span class="p">[:,</span> <span class="n">k</span><span class="p">]</span> <span class="o">/</span> <span class="n">d_dry</span><span class="p">[</span><span class="n">k</span><span class="p">],</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">slice_colors</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_colors</span><span class="p">)],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="n">slice_styles</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_styles</span><span class="p">)],</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.45</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="n">cl_labels</span><span class="p">[</span><span class="n">k</span><span class="p">],</span>
+        <span class="p">)</span>
+    <span class="c1"># Overlay global PNM relative diffusivity normalized to dry</span>
+    <span class="n">d_glob_norm</span> <span class="o">=</span> <span class="n">picard_coupled</span><span class="o">.</span><span class="n">micro_d_global_history</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span>
+        <span class="nb">float</span><span class="p">(</span><span class="n">picard_coupled</span><span class="o">.</span><span class="n">micro_d_global_history</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="mf">1e-12</span>
+    <span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+        <span class="n">t_pic</span><span class="p">,</span>
+        <span class="n">d_glob_norm</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+        <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+        <span class="n">label</span><span class="o">=</span><span class="s2">"Global CL+MPL PNM"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t_pic</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="o">*</span> <span class="mf">1.04</span><span class="p">,</span> <span class="mf">95.0</span><span class="p">))</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.06</span><span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Time (s)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Normalized $D_{\mathrm{O_2,eff}} / D_{\mathrm</span><span class="si">{dry}</span><span class="s2">}$"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+        <span class="sa">r</span><span class="s2">"Online PNM $\mathrm</span><span class="si">{O_2}</span><span class="s2">$ diffusivity feedback"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.3</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">pad</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+    <span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax_c</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"lower left"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">1.8</span><span class="p">,</span>
+        <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="c1"># --- Panel d: Online micro-&gt;macro cathode CL ECSA availability ---</span>
+    <span class="n">f_hist</span> <span class="o">=</span> <span class="n">picard_coupled</span><span class="o">.</span><span class="n">f_ecsa_history</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">sm</span><span class="o">.</span><span class="n">n_ccl_slices</span><span class="p">):</span>
+        <span class="n">ax_d</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+            <span class="n">t_pic</span><span class="p">,</span>
+            <span class="n">f_hist</span><span class="p">[:,</span> <span class="n">k</span><span class="p">],</span>
+            <span class="n">color</span><span class="o">=</span><span class="n">slice_colors</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_colors</span><span class="p">)],</span>
+            <span class="n">linestyle</span><span class="o">=</span><span class="n">slice_styles</span><span class="p">[</span><span class="n">k</span> <span class="o">%</span> <span class="nb">len</span><span class="p">(</span><span class="n">slice_styles</span><span class="p">)],</span>
+            <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.45</span><span class="p">,</span>
+            <span class="n">label</span><span class="o">=</span><span class="n">cl_labels</span><span class="p">[</span><span class="n">k</span><span class="p">],</span>
+        <span class="p">)</span>
+    <span class="n">mean_it</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">picard_coupled</span><span class="o">.</span><span class="n">picard_iters_per_step</span><span class="p">[</span><span class="mi">1</span><span class="p">:]))</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+        <span class="mf">0.03</span><span class="p">,</span>
+        <span class="mf">0.06</span><span class="p">,</span>
+        <span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Picard avg: </span><span class="si">{</span><span class="n">mean_it</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> iters/step</span><span class="se">\n</span><span class="s2">"</span>
+            <span class="sa">f</span><span class="s2">"Water res: </span><span class="si">{</span><span class="n">m_pic</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">water_rel_residual</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span>
+            <span class="sa">f</span><span class="s2">"Energy res: </span><span class="si">{</span><span class="n">m_pic</span><span class="o">.</span><span class="n">budget</span><span class="o">.</span><span class="n">energy_rel_residual</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">"</span>
+        <span class="p">),</span>
+        <span class="n">transform</span><span class="o">=</span><span class="n">ax_d</span><span class="o">.</span><span class="n">transAxes</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.7</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"neutral_dark"</span><span class="p">],</span>
+        <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">t_pic</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="o">*</span> <span class="mf">1.04</span><span class="p">,</span> <span class="mf">95.0</span><span class="p">))</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.06</span><span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Time (s)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Active-site availability (ECSA)"</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.0</span><span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span>
+        <span class="s2">"Online PNM active-site availability feedback"</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">7.3</span><span class="p">,</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+        <span class="n">pad</span><span class="o">=</span><span class="mf">4.0</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="n">NATURE_PALETTE</span><span class="p">[</span><span class="s2">"charcoal"</span><span class="p">],</span>
+    <span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"#E2E4E8"</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="n">ax_d</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span>
+        <span class="n">loc</span><span class="o">=</span><span class="s2">"lower left"</span><span class="p">,</span>
+        <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.24</span><span class="p">),</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mf">5.6</span><span class="p">,</span>
+        <span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span>
+        <span class="n">handlelength</span><span class="o">=</span><span class="mf">1.8</span><span class="p">,</span>
+        <span class="n">labelspacing</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span>
+    <span class="p">)</span>
+
+    <span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="n">lbl</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">((</span><span class="n">ax_a</span><span class="p">,</span> <span class="n">ax_b</span><span class="p">,</span> <span class="n">ax_c</span><span class="p">,</span> <span class="n">ax_d</span><span class="p">),</span> <span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">,</span> <span class="s2">"c"</span><span class="p">,</span> <span class="s2">"d"</span><span class="p">),</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">text</span><span class="p">(</span>
+            <span class="o">-</span><span class="mf">0.14</span><span class="p">,</span>
+            <span class="mf">1.04</span><span class="p">,</span>
+            <span class="n">lbl</span><span class="p">,</span>
+            <span class="n">transform</span><span class="o">=</span><span class="n">ax</span><span class="o">.</span><span class="n">transAxes</span><span class="p">,</span>
+            <span class="n">fontsize</span><span class="o">=</span><span class="mf">8.5</span><span class="p">,</span>
+            <span class="n">fontweight</span><span class="o">=</span><span class="s2">"bold"</span><span class="p">,</span>
+            <span class="n">ha</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span>
+            <span class="n">va</span><span class="o">=</span><span class="s2">"bottom"</span><span class="p">,</span>
+            <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+    <span class="n">fig</span><span class="o">.</span><span class="n">subplots_adjust</span><span class="p">(</span><span class="n">left</span><span class="o">=</span><span class="mf">0.095</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="mf">0.985</span><span class="p">,</span> <span class="n">top</span><span class="o">=</span><span class="mf">0.93</span><span class="p">,</span> <span class="n">bottom</span><span class="o">=</span><span class="mf">0.09</span><span class="p">)</span>
+    <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="n">dpi</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">save_pdf</span><span class="p">:</span>
+        <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="o">.</span><span class="n">with_suffix</span><span class="p">(</span><span class="s2">".pdf"</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">save_svg</span><span class="p">:</span>
+        <span class="n">fig</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">out_png</span><span class="o">.</span><span class="n">with_suffix</span><span class="p">(</span><span class="s2">".svg"</span><span class="p">))</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">out_png</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

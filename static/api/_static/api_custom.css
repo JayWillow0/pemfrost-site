@@ -1,0 +1,24 @@
+/* Harmonize PyData Sphinx Theme accent with pemfrost scientific glacier-blue palette */
+:root {
+  --pst-color-primary: #0b5cab;
+  --pst-color-secondary: #0f766e;
+  --pst-font-family-base: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --pst-font-family-monospace: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --pst-color-primary: #58a6ff;
+  --pst-color-secondary: #2dd4bf;
+}
+
+.bd-header .navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+dl.py.function > dt,
+dl.py.class > dt,
+dl.py.method > dt {
+  border-left: 3px solid var(--pst-color-primary);
+  padding-left: 0.65rem;
+}

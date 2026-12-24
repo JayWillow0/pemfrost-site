@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pemfrost.presets.macro_presets &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=fd10adb8"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/pemfrost/presets/macro_presets';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/_modules/pemfrost/presets/macro_presets.html" />
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/core.html">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../modules/viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">pemfrost.presets.macro_presets</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for pemfrost.presets.macro_presets</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Named, versioned, immutable macroscale presets.</span>
+
+<span class="sd">Separates direct-prediction literature presets (``huo2019``), general</span>
+<span class="sd">engineering baselines (``standard``), mechanistic ablation presets</span>
+<span class="sd">(``tajiri2007_supercooled``), and transparently documented calibrated presets</span>
+<span class="sd">(``standard_calibrated``).</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span><span class="p">,</span> <span class="n">field</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">pemfrost.physics</span>  <span class="c1"># noqa: F401  # ensure correlations are registered</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.parameters</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParameterSet</span><span class="p">,</span> <span class="n">ParameterValue</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.core.registry</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_preset</span><span class="p">,</span> <span class="n">list_presets</span><span class="p">,</span> <span class="n">register_preset</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.physics.constants</span><span class="w"> </span><span class="kn">import</span> <span class="n">P_ATM</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pemfrost.presets.schema</span><span class="w"> </span><span class="kn">import</span> <span class="n">build_default_specs</span>
+
+
+<div class="viewcode-block" id="Preset">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.Preset">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Immutable, versioned bundle of parameters and metadata."""</span>
+
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">scope</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># "macro" | "micro"</span>
+    <span class="n">model_protocol</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">description</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">calibration_status</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># "direct_prediction" | "calibrated"</span>
+    <span class="n">params</span><span class="p">:</span> <span class="n">ParameterSet</span>
+    <span class="n">default_stack_kind</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"default"</span>  <span class="c1"># "default" | "huo2019"</span>
+    <span class="n">calibrated_dofs</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">references</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">()</span>
+    <span class="n">notes</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">]</span> <span class="o">=</span> <span class="n">field</span><span class="p">(</span><span class="n">default_factory</span><span class="o">=</span><span class="nb">dict</span><span class="p">)</span>
+
+<div class="viewcode-block" id="Preset.with_overrides">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.Preset.with_overrides">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">with_overrides</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">overrides</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">ParameterValue</span><span class="p">],</span>
+        <span class="n">sources</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Return a new :class:`Preset` with validated parameter overrides."""</span>
+        <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+            <span class="n">name</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">+overrides"</span><span class="p">,</span>
+            <span class="n">scope</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">scope</span><span class="p">,</span>
+            <span class="n">model_protocol</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">model_protocol</span><span class="p">,</span>
+            <span class="n">description</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">description</span><span class="p">,</span>
+            <span class="n">calibration_status</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">calibration_status</span><span class="p">,</span>
+            <span class="n">params</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span><span class="n">overrides</span><span class="p">,</span> <span class="n">sources</span><span class="o">=</span><span class="n">sources</span><span class="p">),</span>
+            <span class="n">default_stack_kind</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">default_stack_kind</span><span class="p">,</span>
+            <span class="n">calibrated_dofs</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">calibrated_dofs</span><span class="p">,</span>
+            <span class="n">references</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">references</span><span class="p">,</span>
+            <span class="n">notes</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">notes</span><span class="p">),</span>
+        <span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="preset_standard">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_standard">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"standard"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_standard</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""General 1D cold-start baseline (Jiao &amp; Li 2009 / Motupally 2000 lineage).</span>
+
+<span class="sd">    Uses ``LayerStack.default_mea()`` (1.5 atm, -10 C, ``lambda_init = 3.0``,</span>
+<span class="sd">    ``omega_ion = 0.23``), C2-regularized 2-branch Motupally ionomer</span>
+<span class="sd">    diffusivity, and isobaric Fick gas transport. For strict reproduction of</span>
+<span class="sd">    Huo, Jiao &amp; Park (2019) Tables 1–3 &amp; Eq. (6)/(11), use ``huo2019``.</span>
+<span class="sd">    """</span>
+    <span class="n">specs</span> <span class="o">=</span> <span class="n">build_default_specs</span><span class="p">()</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">ParameterSet</span><span class="p">(</span><span class="n">specs</span><span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+        <span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"isobaric_fick"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"huo2019"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"huo2019"</span><span class="p">,</span>
+            <span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"motupally_smooth"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"linear_huo"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"power_law"</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"dry_constant"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"smooth_gate"</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"Jiao &amp; Li 2009 (isobaric Fick)"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"Springer 1991 / Jiao &amp; Li 2009"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"Springer 1991 / Jiao &amp; Li 2009"</span><span class="p">,</span>
+            <span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"Motupally 2000 / Jiao &amp; Li 2009 (C2-regularized at lambda=2)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"Jiao &amp; Li 2009"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"Jiao &amp; Li 2009 (ice-only power law)"</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"Jiao &amp; Li 2009 (dry constant)"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"assumption (0.05 K smooth equilibrium gate)"</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"standard"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"General 1D cold-start baseline (Jiao &amp; Li 2009 / Motupally 2000 lineage) "</span>
+            <span class="s2">"with C2-regularized ionomer diffusivity at lambda = 2."</span>
+        <span class="p">),</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"direct_prediction"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">params</span><span class="p">,</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"default"</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"K. Jiao, X. Li, Electrochimica Acta 54 (2009) 6876-6891"</span><span class="p">,</span>
+            <span class="s2">"S. Motupally, A. J. Becker, J. W. Weidner, J. Electrochem. Soc. 147 (2000) 3171-3177"</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_standard_literal">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_standard_literal">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"standard_literal"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_standard_literal</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Standard baseline retaining the literal discontinuous 2-branch Motupally jump at ``lambda = 2``.</span>
+
+<span class="sd">    Flagged by :func:`pemfrost.diagnostics.lint_model` for its C0 discontinuity;</span>
+<span class="sd">    provided for parity comparisons against legacy discontinuous implementations.</span>
+<span class="sd">    """</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">preset_standard</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"standard_literal"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-literal"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="s2">"Standard baseline with literal discontinuous 2-branch ionomer diffusivity at lambda = 2."</span><span class="p">,</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"direct_prediction"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">base</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+            <span class="p">{</span><span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"motupally_literal"</span><span class="p">},</span>
+            <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+                <span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"Motupally 2000 / Jiao &amp; Li 2009 (literal discontinuous)"</span>
+            <span class="p">},</span>
+        <span class="p">),</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"default"</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="n">base</span><span class="o">.</span><span class="n">references</span><span class="p">,</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_standard_calibrated">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_standard_calibrated">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"standard_calibrated"</span><span class="p">)</span>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"huo2019_calibrated"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_standard_calibrated</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Documented 3-DOF calibrated preset against Tajiri et al. (2007) Fig. 4.</span>
+
+<span class="sd">    Explicitly tagged ``calibration_status='calibrated'``.</span>
+<span class="sd">    Calibrated degrees of freedom:</span>
+<span class="sd">    1. ``electrochem.cathode.a_j0_ref``</span>
+<span class="sd">    2. ``electrochem.contact_resistance``</span>
+<span class="sd">    3. ``electrochem.ecsa.beta_ice``</span>
+<span class="sd">    """</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">preset_standard</span><span class="p">()</span>
+    <span class="n">dofs</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">,</span>
+        <span class="s2">"electrochem.contact_resistance"</span><span class="p">,</span>
+        <span class="s2">"electrochem.ecsa.beta_ice"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+        <span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"darcy_pressure"</span><span class="p">,</span>
+            <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">:</span> <span class="mf">4.5e3</span><span class="p">,</span>
+            <span class="s2">"electrochem.contact_resistance"</span><span class="p">:</span> <span class="mf">1.8e-5</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_ice"</span><span class="p">:</span> <span class="mf">1.6</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"Darcy gas pressure closure"</span><span class="p">,</span>
+            <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">:</span> <span class="s2">"calibrated (Tajiri 2007 Fig. 4, 3-DOF)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.contact_resistance"</span><span class="p">:</span> <span class="s2">"calibrated (Tajiri 2007 Fig. 4, 3-DOF)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_ice"</span><span class="p">:</span> <span class="s2">"calibrated (Tajiri 2007 Fig. 4, 3-DOF)"</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"standard_calibrated"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-cal"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="s2">"3-DOF calibrated preset against Tajiri et al. (2007) Fig. 4 isothermal/cold-start data."</span><span class="p">,</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">params</span><span class="p">,</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"default"</span><span class="p">,</span>
+        <span class="n">calibrated_dofs</span><span class="o">=</span><span class="n">dofs</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"K. Tajiri, Y. Tabuchi, C.-Y. Wang, J. Electrochem. Soc. 154 (2007) B147-B152"</span><span class="p">,</span>
+            <span class="s2">"K. Tajiri et al., J. Power Sources 165 (2007) 279-286"</span><span class="p">,</span>
+            <span class="s2">"S. Huo, K. Jiao, J. W. Park, Applied Energy 233-234 (2019) 776-788"</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">notes</span><span class="o">=</span><span class="p">{</span><span class="s2">"calibration_target"</span><span class="p">:</span> <span class="s2">"Tajiri (2007) Fig. 4 (-10 C, 0.1 A/cm^2)"</span><span class="p">},</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_huo2019">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_huo2019">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"huo2019"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_huo2019</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Strict direct-prediction reproduction of Huo, Jiao &amp; Park (*Applied Energy* 233–234, 2019, 776–788).</span>
+
+<span class="sd">    Pairs with ``LayerStack.huo2019_mea()`` (Table 1 &amp; Table 5: BP 2000 um,</span>
+<span class="sd">    GDL 270 um, MPL 30 um, CL 10 um, MEM 30 um; ``omega_ion = 0.40``; contact</span>
+<span class="sd">    angles 120/150/100 deg; permeabilities 6.2e-12/6.2e-12/6.2e-13 m^2; thermal</span>
+<span class="sd">    conductivities 0.95/1.0/1.0/1.0/20 W/(m*K)) and uses:</span>
+<span class="sd">    - Table 2 base conditions: ``T_init = T_amb = 253.15 K`` (-20 C), ``1 atm``,</span>
+<span class="sd">      ``lambda_init = 2.9``, 0% RH, and all phase-change rate constants ``1.0 s^-1``.</span>
+<span class="sd">    - Table 3 gas diffusivities with ``T_ref = 333.15 K`` (``power_law_huo2019``).</span>
+<span class="sd">    - Eq. (6) combined liquid-and-ice active-site blockage ``(1 - s_l - s_i)``.</span>
+<span class="sd">    - Eq. (11) 4-branch ionomer diffusivity (C2-blended at ``lambda = 2, 3, 4``;</span>
+<span class="sd">      see ``huo2019_literal`` for the exact discontinuous Eq. 11).</span>
+<span class="sd">    - Eq. (28)–(29) Gibbs–Thomson freezing-point depression.</span>
+
+<span class="sd">    Documented corrections to known paper printing errors are recorded in</span>
+<span class="sd">    ``preset.notes["documented_corrections"]``.</span>
+<span class="sd">    """</span>
+    <span class="n">specs</span> <span class="o">=</span> <span class="n">build_default_specs</span><span class="p">()</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">ParameterSet</span><span class="p">(</span><span class="n">specs</span><span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+        <span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"isobaric_fick"</span><span class="p">,</span>
+            <span class="s2">"macro.t_init"</span><span class="p">:</span> <span class="mf">253.15</span><span class="p">,</span>
+            <span class="s2">"macro.t_ambient"</span><span class="p">:</span> <span class="mf">253.15</span><span class="p">,</span>
+            <span class="s2">"macro.p_anode"</span><span class="p">:</span> <span class="n">P_ATM</span><span class="p">,</span>
+            <span class="s2">"macro.p_cathode"</span><span class="p">:</span> <span class="n">P_ATM</span><span class="p">,</span>
+            <span class="s2">"macro.lambda_init"</span><span class="p">:</span> <span class="mf">2.9</span><span class="p">,</span>
+            <span class="s2">"macro.rh_anode"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+            <span class="s2">"macro.rh_cathode"</span><span class="p">:</span> <span class="mf">0.0</span><span class="p">,</span>
+            <span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="s2">"dead_end"</span><span class="p">,</span>
+            <span class="s2">"phase.freeze_temperature"</span><span class="p">:</span> <span class="s2">"gibbs_thomson"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"smooth_gate"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nv"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nl"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nf_freeze"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nf_melt"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vl_cond"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vl_evap"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vi_desub"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vi_sub"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.li_freeze"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"phase.rate.li_melt"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"huo2019"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"huo2019"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.h2"</span><span class="p">:</span> <span class="s2">"power_law_huo2019"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.o2"</span><span class="p">:</span> <span class="s2">"power_law_huo2019"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.n2"</span><span class="p">:</span> <span class="s2">"power_law_huo2019"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.vapor"</span><span class="p">:</span> <span class="s2">"power_law_huo2019"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">:</span> <span class="s2">"power_law_huo2019"</span><span class="p">,</span>
+            <span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"huo2019_eq11_smooth"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"linear_huo"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"combined_saturation"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_ice"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_liquid"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"dry_constant"</span><span class="p">,</span>
+            <span class="s2">"thermal.convection_h"</span><span class="p">:</span> <span class="mf">100.0</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Sec. 2.2 (isobaric Fick)"</span><span class="p">,</span>
+            <span class="s2">"macro.t_init"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (-20 C base condition)"</span><span class="p">,</span>
+            <span class="s2">"macro.t_ambient"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (-20 C base condition)"</span><span class="p">,</span>
+            <span class="s2">"macro.p_anode"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 atm)"</span><span class="p">,</span>
+            <span class="s2">"macro.p_cathode"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 atm)"</span><span class="p">,</span>
+            <span class="s2">"macro.lambda_init"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (2.9)"</span><span class="p">,</span>
+            <span class="s2">"macro.rh_anode"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (0%)"</span><span class="p">,</span>
+            <span class="s2">"macro.rh_cathode"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (0%)"</span><span class="p">,</span>
+            <span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"assumption (1D cathode vapor retention matching ~90 s Huo Fig. 5 blockage; "</span>
+                <span class="s2">"override to 'dirichlet_reservoir' for literal 1D RH=0)"</span>
+            <span class="p">),</span>
+            <span class="s2">"phase.freeze_temperature"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eqs. 28-29 (Gibbs-Thomson with corrected sigma_il)"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 4 (0.05 K smooth equilibrium gate)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nv"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nl"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nf_freeze"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.nf_melt"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vl_cond"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vl_evap"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vi_desub"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.vi_sub"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.li_freeze"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"phase.rate.li_melt"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 2 (1 s^-1)"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.h2"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3 (T_ref = 333.15 K)"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.o2"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3 (T_ref = 333.15 K)"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.n2"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3 (T_ref = 333.15 K)"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.vapor"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3 (cathode H2O-N2, T_ref = 333.15 K)"</span><span class="p">,</span>
+            <span class="s2">"gas.diffusivity.vapor_anode"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 3 (anode H2O-H2, 1.055e-4, T_ref = 333.15 K)"</span><span class="p">,</span>
+            <span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 11 (C2-blended across lambda=2,3,4)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 2 (a_w=1 dry-inlet regularization)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 6 (1 - s_lq - s_ice)"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_ice"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 6"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa.beta_liquid"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 6"</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 5 (dry constant)"</span><span class="p">,</span>
+            <span class="s2">"thermal.convection_h"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Table 5 (100 W/(m^2*K))"</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"huo2019"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-huo2019"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"Strict direct-prediction reproduction of Huo, Jiao &amp; Park (2019) "</span>
+            <span class="s2">"Tables 1-3/5 and Eqs. 6, 11, 28-29 with C2-blended ionomer diffusivity."</span>
+        <span class="p">),</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"direct_prediction"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">params</span><span class="p">,</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"huo2019"</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"S. Huo, K. Jiao, J. W. Park, Applied Energy 233-234 (2019) 776-788"</span><span class="p">,</span>
+            <span class="s2">"K. Jiao, X. Li, Electrochimica Acta 54 (2009) 6876-6891"</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">notes</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"documented_corrections"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"Thermodynamically self-consistent NIST latent heats (L_sub = L_vap + L_fus) "</span>
+                <span class="s2">"replacing Huo Table 5 misprints."</span><span class="p">,</span>
+                <span class="s2">"Volumetric dry heat capacities rho*cp [J/(m^3*K)] from Jiao &amp; Li (2009) Table 1 "</span>
+                <span class="s2">"(MEM 1.65e6, CL 3.30e6, MPL 2.0e6, GDL 5.68e5, BP 1.58e6), correcting the "</span>
+                <span class="s2">"J/(kg*K) unit misprint in Huo Table 5."</span><span class="p">,</span>
+                <span class="s2">"Consistent capillary excess pressure sign (-cos(theta)) ensuring p_l &gt; p_g in "</span>
+                <span class="s2">"hydrophobic media (replacing Eq. 27 sign misprint)."</span><span class="p">,</span>
+                <span class="s2">"Conservative electro-osmotic drag flux divergence grad(n_d * i_m / F) ensuring "</span>
+                <span class="s2">"exact global water conservation under spatially varying lambda."</span><span class="p">,</span>
+                <span class="s2">"Ice-liquid interfacial energy sigma_il = 0.0317 J/m^2 and factor 2 in "</span>
+                <span class="s2">"Gibbs-Thomson Eq. 28 (Petrov &amp; Furo 2009)."</span><span class="p">,</span>
+                <span class="s2">"Self-consistent reversible potential 1.229 - 8.5e-4*(T - 298.15) with liquid "</span>
+                <span class="s2">"reference a_w = 1 (matching NIST Delta S = -163.34 J/(mol*K), avoiding ln(1/0) "</span>
+                <span class="s2">"at 0% RH; ~3 mV below printed 1.23 - 0.9e-3*(T - T_0) at 253 K)."</span><span class="p">,</span>
+                <span class="s2">"Unpublished kinetic reference constants (a_j0_ref, c_ref, gamma, ea, t_ref) "</span>
+                <span class="s2">"inherited from Jiao &amp; Li (2009) / project assumptions (produces +56-78 mV "</span>
+                <span class="s2">"offset vs Huo Fig. 4a/5a; see tajiri2007_minus20c_calibrated for fitted kinetics)."</span><span class="p">,</span>
+                <span class="s2">"Default cathode vapor BC set to 'dead_end' in 1D (literal 1D Dirichlet RH=0 "</span>
+                <span class="s2">"lacks channel mass-transfer resistance and vents ~49</span><span class="si">% o</span><span class="s2">f produced water as vapor, "</span>
+                <span class="s2">"delaying blockage past 120 s; override macro.bc.cathode.vapor='dirichlet_reservoir' "</span>
+                <span class="s2">"or 'robin_mass_transfer' for boundary sensitivity comparisons)."</span><span class="p">,</span>
+                <span class="s2">"Bidirectional ionomer-liquid exchange in CL allowing re-absorption when liquid is present."</span><span class="p">,</span>
+            <span class="p">)</span>
+        <span class="p">},</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_huo2019_literal">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_huo2019_literal">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"huo2019_literal"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_huo2019_literal</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Strict Huo (2019) preset keeping the literal discontinuous 4-branch Eq. (11) diffusivity.</span>
+
+<span class="sd">    Flagged by :func:`pemfrost.diagnostics.lint_model` for its C0 jump at ``lambda = 2``.</span>
+<span class="sd">    """</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">preset_huo2019</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"huo2019_literal"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-huo2019-literal"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="s2">"Strict Huo (2019) direct-prediction baseline with exact discontinuous 4-branch Eq. 11."</span><span class="p">,</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"direct_prediction"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">base</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+            <span class="p">{</span><span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"huo2019_eq11_literal"</span><span class="p">},</span>
+            <span class="n">sources</span><span class="o">=</span><span class="p">{</span><span class="s2">"ionomer.diffusivity"</span><span class="p">:</span> <span class="s2">"Huo et al. 2019 Eq. 11 (literal discontinuous)"</span><span class="p">},</span>
+        <span class="p">),</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"huo2019"</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="n">base</span><span class="o">.</span><span class="n">references</span><span class="p">,</span>
+        <span class="n">notes</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">base</span><span class="o">.</span><span class="n">notes</span><span class="p">),</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_tajiri2007_supercooled">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_tajiri2007_supercooled">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"tajiri2007_supercooled"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_tajiri2007_supercooled</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Mechanistic ablation preset with Darcy gas pressure, dual p_sat, Robin vapor BC, and supercooled trigger."""</span>
+    <span class="n">specs</span> <span class="o">=</span> <span class="n">build_default_specs</span><span class="p">()</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">ParameterSet</span><span class="p">(</span><span class="n">specs</span><span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+        <span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"darcy_pressure"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"murphy_koop_liquid"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"murphy_koop_ice"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"supercooling_trigger"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation.supercooling_threshold_k"</span><span class="p">:</span> <span class="mf">5.0</span><span class="p">,</span>
+            <span class="s2">"macro.bc.anode.vapor"</span><span class="p">:</span> <span class="s2">"robin_mass_transfer"</span><span class="p">,</span>
+            <span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="s2">"robin_mass_transfer"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"kirchhoff_thermo"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"percolation_cutoff"</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"volume_mixture"</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"macro.gas_transport"</span><span class="p">:</span> <span class="s2">"Darcy gas pressure venting"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_liquid"</span><span class="p">:</span> <span class="s2">"Murphy &amp; Koop 2005 Eq. 10"</span><span class="p">,</span>
+            <span class="s2">"thermo.p_sat_ice"</span><span class="p">:</span> <span class="s2">"Murphy &amp; Koop 2005 Eq. 7"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation_model"</span><span class="p">:</span> <span class="s2">"Metastable supercooling trigger"</span><span class="p">,</span>
+            <span class="s2">"phase.nucleation.supercooling_threshold_k"</span><span class="p">:</span> <span class="s2">"assumption"</span><span class="p">,</span>
+            <span class="s2">"macro.bc.anode.vapor"</span><span class="p">:</span> <span class="s2">"Robin mass-transfer boundary"</span><span class="p">,</span>
+            <span class="s2">"macro.bc.cathode.vapor"</span><span class="p">:</span> <span class="s2">"Robin mass-transfer boundary"</span><span class="p">,</span>
+            <span class="s2">"electrochem.reversible_potential"</span><span class="p">:</span> <span class="s2">"Kirchhoff + Nernst thermodynamics"</span><span class="p">,</span>
+            <span class="s2">"electrochem.ecsa_availability"</span><span class="p">:</span> <span class="s2">"Log-Hermite percolation cutoff"</span><span class="p">,</span>
+            <span class="s2">"thermal.effective_conductivity"</span><span class="p">:</span> <span class="s2">"Volume-weighted ice-liquid mixture"</span><span class="p">,</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"tajiri2007_supercooled"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-sc"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"Full mechanistic cold-start preset enabling Darcy gas pressure, "</span>
+            <span class="s2">"decoupled Murphy-Koop liquid/ice p_sat, Robin vapor BCs, and supercooled trigger."</span>
+        <span class="p">),</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"direct_prediction"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">params</span><span class="p">,</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"default"</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"K. Tajiri et al., J. Power Sources 165 (2007) 279-286"</span><span class="p">,</span>
+            <span class="s2">"D. M. Murphy, T. Koop, Q. J. R. Meteorol. Soc. 131 (2005) 1539-1565"</span><span class="p">,</span>
+        <span class="p">),</span>
+    <span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="preset_tajiri2007_minus20c_calibrated">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.preset_tajiri2007_minus20c_calibrated">[docs]</a>
+<span class="nd">@register_preset</span><span class="p">(</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">preset_tajiri2007_minus20c_calibrated</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""2-DOF subzero calibrated preset against Tajiri et al. (2007) Fig. 9 &amp; Huo (2019) Fig. 4a/5a (-20 C).</span>
+
+<span class="sd">    Retains the exact Huo (2019) Table 1 MEA stack (``default_stack_kind="huo2019"``)</span>
+<span class="sd">    and cathode vapor retention BC, calibrating only the two identifiable cathode</span>
+<span class="sd">    ORR kinetic parameters against the measured -20 C iR-free Tafel slope (~90 mV/dec,</span>
+<span class="sd">    Tajiri et al. 2007 Fig. 3) and the lambda_0 = 2.9 voltage plateau (~0.670 V):</span>
+<span class="sd">    1. ``electrochem.cathode.alpha = 0.55`` (~91 mV/dec at 253.15 K).</span>
+<span class="sd">    2. ``electrochem.cathode.a_j0_ref = 1.54e7`` A/m^3.</span>
+
+<span class="sd">    Validity Note</span>
+<span class="sd">    -------------</span>
+<span class="sd">    Because measured PEMFC ORR Tafel slopes widen upon cooling (66 mV/dec at 25 C</span>
+<span class="sd">    to 90 mV/dec at -20 C, Tajiri 2007 Fig. 3), this ``(alpha, a_j0_ref)`` pair is</span>
+<span class="sd">    strictly a **local subzero (-20 C) calibration** and must not be extrapolated</span>
+<span class="sd">    to warm-cell (80 C) operating conditions.</span>
+<span class="sd">    """</span>
+    <span class="n">base</span> <span class="o">=</span> <span class="n">preset_huo2019</span><span class="p">()</span>
+    <span class="n">dofs</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="s2">"electrochem.cathode.alpha"</span><span class="p">,</span>
+        <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">params</span> <span class="o">=</span> <span class="n">base</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">with_overrides</span><span class="p">(</span>
+        <span class="p">{</span>
+            <span class="s2">"electrochem.cathode.alpha"</span><span class="p">:</span> <span class="mf">0.55</span><span class="p">,</span>
+            <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">:</span> <span class="mf">1.54e7</span><span class="p">,</span>
+        <span class="p">},</span>
+        <span class="n">sources</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"electrochem.cathode.alpha"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"calibrated (Tajiri 2007 Fig. 3, ~90 mV/dec iR-free Tafel slope at -20 C; subzero-only)"</span>
+            <span class="p">),</span>
+            <span class="s2">"electrochem.cathode.a_j0_ref"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"calibrated (1-DOF fit to Tajiri 2007 Fig. 9 / Huo 2019 Fig. 5a -20 C plateau; subzero-only)"</span>
+            <span class="p">),</span>
+        <span class="p">},</span>
+    <span class="p">)</span>
+    <span class="n">cal_corrections</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span>
+        <span class="n">item</span>
+        <span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="n">base</span><span class="o">.</span><span class="n">notes</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"documented_corrections"</span><span class="p">,</span> <span class="p">())</span>
+        <span class="k">if</span> <span class="s2">"Unpublished kinetic reference constants"</span> <span class="ow">not</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">item</span><span class="p">)</span>
+    <span class="p">)</span> <span class="o">+</span> <span class="p">(</span>
+        <span class="s2">"Cathode ORR kinetic parameters (alpha = 0.55, a_j0_ref = 1.54e7 A/m^3) are "</span>
+        <span class="s2">"calibrated locally to -20 C cold-start data (Tajiri 2007 Fig. 3 Tafel slope "</span>
+        <span class="s2">"and Fig. 9 / Huo 2019 Fig. 5a lambda_0 = 2.9 voltage plateau); do not "</span>
+        <span class="s2">"extrapolate to warm-cell operation."</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">Preset</span><span class="p">(</span>
+        <span class="n">name</span><span class="o">=</span><span class="s2">"tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+        <span class="n">scope</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">,</span>
+        <span class="n">model_protocol</span><span class="o">=</span><span class="s2">"macro-v1-huo2019-cal20"</span><span class="p">,</span>
+        <span class="n">description</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"2-DOF subzero (-20 C) calibrated preset on Huo (2019) Table 1 MEA against "</span>
+            <span class="s2">"Tajiri et al. (2007) Fig. 3 &amp; Fig. 9 (valid near -20 C cold-start only)."</span>
+        <span class="p">),</span>
+        <span class="n">calibration_status</span><span class="o">=</span><span class="s2">"calibrated"</span><span class="p">,</span>
+        <span class="n">params</span><span class="o">=</span><span class="n">params</span><span class="p">,</span>
+        <span class="n">default_stack_kind</span><span class="o">=</span><span class="s2">"huo2019"</span><span class="p">,</span>
+        <span class="n">calibrated_dofs</span><span class="o">=</span><span class="n">dofs</span><span class="p">,</span>
+        <span class="n">references</span><span class="o">=</span><span class="p">(</span>
+            <span class="s2">"K. Tajiri et al., J. Power Sources 165 (2007) 279-286 (Fig. 3, Fig. 9)"</span><span class="p">,</span>
+            <span class="s2">"S. Huo, K. Jiao, J. W. Park, Applied Energy 233-234 (2019) 776-788 (Fig. 4a, Fig. 5a)"</span><span class="p">,</span>
+        <span class="p">),</span>
+        <span class="n">notes</span><span class="o">=</span><span class="p">{</span>
+            <span class="s2">"documented_corrections"</span><span class="p">:</span> <span class="n">cal_corrections</span><span class="p">,</span>
+            <span class="s2">"calibration_target"</span><span class="p">:</span> <span class="p">(</span>
+                <span class="s2">"Fitted to Tajiri (2007) Fig. 3 (~90 mV/dec at -20 C) and "</span>
+                <span class="s2">"Fig. 9 / Huo (2019) Fig. 5a (lam0 = 2.9 plateau); evaluated on lam0 = 2.9 &amp; 3.4"</span>
+            <span class="p">),</span>
+            <span class="s2">"validity_temperature_range_k"</span><span class="p">:</span> <span class="p">(</span><span class="mf">243.15</span><span class="p">,</span> <span class="mf">268.15</span><span class="p">),</span>
+        <span class="p">},</span>
+    <span class="p">)</span></div>
+
+
+
+<span class="c1"># Backward-compatible legacy alias (targets Tajiri 2007 -10 C Fig. 4 on default MEA stack;</span>
+<span class="c1"># use 'tajiri2007_minus20c_calibrated' for calibrated -20 C Huo/Tajiri Table 1 runs).</span>
+<span class="n">preset_huo2019_calibrated</span> <span class="o">=</span> <span class="n">preset_standard_calibrated</span>
+
+
+<div class="viewcode-block" id="load_preset">
+<a class="viewcode-back" href="../../../modules/presets.html#pemfrost.presets.load_preset">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">load_preset</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Preset</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Instantiate a registered preset by name."""</span>
+    <span class="n">factory</span> <span class="o">=</span> <span class="n">get_preset</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="n">result</span><span class="p">:</span> <span class="n">Preset</span> <span class="o">=</span> <span class="n">factory</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">result</span></div>
+
+
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"Preset"</span><span class="p">,</span>
+    <span class="s2">"list_presets"</span><span class="p">,</span>
+    <span class="s2">"load_preset"</span><span class="p">,</span>
+    <span class="s2">"preset_huo2019"</span><span class="p">,</span>
+    <span class="s2">"preset_huo2019_literal"</span><span class="p">,</span>
+    <span class="s2">"preset_standard"</span><span class="p">,</span>
+    <span class="s2">"preset_standard_calibrated"</span><span class="p">,</span>
+    <span class="s2">"preset_standard_literal"</span><span class="p">,</span>
+    <span class="s2">"preset_tajiri2007_minus20c_calibrated"</span><span class="p">,</span>
+    <span class="s2">"preset_tajiri2007_supercooled"</span><span class="p">,</span>
+<span class="p">]</span>
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

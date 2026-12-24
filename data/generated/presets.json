@@ -1,0 +1,93 @@
+[
+  {
+    "name": "cl_mpl_composite",
+    "version": "1",
+    "description": "3D T2 pore-network preset (10000 pores, 25993 throats, regions: CL, MPL, porosity=0.417).",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "micro"
+  },
+  {
+    "name": "cl_standard",
+    "version": "1",
+    "description": "3D T2 pore-network preset (2000 pores, 5704 throats, regions: CL, porosity=0.350).",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "micro"
+  },
+  {
+    "name": "huo2019",
+    "version": "macro-v1-huo2019",
+    "description": "Strict direct-prediction reproduction of Huo, Jiao & Park (2019) Tables 1-3/5 and Eqs. 6, 11, 28-29 with C2-blended ionomer diffusivity.",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "macro"
+  },
+  {
+    "name": "huo2019_calibrated",
+    "version": "macro-v1-cal",
+    "description": "Legacy alias of `standard_calibrated`. 3-DOF calibrated preset against Tajiri et al. (2007) Fig. 4 isothermal/cold-start data.",
+    "is_calibrated": true,
+    "calibration_dof": [
+      "electrochem.cathode.a_j0_ref",
+      "electrochem.contact_resistance",
+      "electrochem.ecsa.beta_ice"
+    ],
+    "tag": "macro"
+  },
+  {
+    "name": "huo2019_literal",
+    "version": "macro-v1-huo2019-literal",
+    "description": "Strict Huo (2019) direct-prediction baseline with exact discontinuous 4-branch Eq. 11.",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "macro"
+  },
+  {
+    "name": "standard",
+    "version": "macro-v1",
+    "description": "General 1D cold-start baseline (Jiao & Li 2009 / Motupally 2000 lineage) with C2-regularized ionomer diffusivity at lambda = 2.",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "macro"
+  },
+  {
+    "name": "standard_calibrated",
+    "version": "macro-v1-cal",
+    "description": "3-DOF calibrated preset against Tajiri et al. (2007) Fig. 4 isothermal/cold-start data.",
+    "is_calibrated": true,
+    "calibration_dof": [
+      "electrochem.cathode.a_j0_ref",
+      "electrochem.contact_resistance",
+      "electrochem.ecsa.beta_ice"
+    ],
+    "tag": "macro"
+  },
+  {
+    "name": "standard_literal",
+    "version": "macro-v1-literal",
+    "description": "Standard baseline with literal discontinuous 2-branch ionomer diffusivity at lambda = 2.",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "macro"
+  },
+  {
+    "name": "tajiri2007_minus20c_calibrated",
+    "version": "macro-v1-huo2019-cal20",
+    "description": "2-DOF subzero (-20 C) calibrated preset on Huo (2019) Table 1 MEA against Tajiri et al. (2007) Fig. 3 & Fig. 9 (valid near -20 C cold-start only).",
+    "is_calibrated": true,
+    "calibration_dof": [
+      "electrochem.cathode.alpha",
+      "electrochem.cathode.a_j0_ref"
+    ],
+    "tag": "macro"
+  },
+  {
+    "name": "tajiri2007_supercooled",
+    "version": "macro-v1-sc",
+    "description": "Full mechanistic cold-start preset enabling Darcy gas pressure, decoupled Murphy-Koop liquid/ice p_sat, Robin vapor BCs, and supercooled trigger.",
+    "is_calibrated": false,
+    "calibration_dof": [],
+    "tag": "macro"
+  }
+]

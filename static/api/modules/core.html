@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>pemfrost.core &#8212; pemfrost 0.1.0.dev0 API</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/api_custom.css?v=294307cb" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../_static/documentation_options.js?v=afeeb49e"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=fd10adb8"></script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'modules/core';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="canonical" href="https://jaywillow0.github.io/pemfrost-site/api/modules/core.html" />
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="pemfrost.physics" href="physics.html" />
+    <link rel="prev" title="pemfrost API Reference" href="../index.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.1.0.dev0" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">pemfrost API</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    pemfrost.core
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="physics.html">
+    pemfrost.physics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="presets.html">
+    pemfrost.presets
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="macro.html">
+    pemfrost.macro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="micro.html">
+    pemfrost.micro
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="bridge.html">
+    pemfrost.bridge
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="diagnostics.html">
+    pemfrost.diagnostics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="benchmarks.html">
+    pemfrost.benchmarks
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="viz.html">
+    pemfrost.viz
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/">
+    ← Website
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/docs/">
+    Docs
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/examples/">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://jaywillow0.github.io/pemfrost-site/references/">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/JayWillow0/pemfrost" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"></div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis"><code class="docutils literal notranslate"><span class="pre">pemfrost.core</span></code></span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="module-pemfrost.core">
+<span id="pemfrost-core"></span><h1><code class="docutils literal notranslate"><span class="pre">pemfrost.core</span></code><a class="headerlink" href="#module-pemfrost.core" title="Link to this heading">#</a></h1>
+<p>Core infrastructure for pemfrost (NumPy/SciPy only).</p>
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.BoundsError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">BoundsError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#BoundsError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.BoundsError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.ParameterError" title="pemfrost.core.exceptions.ParameterError"><code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterError</span></code></a></p>
+<p>Raised when a numeric parameter violates its admissible bounds.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">BudgetReport</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">water_rel_residual</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">species_rel_residuals</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">energy_rel_residual</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">charge_rel_residual</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">details</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#BudgetReport"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.BudgetReport" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Conservation audit report attached to every macro simulation.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport.water_rel_residual">
+<span class="sig-name descname"><span class="pre">water_rel_residual</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.core.BudgetReport.water_rel_residual" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport.species_rel_residuals">
+<span class="sig-name descname"><span class="pre">species_rel_residuals</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.BudgetReport.species_rel_residuals" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport.energy_rel_residual">
+<span class="sig-name descname"><span class="pre">energy_rel_residual</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.core.BudgetReport.energy_rel_residual" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport.charge_rel_residual">
+<span class="sig-name descname"><span class="pre">charge_rel_residual</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.core.BudgetReport.charge_rel_residual" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.BudgetReport.details">
+<span class="sig-name descname"><span class="pre">details</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.BudgetReport.details" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.ConservationError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">ConservationError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#ConservationError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ConservationError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when a mandatory conservation identity is violated.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.DomainGuardError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">DomainGuardError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#DomainGuardError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.DomainGuardError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when a state leaves its physical validity domain.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.OptionalDependencyError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">OptionalDependencyError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#OptionalDependencyError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.OptionalDependencyError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when an optional extra (e.g. <code class="docutils literal notranslate"><span class="pre">[macro]</span></code>) is not installed.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">ParameterError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#ParameterError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when a parameter key, input form, or definition is invalid.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">ParameterSet</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">specs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">values</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sources</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Mapping</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>, <code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code>[<code class="xref py py-obj docutils literal notranslate"><span class="pre">Any</span></code>, …] | <code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>, <code class="xref py py-obj docutils literal notranslate"><span class="pre">Any</span></code>] | <code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[…], <code class="xref py py-obj docutils literal notranslate"><span class="pre">Any</span></code>] | <a class="reference internal" href="#pemfrost.core.Tabulated1D" title="pemfrost.core.tabulated.Tabulated1D"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tabulated1D</span></code></a> | <a class="reference internal" href="#pemfrost.core.Tabulated2D" title="pemfrost.core.tabulated.Tabulated2D"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tabulated2D</span></code></a>]</p>
+<p>Immutable mapping of parameter keys to validated four-form values.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.spec">
+<span class="sig-name descname"><span class="pre">spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.spec"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.spec" title="Link to this definition">#</a></dt>
+<dd><p>Return the <a class="reference internal" href="#pemfrost.core.ParameterSpec" title="pemfrost.core.ParameterSpec"><code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterSpec</span></code></a> for <code class="docutils literal notranslate"><span class="pre">key</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.specs">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">specs</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Mapping</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.ParameterSpec" title="pemfrost.core.parameters.ParameterSpec"><span class="pre">ParameterSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.ParameterSet.specs" title="Link to this definition">#</a></dt>
+<dd><p>Read-only view of parameter specifications.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.source">
+<span class="sig-name descname"><span class="pre">source</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.source"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.source" title="Link to this definition">#</a></dt>
+<dd><p>Return the provenance/citation string for <code class="docutils literal notranslate"><span class="pre">key</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.with_overrides">
+<span class="sig-name descname"><span class="pre">with_overrides</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">overrides</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sources</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.with_overrides"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.with_overrides" title="Link to this definition">#</a></dt>
+<dd><p>Return a new <a class="reference internal" href="#pemfrost.core.ParameterSet" title="pemfrost.core.ParameterSet"><code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterSet</span></code></a> with validated overrides applied.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.get_constant">
+<span class="sig-name descname"><span class="pre">get_constant</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.get_constant"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.get_constant" title="Link to this definition">#</a></dt>
+<dd><p>Return a numeric scalar value for <code class="docutils literal notranslate"><span class="pre">key</span></code>, raising if non-numeric.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.resolve">
+<span class="sig-name descname"><span class="pre">resolve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.resolve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.resolve" title="Link to this definition">#</a></dt>
+<dd><p>Resolve named correlations to callables; return other forms directly.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.evaluate">
+<span class="sig-name descname"><span class="pre">evaluate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.evaluate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.evaluate" title="Link to this definition">#</a></dt>
+<dd><p>Uniformly evaluate any of the 4 parameter forms for <code class="docutils literal notranslate"><span class="pre">key</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.to_manifest_dict">
+<span class="sig-name descname"><span class="pre">to_manifest_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.to_manifest_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.to_manifest_dict" title="Link to this definition">#</a></dt>
+<dd><p>Serialize all resolved parameters with SI units and source provenance.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSet.config_hash">
+<span class="sig-name descname"><span class="pre">config_hash</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSet.config_hash"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSet.config_hash" title="Link to this definition">#</a></dt>
+<dd><p>Return deterministic SHA-256 hash of resolved parameter values.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">ParameterSpec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">description</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bounds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(None,</span> <span class="pre">None)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'assumption'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tag</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'shared'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSpec"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSpec" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Metadata schema for a single parameter or extension point.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.key">
+<span class="sig-name descname"><span class="pre">key</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.key" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.unit">
+<span class="sig-name descname"><span class="pre">unit</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.unit" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.description">
+<span class="sig-name descname"><span class="pre">description</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.description" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.default">
+<span class="sig-name descname"><span class="pre">default</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">bool</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">Any</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.Tabulated1D" title="pemfrost.core.tabulated.Tabulated1D"><span class="pre">Tabulated1D</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.Tabulated2D" title="pemfrost.core.tabulated.Tabulated2D"><span class="pre">Tabulated2D</span></a></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.default" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.bounds">
+<span class="sig-name descname"><span class="pre">bounds</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">(None,</span> <span class="pre">None)</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.bounds" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.source">
+<span class="sig-name descname"><span class="pre">source</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'assumption'</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.source" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.tag">
+<span class="sig-name descname"><span class="pre">tag</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'shared'</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.tag" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.category">
+<span class="sig-name descname"><span class="pre">category</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.core.ParameterSpec.category" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.ParameterSpec.validate">
+<span class="sig-name descname"><span class="pre">validate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/parameters.html#ParameterSpec.validate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ParameterSpec.validate" title="Link to this definition">#</a></dt>
+<dd><p>Validate <code class="docutils literal notranslate"><span class="pre">value</span></code> against the schema type and numeric bounds.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.PemfrostError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">PemfrostError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#PemfrostError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.PemfrostError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Exception</span></code></p>
+<p>Base exception for all pemfrost errors.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.RegistryError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">RegistryError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#RegistryError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.RegistryError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when a correlation or preset lookup/registration fails.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">RunManifest</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pemfrost_version</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_protocol</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">python_version</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">platform_info</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dependencies</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resolved_parameters</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closures</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solver_options</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">config_hash</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">calibration_status</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'direct_prediction'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_hashes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#RunManifest"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.RunManifest" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Full provenance record attached to every pemfrost simulation result.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.pemfrost_version">
+<span class="sig-name descname"><span class="pre">pemfrost_version</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.pemfrost_version" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.model_protocol">
+<span class="sig-name descname"><span class="pre">model_protocol</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.model_protocol" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.python_version">
+<span class="sig-name descname"><span class="pre">python_version</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.python_version" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.platform_info">
+<span class="sig-name descname"><span class="pre">platform_info</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.platform_info" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.dependencies">
+<span class="sig-name descname"><span class="pre">dependencies</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.RunManifest.dependencies" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.resolved_parameters">
+<span class="sig-name descname"><span class="pre">resolved_parameters</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.RunManifest.resolved_parameters" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.closures">
+<span class="sig-name descname"><span class="pre">closures</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.RunManifest.closures" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.solver_options">
+<span class="sig-name descname"><span class="pre">solver_options</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.RunManifest.solver_options" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.config_hash">
+<span class="sig-name descname"><span class="pre">config_hash</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.config_hash" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.seed">
+<span class="sig-name descname"><span class="pre">seed</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.seed" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.calibration_status">
+<span class="sig-name descname"><span class="pre">calibration_status</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'direct_prediction'</span></span><a class="headerlink" href="#pemfrost.core.RunManifest.calibration_status" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.output_hashes">
+<span class="sig-name descname"><span class="pre">output_hashes</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.RunManifest.output_hashes" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.create">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">create</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">model_protocol</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resolved_parameters</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closures</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">solver_options</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">config_hash</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">calibration_status</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'direct_prediction'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_hashes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#RunManifest.create"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.RunManifest.create" title="Link to this definition">#</a></dt>
+<dd><p>Construct a <a class="reference internal" href="#pemfrost.core.RunManifest" title="pemfrost.core.RunManifest"><code class="xref py py-class docutils literal notranslate"><span class="pre">RunManifest</span></code></a> populated with runtime environment versions.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#RunManifest.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.RunManifest.to_dict" title="Link to this definition">#</a></dt>
+<dd><p>Serialize the run manifest to a plain dictionary.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.RunManifest.to_json">
+<span class="sig-name descname"><span class="pre">to_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">indent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#RunManifest.to_json"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.RunManifest.to_json" title="Link to this definition">#</a></dt>
+<dd><p>Serialize the run manifest to a deterministic pretty-printed JSON string.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">SimulationResult</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">times_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_centers_m</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fields</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">scalars</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">termination</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">budget</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">manifest</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">wall_time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">convergence</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'not_established_by_single_run'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#SimulationResult"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.SimulationResult" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Standard container for macroscale time-series simulation outputs.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.times_s">
+<span class="sig-name descname"><span class="pre">times_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.times_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.x_centers_m">
+<span class="sig-name descname"><span class="pre">x_centers_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.x_centers_m" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.fields">
+<span class="sig-name descname"><span class="pre">fields</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">ndarray</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.fields" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.scalars">
+<span class="sig-name descname"><span class="pre">scalars</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">ndarray</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.scalars" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.termination">
+<span class="sig-name descname"><span class="pre">termination</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.TerminationInfo" title="pemfrost.core.manifest.TerminationInfo"><span class="pre">TerminationInfo</span></a></span><a class="headerlink" href="#pemfrost.core.SimulationResult.termination" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.budget">
+<span class="sig-name descname"><span class="pre">budget</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.BudgetReport" title="pemfrost.core.manifest.BudgetReport"><span class="pre">BudgetReport</span></a></span><a class="headerlink" href="#pemfrost.core.SimulationResult.budget" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.manifest">
+<span class="sig-name descname"><span class="pre">manifest</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#pemfrost.core.RunManifest" title="pemfrost.core.manifest.RunManifest"><span class="pre">RunManifest</span></a></span><a class="headerlink" href="#pemfrost.core.SimulationResult.manifest" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.wall_time_s">
+<span class="sig-name descname"><span class="pre">wall_time_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.wall_time_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.SimulationResult.convergence">
+<span class="sig-name descname"><span class="pre">convergence</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'not_established_by_single_run'</span></span><a class="headerlink" href="#pemfrost.core.SimulationResult.convergence" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="pemfrost.core.SolverConvergenceError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">SolverConvergenceError</span></span><a class="reference internal" href="../_modules/pemfrost/core/exceptions.html#SolverConvergenceError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.SolverConvergenceError" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#pemfrost.core.PemfrostError" title="pemfrost.core.exceptions.PemfrostError"><code class="xref py py-class docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></p>
+<p>Raised when an algebraic initialization or DAE integration step fails.</p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">Tabulated1D</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">interp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'pchip'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extrapolate</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'clamp'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'tabulated_1d'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/tabulated.html#Tabulated1D"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.Tabulated1D" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Monotonicity- or C2-preserving 1D tabulated curve.</p>
+<p>Evaluates via SciPy on NumPy/float inputs and via exact piecewise cubic
+Hermite polynomials (for <code class="docutils literal notranslate"><span class="pre">&quot;pchip&quot;</span></code> / <code class="docutils literal notranslate"><span class="pre">&quot;cubic&quot;</span></code>) or piecewise linear
+interpolation on CasADi symbolic inputs, guaranteeing identical values
+and smooth derivatives across <code class="docutils literal notranslate"><span class="pre">SX</span></code>, <code class="docutils literal notranslate"><span class="pre">MX</span></code>, and NumPy.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.x">
+<span class="sig-name descname"><span class="pre">x</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.Tabulated1D.x" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.y">
+<span class="sig-name descname"><span class="pre">y</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.Tabulated1D.y" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.interp">
+<span class="sig-name descname"><span class="pre">interp</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'pchip'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'cubic'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'linear'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'pchip'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated1D.interp" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.extrapolate">
+<span class="sig-name descname"><span class="pre">extrapolate</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'clamp'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'linear'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'clamp'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated1D.extrapolate" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'tabulated_1d'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated1D.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.is_monotone">
+<span class="sig-name descname"><span class="pre">is_monotone</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">direction</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'increasing'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/tabulated.html#Tabulated1D.is_monotone"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.Tabulated1D.is_monotone" title="Link to this definition">#</a></dt>
+<dd><p>Check whether the tabulated data (and spline) is monotone.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated1D.content_hash">
+<span class="sig-name descname"><span class="pre">content_hash</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/tabulated.html#Tabulated1D.content_hash"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.Tabulated1D.content_hash" title="Link to this definition">#</a></dt>
+<dd><p>Return a deterministic 16-character SHA-256 digest of the 1D table.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">Tabulated2D</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">z</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">interp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'bicubic'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extrapolate</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'clamp'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'tabulated_2d'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/tabulated.html#Tabulated2D"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.Tabulated2D" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>2D tabulated surface (bicubic or bilinear) over a rectilinear grid.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.x">
+<span class="sig-name descname"><span class="pre">x</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.x" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.y">
+<span class="sig-name descname"><span class="pre">y</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.y" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.z">
+<span class="sig-name descname"><span class="pre">z</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">ndarray</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.z" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.interp">
+<span class="sig-name descname"><span class="pre">interp</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'bicubic'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'linear'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'bicubic'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.interp" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.extrapolate">
+<span class="sig-name descname"><span class="pre">extrapolate</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'clamp'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'linear'</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'clamp'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.extrapolate" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.name">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'tabulated_2d'</span></span><a class="headerlink" href="#pemfrost.core.Tabulated2D.name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="pemfrost.core.Tabulated2D.content_hash">
+<span class="sig-name descname"><span class="pre">content_hash</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/tabulated.html#Tabulated2D.content_hash"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.Tabulated2D.content_hash" title="Link to this definition">#</a></dt>
+<dd><p>Return a deterministic 16-character SHA-256 digest of the 2D table.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">TerminationInfo</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">status</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">classification</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">event_name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time_s</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">message</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/manifest.html#TerminationInfo"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.TerminationInfo" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Explicit classification of why a simulation stopped.</p>
+<p>Strictly separates numerical outcomes (step failure, budget exhaustion) from
+physical events (voltage cutoff, pore blockage, thermal startup) and
+validity-domain guard triggers.</p>
+<dl class="field-list simple">
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo.status">
+<span class="sig-name descname"><span class="pre">status</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.TerminationInfo.status" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo.classification">
+<span class="sig-name descname"><span class="pre">classification</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Literal</span><span class="p"><span class="pre">[</span></span><span class="s"><span class="pre">'physical'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'domain_guard'</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="s"><span class="pre">'numerical'</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#pemfrost.core.TerminationInfo.classification" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo.event_name">
+<span class="sig-name descname"><span class="pre">event_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#pemfrost.core.TerminationInfo.event_name" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo.time_s">
+<span class="sig-name descname"><span class="pre">time_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#pemfrost.core.TerminationInfo.time_s" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="pemfrost.core.TerminationInfo.message">
+<span class="sig-name descname"><span class="pre">message</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#pemfrost.core.TerminationInfo.message" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.get_correlation">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">get_correlation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">category</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#get_correlation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.get_correlation" title="Link to this definition">#</a></dt>
+<dd><p>Look up a registered correlation by <code class="docutils literal notranslate"><span class="pre">(category,</span> <span class="pre">name)</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.get_preset">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">get_preset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#get_preset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.get_preset" title="Link to this definition">#</a></dt>
+<dd><p>Return the registered preset factory for <code class="docutils literal notranslate"><span class="pre">name</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.list_correlations">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">list_correlations</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">category</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#list_correlations"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.list_correlations" title="Link to this definition">#</a></dt>
+<dd><p>Return sorted <code class="docutils literal notranslate"><span class="pre">(category,</span> <span class="pre">name)</span></code> pairs registered in the correlation registry.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.list_presets">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">list_presets</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#list_presets"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.list_presets" title="Link to this definition">#</a></dt>
+<dd><p>Return sorted names of all registered presets.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.register_correlation">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">register_correlation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">category</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#register_correlation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.register_correlation" title="Link to this definition">#</a></dt>
+<dd><p>Register a named physics correlation under <code class="docutils literal notranslate"><span class="pre">(category,</span> <span class="pre">name)</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.register_preset">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.</span></span><span class="sig-name descname"><span class="pre">register_preset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/registry.html#register_preset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.register_preset" title="Link to this definition">#</a></dt>
+<dd><p>Register a preset factory under <code class="docutils literal notranslate"><span class="pre">name</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<section id="module-pemfrost.core.ops">
+<span id="pemfrost-core-ops"></span><h2><code class="docutils literal notranslate"><span class="pre">pemfrost.core.ops</span></code><a class="headerlink" href="#module-pemfrost.core.ops" title="Link to this heading">#</a></h2>
+<p>Unified math operator layer dispatching cleanly to NumPy or CasADi.</p>
+<p>All constitutive laws in <a class="reference internal" href="physics.html#module-pemfrost.physics" title="pemfrost.physics"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pemfrost.physics</span></code></a> use functions from this module
+so a single implementation serves both symbolic automatic differentiation in
+<a class="reference internal" href="macro.html#module-pemfrost.macro" title="pemfrost.macro"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pemfrost.macro</span></code></a> (CasADi <code class="docutils literal notranslate"><span class="pre">SX</span></code>/<code class="docutils literal notranslate"><span class="pre">MX</span></code>/<code class="docutils literal notranslate"><span class="pre">DM</span></code>) and array execution in
+<a class="reference internal" href="micro.html#module-pemfrost.micro" title="pemfrost.micro"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pemfrost.micro</span></code></a> or diagnostics (NumPy / Python floats).</p>
+<p>CasADi is never imported eagerly: dispatch checks <code class="docutils literal notranslate"><span class="pre">sys.modules.get(&quot;casadi&quot;)</span></code>
+so NumPy-only users can import and use <code class="docutils literal notranslate"><span class="pre">pemfrost</span></code> without CasADi installed.</p>
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.is_casadi">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">is_casadi</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#is_casadi"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.is_casadi" title="Link to this definition">#</a></dt>
+<dd><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> if any argument is a CasADi symbolic/matrix expression.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.exp">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">exp</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#exp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.exp" title="Link to this definition">#</a></dt>
+<dd><p>Exponential function <span class="math notranslate nohighlight">\(e^x\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.log">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">log</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#log"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.log" title="Link to this definition">#</a></dt>
+<dd><p>Natural logarithm <span class="math notranslate nohighlight">\(\ln(x)\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.log10">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">log10</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#log10"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.log10" title="Link to this definition">#</a></dt>
+<dd><p>Base-10 logarithm <span class="math notranslate nohighlight">\(\log_{10}(x)\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.sqrt">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">sqrt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#sqrt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.sqrt" title="Link to this definition">#</a></dt>
+<dd><p>Square root <span class="math notranslate nohighlight">\(\sqrt{x}\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.sinh">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">sinh</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#sinh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.sinh" title="Link to this definition">#</a></dt>
+<dd><p>Hyperbolic sine.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.cosh">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">cosh</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#cosh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.cosh" title="Link to this definition">#</a></dt>
+<dd><p>Hyperbolic cosine.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.tanh">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">tanh</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#tanh"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.tanh" title="Link to this definition">#</a></dt>
+<dd><p>Hyperbolic tangent.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.cos">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">cos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#cos"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.cos" title="Link to this definition">#</a></dt>
+<dd><p>Cosine (argument in radians).</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.sin">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">sin</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#sin"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.sin" title="Link to this definition">#</a></dt>
+<dd><p>Sine (argument in radians).</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.abs">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">abs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#abs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.abs" title="Link to this definition">#</a></dt>
+<dd><p>Absolute value <span class="math notranslate nohighlight">\(|x|\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.maximum">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">maximum</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#maximum"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.maximum" title="Link to this definition">#</a></dt>
+<dd><p>Elementwise maximum of <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.minimum">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">minimum</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#minimum"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.minimum" title="Link to this definition">#</a></dt>
+<dd><p>Elementwise minimum of <code class="docutils literal notranslate"><span class="pre">a</span></code> and <code class="docutils literal notranslate"><span class="pre">b</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.clip">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">clip</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">low</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">high</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#clip"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.clip" title="Link to this definition">#</a></dt>
+<dd><p>Elementwise clamp of <code class="docutils literal notranslate"><span class="pre">x</span></code> to <code class="docutils literal notranslate"><span class="pre">[low,</span> <span class="pre">high]</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.where">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">where</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cond</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_true</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_false</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#where"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.where" title="Link to this definition">#</a></dt>
+<dd><p>Elementwise conditional selection without Python branching.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.power">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">power</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exponent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#power"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.power" title="Link to this definition">#</a></dt>
+<dd><p>Elementwise power <span class="math notranslate nohighlight">\(\text{base}^{\text{exponent}}\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.smooth_pos">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">smooth_pos</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">eps</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-12</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#smooth_pos"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.smooth_pos" title="Link to this definition">#</a></dt>
+<dd><p>C-infinity positive-part approximation.</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{smooth\_pos}(x, \varepsilon) = \frac{1}{2}\left(x + \sqrt{x^2 + \varepsilon^2}\right)\]</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>x</strong> (<em>float</em><em>, </em><em>ndarray</em><em>, or </em><em>CasADi expression</em>) – Input value.</p></li>
+<li><p><strong>eps</strong> (<em>float</em><em>, </em><em>optional</em>) – Regularization scale (must be <code class="docutils literal notranslate"><span class="pre">&gt;=</span> <span class="pre">0</span></code>). Defaults to <code class="docutils literal notranslate"><span class="pre">1e-12</span></code>.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.smooth_step">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">smooth_step</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#smooth_step"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.smooth_step" title="Link to this definition">#</a></dt>
+<dd><p>C2 quintic smootherstep transitioning from 0 to 1 over <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">width]</span></code>.</p>
+<div class="math notranslate nohighlight">
+\[S(u) = 6u^5 - 15u^4 + 10u^3, \quad u = \mathrm{clip}(x / w, 0, 1)\]</div>
+<p>Satisfies <span class="math notranslate nohighlight">\(S(0)=0, S(1)=1, S'(0)=S'(1)=S''(0)=S''(1)=0\)</span>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.smooth_relu">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">smooth_relu</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-06</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#smooth_relu"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.smooth_relu" title="Link to this definition">#</a></dt>
+<dd><p>C2 zero-exact smooth positive ramp: <code class="docutils literal notranslate"><span class="pre">0</span></code> for <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">&lt;=</span> <span class="pre">0</span></code>, <code class="docutils literal notranslate"><span class="pre">x</span></code> for <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">&gt;=</span> <span class="pre">width</span></code>.</p>
+<div class="math notranslate nohighlight">
+\[\mathrm{smooth\_relu}(x, w) = x \, S(\mathrm{clip}(x / w, 0, 1))\]</div>
+<p>where <span class="math notranslate nohighlight">\(S\)</span> is the C2 quintic smootherstep. Because <span class="math notranslate nohighlight">\(S(0) = S'(0) = 0\)</span>
+and <span class="math notranslate nohighlight">\(S(1) = 1, S'(1) = S''(1) = 0\)</span>, the ramp vanishes identically for
+<span class="math notranslate nohighlight">\(x \le 0\)</span>, equals <span class="math notranslate nohighlight">\(x\)</span> identically for <span class="math notranslate nohighlight">\(x \ge w\)</span>, is strictly
+non-negative and monotone increasing, and is C2 continuous everywhere (avoiding
+the derivative kink of <code class="docutils literal notranslate"><span class="pre">maximum(x,</span> <span class="pre">0)</span></code> in stiff DAE Jacobians).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>x</strong> (<em>float</em><em>, </em><em>ndarray</em><em>, or </em><em>CasADi expression</em>) – Input driving force.</p></li>
+<li><p><strong>width</strong> (<em>float</em><em>, </em><em>optional</em>) – Positive transition width over <code class="docutils literal notranslate"><span class="pre">[0,</span> <span class="pre">width]</span></code> (default <code class="docutils literal notranslate"><span class="pre">1e-6</span></code>).</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.smooth_blend">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">smooth_blend</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">half_width</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">left</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">right</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#smooth_blend"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.smooth_blend" title="Link to this definition">#</a></dt>
+<dd><p>C2 local transition from <code class="docutils literal notranslate"><span class="pre">left</span></code> to <code class="docutils literal notranslate"><span class="pre">right</span></code> across <code class="docutils literal notranslate"><span class="pre">[x0</span> <span class="pre">-</span> <span class="pre">half_width,</span> <span class="pre">x0</span> <span class="pre">+</span> <span class="pre">half_width]</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.smooth_donor">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">smooth_donor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">rate</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">donor_fwd</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">donor_rev</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ref</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rel_eps</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-08</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#smooth_donor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.smooth_donor" title="Link to this definition">#</a></dt>
+<dd><p>Bounded C2 donor-limiting factor for bidirectional phase-change rates.</p>
+<p>Prevents negative inventories without post-step clipping:</p>
+<ul class="simple">
+<li><p>When <code class="docutils literal notranslate"><span class="pre">donor_fwd</span> <span class="pre">&lt;=</span> <span class="pre">0</span></code>, any positive (forward) rate is throttled to
+exactly zero while reverse transfer into <code class="docutils literal notranslate"><span class="pre">donor_fwd</span></code> remains active.</p></li>
+<li><p>When <code class="docutils literal notranslate"><span class="pre">donor_rev</span> <span class="pre">&lt;=</span> <span class="pre">0</span></code>, any negative (reverse) rate is throttled to
+exactly zero while forward transfer into <code class="docutils literal notranslate"><span class="pre">donor_rev</span></code> remains active.</p></li>
+<li><p>When both donors exceed <code class="docutils literal notranslate"><span class="pre">ref</span> <span class="pre">*</span> <span class="pre">rel_eps</span></code>, returns <code class="docutils literal notranslate"><span class="pre">rate</span></code> identically
+with unit Jacobian even across <code class="docutils literal notranslate"><span class="pre">rate</span> <span class="pre">==</span> <span class="pre">0</span></code>.</p></li>
+</ul>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rate</strong> (<em>float</em><em>, </em><em>ndarray</em><em>, or </em><em>CasADi expression</em>) – Unconstrained signed transfer rate [mol/(m^3*s)], positive from
+<code class="docutils literal notranslate"><span class="pre">donor_fwd</span></code> to <code class="docutils literal notranslate"><span class="pre">donor_rev</span></code>.</p></li>
+<li><p><strong>donor_fwd</strong> (<em>float</em><em>, </em><em>ndarray</em><em>, or </em><em>CasADi expression</em>) – Forward donor inventory [mol/m^3].</p></li>
+<li><p><strong>donor_rev</strong> (<em>float</em><em>, </em><em>ndarray</em><em>, or </em><em>CasADi expression</em>) – Reverse donor inventory [mol/m^3].</p></li>
+<li><p><strong>ref</strong> (<em>float</em>) – Reference inventory scale [mol/m^3] (must be positive).</p></li>
+<li><p><strong>rel_eps</strong> (<em>float</em><em>, </em><em>optional</em>) – Relative smoothing band width. Defaults to <code class="docutils literal notranslate"><span class="pre">1e-8</span></code>.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="pemfrost.core.ops.hermite_availability">
+<span class="sig-prename descclassname"><span class="pre">pemfrost.core.ops.</span></span><span class="sig-name descname"><span class="pre">hermite_availability</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">onset</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.95</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/pemfrost/core/ops.html#hermite_availability"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#pemfrost.core.ops.hermite_availability" title="Link to this definition">#</a></dt>
+<dd><p>Bounded C1 Hermite pore-availability ramp vanishing with zero slope at <code class="docutils literal notranslate"><span class="pre">sat</span> <span class="pre">=</span> <span class="pre">1</span></code>.</p>
+<p>Returns <code class="docutils literal notranslate"><span class="pre">1</span></code> for <code class="docutils literal notranslate"><span class="pre">sat</span> <span class="pre">&lt;=</span> <span class="pre">onset</span></code>, smoothly decreases via the cubic Hermite
+polynomial <span class="math notranslate nohighlight">\(1 - (3u^2 - 2u^3)\)</span> over <code class="docutils literal notranslate"><span class="pre">[onset,</span> <span class="pre">1]</span></code>, and equals <code class="docutils literal notranslate"><span class="pre">0</span></code>
+for <code class="docutils literal notranslate"><span class="pre">sat</span> <span class="pre">&gt;=</span> <span class="pre">1</span></code>.</p>
+<dl class="field-list simple">
+</dl>
+</dd></dl>
+
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../index.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">pemfrost API Reference</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="physics.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pemfrost.physics</span></code></p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BoundsError"><code class="docutils literal notranslate"><span class="pre">BoundsError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport"><code class="docutils literal notranslate"><span class="pre">BudgetReport</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport.water_rel_residual"><code class="docutils literal notranslate"><span class="pre">BudgetReport.water_rel_residual</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport.species_rel_residuals"><code class="docutils literal notranslate"><span class="pre">BudgetReport.species_rel_residuals</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport.energy_rel_residual"><code class="docutils literal notranslate"><span class="pre">BudgetReport.energy_rel_residual</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport.charge_rel_residual"><code class="docutils literal notranslate"><span class="pre">BudgetReport.charge_rel_residual</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.BudgetReport.details"><code class="docutils literal notranslate"><span class="pre">BudgetReport.details</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ConservationError"><code class="docutils literal notranslate"><span class="pre">ConservationError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.DomainGuardError"><code class="docutils literal notranslate"><span class="pre">DomainGuardError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.OptionalDependencyError"><code class="docutils literal notranslate"><span class="pre">OptionalDependencyError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterError"><code class="docutils literal notranslate"><span class="pre">ParameterError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet"><code class="docutils literal notranslate"><span class="pre">ParameterSet</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.spec"><code class="docutils literal notranslate"><span class="pre">ParameterSet.spec()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.specs"><code class="docutils literal notranslate"><span class="pre">ParameterSet.specs</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.source"><code class="docutils literal notranslate"><span class="pre">ParameterSet.source()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.with_overrides"><code class="docutils literal notranslate"><span class="pre">ParameterSet.with_overrides()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.get_constant"><code class="docutils literal notranslate"><span class="pre">ParameterSet.get_constant()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.resolve"><code class="docutils literal notranslate"><span class="pre">ParameterSet.resolve()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.evaluate"><code class="docutils literal notranslate"><span class="pre">ParameterSet.evaluate()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.to_manifest_dict"><code class="docutils literal notranslate"><span class="pre">ParameterSet.to_manifest_dict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSet.config_hash"><code class="docutils literal notranslate"><span class="pre">ParameterSet.config_hash()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec"><code class="docutils literal notranslate"><span class="pre">ParameterSpec</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.key"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.key</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.unit"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.unit</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.description"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.description</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.default"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.default</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.bounds"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.bounds</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.source"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.source</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.tag"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.tag</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.category"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.category</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ParameterSpec.validate"><code class="docutils literal notranslate"><span class="pre">ParameterSpec.validate()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.PemfrostError"><code class="docutils literal notranslate"><span class="pre">PemfrostError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RegistryError"><code class="docutils literal notranslate"><span class="pre">RegistryError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest"><code class="docutils literal notranslate"><span class="pre">RunManifest</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.pemfrost_version"><code class="docutils literal notranslate"><span class="pre">RunManifest.pemfrost_version</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.model_protocol"><code class="docutils literal notranslate"><span class="pre">RunManifest.model_protocol</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.python_version"><code class="docutils literal notranslate"><span class="pre">RunManifest.python_version</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.platform_info"><code class="docutils literal notranslate"><span class="pre">RunManifest.platform_info</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.dependencies"><code class="docutils literal notranslate"><span class="pre">RunManifest.dependencies</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.resolved_parameters"><code class="docutils literal notranslate"><span class="pre">RunManifest.resolved_parameters</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.closures"><code class="docutils literal notranslate"><span class="pre">RunManifest.closures</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.solver_options"><code class="docutils literal notranslate"><span class="pre">RunManifest.solver_options</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.config_hash"><code class="docutils literal notranslate"><span class="pre">RunManifest.config_hash</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.seed"><code class="docutils literal notranslate"><span class="pre">RunManifest.seed</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.calibration_status"><code class="docutils literal notranslate"><span class="pre">RunManifest.calibration_status</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.output_hashes"><code class="docutils literal notranslate"><span class="pre">RunManifest.output_hashes</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.create"><code class="docutils literal notranslate"><span class="pre">RunManifest.create()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.to_dict"><code class="docutils literal notranslate"><span class="pre">RunManifest.to_dict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.RunManifest.to_json"><code class="docutils literal notranslate"><span class="pre">RunManifest.to_json()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult"><code class="docutils literal notranslate"><span class="pre">SimulationResult</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.times_s"><code class="docutils literal notranslate"><span class="pre">SimulationResult.times_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.x_centers_m"><code class="docutils literal notranslate"><span class="pre">SimulationResult.x_centers_m</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.fields"><code class="docutils literal notranslate"><span class="pre">SimulationResult.fields</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.scalars"><code class="docutils literal notranslate"><span class="pre">SimulationResult.scalars</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.termination"><code class="docutils literal notranslate"><span class="pre">SimulationResult.termination</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.budget"><code class="docutils literal notranslate"><span class="pre">SimulationResult.budget</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.manifest"><code class="docutils literal notranslate"><span class="pre">SimulationResult.manifest</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.wall_time_s"><code class="docutils literal notranslate"><span class="pre">SimulationResult.wall_time_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SimulationResult.convergence"><code class="docutils literal notranslate"><span class="pre">SimulationResult.convergence</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.SolverConvergenceError"><code class="docutils literal notranslate"><span class="pre">SolverConvergenceError</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D"><code class="docutils literal notranslate"><span class="pre">Tabulated1D</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.x"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.x</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.y"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.y</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.interp"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.interp</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.extrapolate"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.extrapolate</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.name"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.is_monotone"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.is_monotone()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated1D.content_hash"><code class="docutils literal notranslate"><span class="pre">Tabulated1D.content_hash()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D"><code class="docutils literal notranslate"><span class="pre">Tabulated2D</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.x"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.x</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.y"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.y</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.z"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.z</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.interp"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.interp</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.extrapolate"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.extrapolate</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.name"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.Tabulated2D.content_hash"><code class="docutils literal notranslate"><span class="pre">Tabulated2D.content_hash()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo"><code class="docutils literal notranslate"><span class="pre">TerminationInfo</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo.status"><code class="docutils literal notranslate"><span class="pre">TerminationInfo.status</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo.classification"><code class="docutils literal notranslate"><span class="pre">TerminationInfo.classification</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo.event_name"><code class="docutils literal notranslate"><span class="pre">TerminationInfo.event_name</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo.time_s"><code class="docutils literal notranslate"><span class="pre">TerminationInfo.time_s</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.TerminationInfo.message"><code class="docutils literal notranslate"><span class="pre">TerminationInfo.message</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.get_correlation"><code class="docutils literal notranslate"><span class="pre">get_correlation()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.get_preset"><code class="docutils literal notranslate"><span class="pre">get_preset()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.list_correlations"><code class="docutils literal notranslate"><span class="pre">list_correlations()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.list_presets"><code class="docutils literal notranslate"><span class="pre">list_presets()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.register_correlation"><code class="docutils literal notranslate"><span class="pre">register_correlation()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.register_preset"><code class="docutils literal notranslate"><span class="pre">register_preset()</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-pemfrost.core.ops"><code class="docutils literal notranslate"><span class="pre">pemfrost.core.ops</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.is_casadi"><code class="docutils literal notranslate"><span class="pre">is_casadi()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.exp"><code class="docutils literal notranslate"><span class="pre">exp()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.log"><code class="docutils literal notranslate"><span class="pre">log()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.log10"><code class="docutils literal notranslate"><span class="pre">log10()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.sqrt"><code class="docutils literal notranslate"><span class="pre">sqrt()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.sinh"><code class="docutils literal notranslate"><span class="pre">sinh()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.cosh"><code class="docutils literal notranslate"><span class="pre">cosh()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.tanh"><code class="docutils literal notranslate"><span class="pre">tanh()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.cos"><code class="docutils literal notranslate"><span class="pre">cos()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.sin"><code class="docutils literal notranslate"><span class="pre">sin()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.abs"><code class="docutils literal notranslate"><span class="pre">abs()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.maximum"><code class="docutils literal notranslate"><span class="pre">maximum()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.minimum"><code class="docutils literal notranslate"><span class="pre">minimum()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.clip"><code class="docutils literal notranslate"><span class="pre">clip()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.where"><code class="docutils literal notranslate"><span class="pre">where()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.power"><code class="docutils literal notranslate"><span class="pre">power()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.smooth_pos"><code class="docutils literal notranslate"><span class="pre">smooth_pos()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.smooth_step"><code class="docutils literal notranslate"><span class="pre">smooth_step()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.smooth_relu"><code class="docutils literal notranslate"><span class="pre">smooth_relu()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.smooth_blend"><code class="docutils literal notranslate"><span class="pre">smooth_blend()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.smooth_donor"><code class="docutils literal notranslate"><span class="pre">smooth_donor()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pemfrost.core.ops.hermite_availability"><code class="docutils literal notranslate"><span class="pre">hermite_availability()</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, LiuYang.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+  </p>
+</div>
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>
