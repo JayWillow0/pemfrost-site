@@ -1,0 +1,140 @@
+name: Sync Upstream pemfrost Snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      upstream_ref:
+        description: "Upstream pemfrost branch, tag, or commit SHA to sync"
+        required: true
+        default: "main"
+        type: string
+      skip_sphinx:
+        description: "Skip rebuilding English Sphinx /api/ HTML"
+        required: false
+        default: false
+        type: boolean
+      skip_examples:
+        description: "Skip re-executing and syncing Example Library notebooks"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: "0.166.0"
+    steps:
+      - name: Checkout pemfrostWeb (with Hextra submodule)
+        uses: actions/checkout@v4
+        with:
+          path: pemfrostWeb
+          submodules: recursive
+
+      - name: Clone public upstream pemfrost (read-only)
+        env:
+          UPSTREAM_REF: ${{ inputs.upstream_ref }}
+        run: |
+          git clone --no-checkout https://github.com/JayWillow0/pemfrost.git pemfrost
+          git -C pemfrost fetch --depth 1 origin "${UPSTREAM_REF}" || git -C pemfrost fetch --tags origin
+          git -C pemfrost checkout --detach FETCH_HEAD || git -C pemfrost checkout --detach "${UPSTREAM_REF}"
+          git -C pemfrost log -1 --oneline
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: |
+            pemfrostWeb/requirements.txt
+            pemfrost/pyproject.toml
+
+      - name: Install website toolchain (.venv)
+        working-directory: pemfrostWeb
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install -r requirements.txt
+
+      - name: Install upstream pemfrost runtime (../pemfrost/.venv)
+        working-directory: pemfrost
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install -e ".[macro]" matplotlib
+
+      - name: Run read-only upstream sync pipeline
+        working-directory: pemfrostWeb
+        env:
+          PEMFROST_REPO: "../pemfrost"
+          PEMFROST_PYTHON: "../pemfrost/.venv/bin/python"
+        run: |
+          args=()
+          if [ "${{ inputs.skip_sphinx }}" = "true" ]; then
+            args+=(--skip-sphinx)
+          fi
+          if [ "${{ inputs.skip_examples }}" = "true" ]; then
+            args+=(--skip-examples)
+          fi
+          .venv/bin/python scripts/sync_upstream.py "${args[@]}"
+
+      - name: Read synced upstream metadata
+        id: meta
+        working-directory: pemfrostWeb
+        run: |
+          .venv/bin/python - <<'PY'
+          import os, yaml
+          data = yaml.safe_load(open("data/generated/upstream.yaml", encoding="utf-8"))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"version={data['version']}\n")
+              out.write(f"commit_short={data['commit_short']}\n")
+              out.write(f"param_count={data['param_count']}\n")
+              out.write(f"preset_count={data['preset_count']}\n")
+          PY
+
+      - name: Lint and run contract tests
+        working-directory: pemfrostWeb
+        run: |
+          .venv/bin/ruff check scripts tests
+          .venv/bin/pytest -q
+
+      - name: Install Hugo Extended ${{ env.HUGO_VERSION }}
+        run: |
+          wget -qO hugo.tar.gz "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          tar -xzf hugo.tar.gz hugo
+          sudo mv hugo /usr/local/bin/hugo
+          rm -f hugo.tar.gz
+          hugo version
+
+      - name: Verify strict Hugo build and HTML integrity
+        working-directory: pemfrostWeb
+        run: |
+          hugo --gc --minify --panicOnWarning
+          .venv/bin/python scripts/check_site.py public
+          rm -rf public resources sphinx_api/_build
+
+      - name: Open Pull Request with synced snapshot
+        uses: peter-evans/create-pull-request@v7
+        with:
+          path: pemfrostWeb
+          branch: chore/sync-upstream
+          delete-branch: true
+          commit-message: "chore(sync): sync upstream pemfrost ${{ steps.meta.outputs.version }} (${{ steps.meta.outputs.commit_short }})"
+          title: "chore(sync): sync upstream pemfrost ${{ steps.meta.outputs.version }} (${{ steps.meta.outputs.commit_short }})"
+          body: |
+            Automated read-only snapshot sync from [`JayWillow0/pemfrost`](https://github.com/JayWillow0/pemfrost) (`${{ inputs.upstream_ref }}`).
+
+            - **Version**: `${{ steps.meta.outputs.version }}`
+            - **Upstream commit**: `${{ steps.meta.outputs.commit_short }}`
+            - **Parameters / Presets**: `${{ steps.meta.outputs.param_count }}` / `${{ steps.meta.outputs.preset_count }}`
+            - **Checks passed**: `ruff`, `pytest`, `hugo --gc --minify --panicOnWarning`, `scripts/check_site.py public`
+
+            Review the diff and merge to `main` to trigger GitHub Pages deployment.
