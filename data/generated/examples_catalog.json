@@ -105,6 +105,21 @@
     "thumbnail_src": "examples/07-dynamic-pnm/fig04_dynamic_evolution.webp"
   },
   {
+    "slug": "13-custom-psd-pnm",
+    "level": "L3",
+    "level_label_en": "L3 · Microscale PNM",
+    "level_label_zh": "L3 · 微观孔隙网络",
+    "title_en": "Custom Pore-Size Distributions & Gibbs–Thomson Freezing Suppression",
+    "title_zh": "自定义孔径分布与 Gibbs–Thomson 冰点抑制静态仿真",
+    "summary_en": "Construct 3D catalyst-layer pore networks across all four PoreSizeDistribution kinds (bimodal, truncated Gaussian, log-normal, empirical MIP/FIB-SEM) and quantify how pore-size heterogeneity and Gibbs–Thomson freezing-point depression govern quasi-static freezing, O₂ transport, and Pt deactivation.",
+    "summary_zh": "基于全部四种原生 PoreSizeDistribution（双峰、截断高斯、对数正态与实测经验分布）构建三维催化层孔隙网络，定量对比不同孔径分布叠加 Gibbs–Thomson 纳米孔冰点抑制对静态结冰、氧气输运与 Pt 失活的影响。",
+    "extra": "pemfrost[viz]",
+    "runtime": "~6 s",
+    "mode": "execute",
+    "weight": 75,
+    "thumbnail_src": "examples/13-custom-psd-pnm/fig_psd_freezing_comparison.webp"
+  },
+  {
     "slug": "08-literature-benchmarks",
     "level": "L4",
     "level_label_en": "L4 · Coupling & Benchmarks",

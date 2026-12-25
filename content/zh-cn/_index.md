@@ -12,7 +12,7 @@ hideTitle: true
   </p>
   <div class="pf-hero-actions">
     <a class="pf-btn pf-btn-primary" href="{{< relref "/docs/installation" >}}">安装与快速开始</a>
-    <a class="pf-btn pf-btn-secondary" href="{{< relref "/examples" >}}">浏览案例库（12 个算例）</a>
+    <a class="pf-btn pf-btn-secondary" href="{{< relref "/examples" >}}">浏览案例库（13 个算例）</a>
     <a class="pf-btn pf-btn-secondary" href="/pemfrost-site/api/">Sphinx API 文档 (EN) ↗</a>
     <a class="pf-btn pf-btn-secondary" href="https://github.com/JayWillow0/pemfrost" target="_blank" rel="noopener noreferrer">GitHub 源码仓库 ↗</a>
   </div>
