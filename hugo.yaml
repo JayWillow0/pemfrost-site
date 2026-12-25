@@ -43,8 +43,8 @@ languages:
     params:
       description: "Open-source, extensible Python framework for sub-zero PEM fuel cell cold-start modeling (1D MEA DAE + 3D T2 pore-network microscale)."
       banner:
-        key: "alpha-preview-en"
-        message: "<strong>Alpha Preview (0.1.0.dev0)</strong> — Private pre-release ahead of open-source launch."
+        key: "alpha-oss-en"
+        message: "<strong>Open-Source Alpha (0.1.0.dev0)</strong> — Source code is now public on <a href=\"https://github.com/JayWillow0/pemfrost\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline;\">GitHub</a>; PyPI release coming soon."
     menu:
       main:
         - name: Docs
@@ -81,8 +81,8 @@ languages:
     params:
       description: "面向质子交换膜燃料电池（PEMFC）零下冷启动模拟的开源可扩展 Python 多尺度仿真框架（1D 宏观 DAE + 3D 孔隙网络微观模型）。"
       banner:
-        key: "alpha-preview-zh"
-        message: "<strong>Alpha 预览版（0.1.0.dev0）</strong> — 源码仓库当前处于开源发布前的私仓预览阶段。"
+        key: "alpha-oss-zh"
+        message: "<strong>开源 Alpha（0.1.0.dev0）</strong> — 源码仓库已在 <a href=\"https://github.com/JayWillow0/pemfrost\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline;\">GitHub</a> 公开，支持直接源码 / Colab 安装，PyPI 包即将发布。"
     menu:
       main:
         - name: 文档
@@ -129,6 +129,10 @@ params:
 
   page:
     width: normal
+
+  editURL:
+    enable: true
+    base: "https://github.com/JayWillow0/pemfrost-site/edit/main/content"
 
   math:
     engine: katex

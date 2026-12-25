@@ -37,6 +37,7 @@
   },
   "notebook_download": "examples/08-literature-benchmarks/08-literature-benchmarks.ipynb",
   "script_download": "examples/08-literature-benchmarks/08-literature-benchmarks.py",
+  "colab_url": null,
   "thumbnail_src": "examples/08-literature-benchmarks/fig06_huo_tajiri.webp",
   "artifact_hashes": {
     "fig06_huo_tajiri.webp": "59178189160875f4",

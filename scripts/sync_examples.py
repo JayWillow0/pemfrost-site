@@ -29,6 +29,8 @@ NOTEBOOKS_DIR = WEB_ROOT / "notebooks"
 DATA_EXAMPLES_DIR = WEB_ROOT / "data" / "examples"
 STATIC_EXAMPLES_DIR = WEB_ROOT / "static" / "examples"
 CONTENT_EN_EXAMPLES_DIR = WEB_ROOT / "content" / "en" / "examples"
+SITE_REPO_SLUG = "JayWillow0/pemfrost-site"
+UPSTREAM_GIT_URL = "https://github.com/JayWillow0/pemfrost.git"
 
 _CELL_RUNNER_SCRIPT = r"""
 import contextlib
@@ -201,6 +203,7 @@ def generate_english_page(slug: str, meta: dict[str, Any], nb: nbformat.Notebook
         "description": meta["summary_en"],
         "weight": int(meta["weight"]),
         "math": bool(meta.get("math", True)),
+        "editURL": f"https://github.com/{SITE_REPO_SLUG}/blob/main/notebooks/{slug}/notebook.ipynb",
         "params": {
             "level": meta["level"],
             "level_label": meta["level_label_en"],
@@ -417,6 +420,25 @@ def _run_cached_artifact_notebook(
     return cells_data, out_nb, artifact_hashes
 
 
+def _inject_colab_setup_cell(nb: nbformat.NotebookNode, meta: dict[str, Any]) -> nbformat.NotebookNode:
+    """Prepend a Colab-only guarded install cell for downloadable executable notebooks."""
+    extra_spec = str(meta.get("extra", ""))
+    pkg_spec = (
+        f"pemfrost[macro] @ git+{UPSTREAM_GIT_URL}"
+        if "macro" in extra_spec
+        else f"pemfrost @ git+{UPSTREAM_GIT_URL}"
+    )
+    setup_code = (
+        "# Auto-install pemfrost when opened in Google Colab (skipped automatically in local environments)\n"
+        "import sys\n"
+        'if "google.colab" in sys.modules:\n'
+        f'    !pip install -q "{pkg_spec}" matplotlib\n'
+    )
+    cloned = nbformat.from_dict(json.loads(nbformat.writes(nb)))
+    cloned.cells.insert(0, nbformat.v4.new_code_cell(setup_code, metadata={"pemfrost_colab_setup": True}))
+    return cloned
+
+
 def sync_all_examples(*, skip_execute: bool = False) -> list[dict[str, Any]]:
     """Synchronize all Example Library notebooks into ``data/examples``, ``static/examples``, and EN pages."""
     pemfrost_repo, pemfrost_py = resolve_upstream_paths()
@@ -457,17 +479,25 @@ def sync_all_examples(*, skip_execute: bool = False) -> list[dict[str, Any]]:
             else:
                 raise ValueError(f"Unsupported example mode '{mode}' in {case_dir / 'meta.yaml'}")
 
-            # Write downloadable .ipynb and .py into static/examples/<slug>/
-            nbformat.write(out_nb, static_case_dir / f"{slug}.ipynb")
+            # Write downloadable .ipynb (with guarded Colab setup cell for execute cases) and .py
+            export_nb = _inject_colab_setup_cell(out_nb, meta) if mode == "execute" else out_nb
+            nbformat.write(export_nb, static_case_dir / f"{slug}.ipynb")
             (static_case_dir / f"{slug}.py").write_text(
                 export_script_from_notebook(nb, meta), encoding="utf-8"
             )
+
+        colab_url = (
+            f"https://colab.research.google.com/github/{SITE_REPO_SLUG}/blob/main/static/examples/{slug}/{slug}.ipynb"
+            if mode == "execute"
+            else None
+        )
 
         payload = {
             "slug": slug,
             "meta": meta,
             "notebook_download": f"examples/{slug}/{slug}.ipynb",
             "script_download": f"examples/{slug}/{slug}.py",
+            "colab_url": colab_url,
             "thumbnail_src": f"examples/{slug}/{meta['thumbnail']}",
             "artifact_hashes": artifact_hashes,
             "cells": cells_data,

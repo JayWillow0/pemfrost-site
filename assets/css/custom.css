@@ -64,10 +64,30 @@
 }
 
 /* Center docs/example main content cleanly without hugging the left edge */
+article {
+  min-width: 0;
+  max-width: 100%;
+}
+
 article > main#content.hextra-max-content-width {
   max-width: 58rem;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Prevent wide KaTeX equations and Markdown tables from overflowing mobile viewports */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 0.2rem 0;
+}
+
+main#content .content > table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
 }
 
 /* --- Scientific Hero & Architecture Block --- */
@@ -329,6 +349,23 @@ article > main#content.hextra-max-content-width {
 .pf-nb-dl-btn:hover {
   background: var(--pf-primary-soft);
   border-color: var(--pf-primary);
+}
+
+.pf-nb-colab-btn {
+  background: rgba(249, 115, 22, 0.1);
+  border-color: rgba(234, 88, 12, 0.35);
+  color: #c2410c !important;
+}
+
+.dark .pf-nb-colab-btn {
+  background: rgba(251, 146, 60, 0.14);
+  border-color: rgba(251, 146, 60, 0.42);
+  color: #fdba74 !important;
+}
+
+.pf-nb-colab-btn:hover {
+  background: rgba(249, 115, 22, 0.18);
+  border-color: #ea580c;
 }
 
 /* --- Jupyter Notebook In/Out Cells --- */

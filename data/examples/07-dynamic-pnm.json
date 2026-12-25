@@ -34,6 +34,7 @@
   },
   "notebook_download": "examples/07-dynamic-pnm/07-dynamic-pnm.ipynb",
   "script_download": "examples/07-dynamic-pnm/07-dynamic-pnm.py",
+  "colab_url": null,
   "thumbnail_src": "examples/07-dynamic-pnm/fig04_dynamic_evolution.webp",
   "artifact_hashes": {
     "fig04_dynamic_evolution.webp": "e1093f819190be18",

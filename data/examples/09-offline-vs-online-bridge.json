@@ -50,6 +50,7 @@
   },
   "notebook_download": "examples/09-offline-vs-online-bridge/09-offline-vs-online-bridge.ipynb",
   "script_download": "examples/09-offline-vs-online-bridge/09-offline-vs-online-bridge.py",
+  "colab_url": null,
   "thumbnail_src": "examples/09-offline-vs-online-bridge/fig07_online_comparison.webp",
   "artifact_hashes": {
     "fig07_online_comparison.webp": "8a4480e796e07d34",

@@ -50,6 +50,7 @@
   },
   "notebook_download": "examples/12-ablation-and-design/12-ablation-and-design.ipynb",
   "script_download": "examples/12-ablation-and-design/12-ablation-and-design.py",
+  "colab_url": null,
   "thumbnail_src": "examples/12-ablation-and-design/fig10_microstructure_design.webp",
   "artifact_hashes": {
     "fig11_physics_ablation.webp": "cd65cc2fc1093447",

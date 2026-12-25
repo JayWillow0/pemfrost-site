@@ -20,6 +20,7 @@
   },
   "notebook_download": "examples/04-custom-diffusivity/04-custom-diffusivity.ipynb",
   "script_download": "examples/04-custom-diffusivity/04-custom-diffusivity.py",
+  "colab_url": "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/04-custom-diffusivity/04-custom-diffusivity.ipynb",
   "thumbnail_src": "examples/04-custom-diffusivity/fig_custom_diffusivity.webp",
   "artifact_hashes": {},
   "cells": {

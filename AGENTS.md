@@ -24,7 +24,7 @@ Read this file completely before modifying anything. To change a convention, upd
 
 - **Hugo**: Fixed `ghcr.io/gohugoio/hugo:v0.166.0` (`v0.166.0+extended`) local Docker image invoked exclusively through `./scripts/hugo.sh` (CI installs the matching `v0.166.0` extended release).
 - **Theme**: `imfing/hextra` pinned as a Git submodule under `themes/hextra/`. Never edit files inside `themes/hextra/`; override templates or styles in root `layouts/` and `assets/css/custom.css`.
-- **Python**: Local isolated `.venv/` built with Python 3.11 for Sphinx (`sphinx`, `pydata-sphinx-theme`, `sphinx-copybutton`), sync scripts (`pyyaml`, `pillow`, `nbformat`), and checks (`pytest`, `ruff`). Heavy physics packages (`casadi`, `pyvista`) are NOT installed in `pemfrostWeb/.venv`; L1–L2 notebook execution invokes `PEMFROST_PYTHON` read-only.
+- **Python**: Local isolated `.venv/` built with Python 3.11 for Sphinx (`sphinx`, `pydata-sphinx-theme`, `sphinx-copybutton`), sync scripts (`pyyaml`, `pillow`, `nbformat`), and checks (`pytest`, `ruff`). Heavy physics packages (`casadi`, `pyvista`) are NOT installed in `pemfrostWeb/.venv`; executable (`mode: execute`) notebooks invoke `PEMFROST_PYTHON` read-only.
 - **Static & pure**: No runtime backend, database, third-party analytics, comment widgets, or external trackers.
 
 ---
@@ -46,19 +46,19 @@ Read this file completely before modifying anything. To change a convention, upd
 | `scripts/` | Manual | `hugo.sh`, `sync_upstream.py`, `sync_examples.py`, `check_site.py` |
 | `content/en/` | Mixed | English pages (`examples/<case>/index.md` auto-generated from `notebooks/`, others authored) |
 | `content/zh-cn/` | Manual | Chinese pages; examples share identical `{{< nb-cell >}}` payloads with English |
-| `data/generated/` | Generated | Synced snapshots (`upstream.yaml`, `citation.json`, `references.json`, `params.json`, `presets.json`, `changelog.md`) — committed so GitHub Pages builds without private `pemfrost` access |
+| `data/generated/` | Generated | Synced snapshots (`upstream.yaml`, `citation.json`, `references.json`, `params.json`, `presets.json`, `changelog.md`) — committed so GitHub Pages builds remain pure Hugo and self-contained |
 | `data/examples/` | Generated | Structured Notebook cell payloads (`<case>.json`) — committed snapshot |
 | `static/examples/` | Generated | Compressed WebP figures + downloadable `.ipynb` & `.py` — committed snapshot |
 | `static/api/` | Generated | Built English Sphinx `/api/` HTML — committed snapshot |
 | `tests/` | Manual | Unit tests for sync pipeline, data contracts, and repository hygiene |
-| `.github/workflows/` | Manual | Pure Hugo GitHub Pages build & deployment workflow |
+| `.github/workflows/` | Manual | GitHub Pages Hugo deploy workflow (`pages.yml`) and manual cloud upstream sync PR workflow (`sync-upstream.yml`) |
 | `public/`, `resources/`, `.venv/`, `sphinx_api/_build/` | Ignored | Local build artifacts; never commit |
 
 ---
 
 ## 4. Content & Notebook Contracts
 
-1. **Private-Preview Installation Transparency**: Until `pemfrost` is public / on PyPI, installation pages explicitly note `Alpha / Source Install (Private Preview)` while keeping the exact open-source install structure ready for one-line flip.
+1. **Open-Source Alpha Installation Transparency**: `pemfrost` source is public on GitHub (`v0.1.0.dev0`), while PyPI packaging is pending. Installation docs and Colab setup cells install directly from GitHub (`git+https://github.com/JayWillow0/pemfrost.git`) and keep the PyPI install syntax ready for a one-line flip upon PyPI release.
 2. **Bilingual Parity**: Every section in `content/en/` has a matching `content/zh-cn/` page (excluding English-only `/api/`). Both languages reference identical `{{< nb-cell >}}` shortcodes for every Example Library case so code, `stdout`, tables, and figures never drift between languages.
 3. **No Internal Plan Leaks**: Public pages, examples, and generated data must never expose internal RFC numbers, phase labels (`Phase 1`, `Phase 3`), or `AGENTS.md` references.
 4. **Image Optimization**: Web figures in `static/examples/` and `assets/images/` are compressed to WebP (target <= 300 KB per figure where legible) so repository size stays lean and page load stays fast.

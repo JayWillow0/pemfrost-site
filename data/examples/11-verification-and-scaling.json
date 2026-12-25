@@ -37,6 +37,7 @@
   },
   "notebook_download": "examples/11-verification-and-scaling/11-verification-and-scaling.ipynb",
   "script_download": "examples/11-verification-and-scaling/11-verification-and-scaling.py",
+  "colab_url": null,
   "thumbnail_src": "examples/11-verification-and-scaling/fig09_verification_scaling.webp",
   "artifact_hashes": {
     "fig09_verification_scaling.webp": "1dc858bc4b390f60",

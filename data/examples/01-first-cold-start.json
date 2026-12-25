@@ -20,6 +20,7 @@
   },
   "notebook_download": "examples/01-first-cold-start/01-first-cold-start.ipynb",
   "script_download": "examples/01-first-cold-start/01-first-cold-start.py",
+  "colab_url": "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/01-first-cold-start/01-first-cold-start.ipynb",
   "thumbnail_src": "examples/01-first-cold-start/fig_first_cold_start.webp",
   "artifact_hashes": {},
   "cells": {
@@ -27,7 +28,7 @@
       "id": "c1",
       "index": 1,
       "code": "import numpy as np\nfrom pemfrost.macro import solve_macro\n\nres = solve_macro(\n    \"tajiri2007_supercooled\",\n    t_end_s=30.0,\n    overrides={\n        \"macro.t_init\": 253.15,\n        \"macro.t_ambient\": 253.15,\n        \"macro.lambda_init\": 6.0,\n    },\n)\n\nterm = res.termination\nv = res.scalars[\"voltage_v\"]\nprint(f\"Protocol       : {res.manifest.model_protocol}\")\nprint(f\"Termination    : {term.status} ({term.classification}) at t = {term.time_s:.2f} s\")\nprint(f\"Saved steps    : {len(res.times_s)}  (wall time: {res.wall_time_s:.2f} s)\")\nprint(f\"Cell voltage   : {v[0]:.4f} V -> {v[-1]:.4f} V\")\nprint(f\"Peak CCL ice   : {float(np.max(res.scalars['max_ccl_ice'])):.4f}\")\nprint(f\"Mean temp rise : {res.scalars['mean_temp_k'][-1] - res.scalars['mean_temp_k'][0]:+.2f} K\")",
-      "stdout": "Protocol       : macro-v1-sc\nTermination    : event:voltage_cutoff (physical) at t = 27.38 s\nSaved steps    : 14  (wall time: 0.97 s)\nCell voltage   : 0.7562 V -> 0.3000 V\nPeak CCL ice   : 0.9309\nMean temp rise : +2.28 K",
+      "stdout": "Protocol       : macro-v1-sc\nTermination    : event:voltage_cutoff (physical) at t = 27.38 s\nSaved steps    : 14  (wall time: 0.99 s)\nCell voltage   : 0.7562 V -> 0.3000 V\nPeak CCL ice   : 0.9309\nMean temp rise : +2.28 K",
       "table": null,
       "figures": []
     },

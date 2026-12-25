@@ -20,6 +20,7 @@
   },
   "notebook_download": "examples/02-presets-and-manifest/02-presets-and-manifest.ipynb",
   "script_download": "examples/02-presets-and-manifest/02-presets-and-manifest.py",
+  "colab_url": "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/02-presets-and-manifest/02-presets-and-manifest.ipynb",
   "thumbnail_src": "examples/02-presets-and-manifest/fig_preset_comparison.webp",
   "artifact_hashes": {},
   "cells": {

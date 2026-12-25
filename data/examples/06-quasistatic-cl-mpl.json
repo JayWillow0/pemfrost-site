@@ -40,6 +40,7 @@
   },
   "notebook_download": "examples/06-quasistatic-cl-mpl/06-quasistatic-cl-mpl.ipynb",
   "script_download": "examples/06-quasistatic-cl-mpl/06-quasistatic-cl-mpl.py",
+  "colab_url": null,
   "thumbnail_src": "examples/06-quasistatic-cl-mpl/fig01_cl_mpl_cross_section.webp",
   "artifact_hashes": {
     "fig01_cl_mpl_cross_section.webp": "f966d805f1253843",

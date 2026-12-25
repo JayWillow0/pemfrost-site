@@ -92,7 +92,10 @@ def test_upstream_generated_snapshots_present_and_valid() -> None:
 def test_example_library_bilingual_cell_parity() -> None:
     """Every Example Library case has matching EN and ZH-CN pages referencing valid cell IDs."""
     catalog = json.loads((WEB_ROOT / "data" / "generated" / "examples_catalog.json").read_text(encoding="utf-8"))
-    assert len(catalog) == 12
+    notebook_cases = [
+        p.name for p in (WEB_ROOT / "notebooks").iterdir() if p.is_dir() and (p / "meta.yaml").is_file()
+    ]
+    assert len(catalog) == len(notebook_cases) >= 13
 
     for item in catalog:
         slug = item["slug"]
@@ -104,10 +107,22 @@ def test_example_library_bilingual_cell_parity() -> None:
 
         # Verify thumbnail & downloadable artifacts exist in static/
         assert (WEB_ROOT / "static" / payload["thumbnail_src"]).is_file(), f"Missing thumbnail for {slug}"
-        assert (WEB_ROOT / "static" / payload["notebook_download"]).is_file(), f"Missing .ipynb for {slug}"
+        nb_file = WEB_ROOT / "static" / payload["notebook_download"]
+        assert nb_file.is_file(), f"Missing .ipynb for {slug}"
         assert (WEB_ROOT / "static" / payload["script_download"]).is_file(), f"Missing .py for {slug}"
 
+        if item["mode"] == "execute":
+            assert payload.get("colab_url", "").startswith(
+                "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/"
+            ), f"Missing or invalid colab_url for execute case {slug}"
+            nb_json = json.loads(nb_file.read_text(encoding="utf-8"))
+            assert nb_json["cells"][0].get("metadata", {}).get("pemfrost_colab_setup") is True
+            assert "google.colab" in "".join(nb_json["cells"][0]["source"])
+        else:
+            assert payload.get("colab_url") is None
+
         en_text = (WEB_ROOT / "content" / "en" / "examples" / slug / "index.md").read_text(encoding="utf-8")
+        assert f"notebooks/{slug}/notebook.ipynb" in en_text, f"Missing notebook editURL in EN {slug}"
         zh_text = (WEB_ROOT / "content" / "zh-cn" / "examples" / slug / "index.md").read_text(encoding="utf-8")
 
         en_cells = [(c, cid) for c, cid in NB_CELL_RE.findall(en_text)]

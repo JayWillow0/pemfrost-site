@@ -20,6 +20,7 @@
   },
   "notebook_download": "examples/05-conservation-and-fields/05-conservation-and-fields.ipynb",
   "script_download": "examples/05-conservation-and-fields/05-conservation-and-fields.py",
+  "colab_url": "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/05-conservation-and-fields/05-conservation-and-fields.ipynb",
   "thumbnail_src": "examples/05-conservation-and-fields/fig_spatiotemporal_fields.webp",
   "artifact_hashes": {},
   "cells": {

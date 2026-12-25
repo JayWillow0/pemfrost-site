@@ -4,8 +4,8 @@ weight: 10
 ---
 
 {{< callout type="info" >}}
-**Alpha / Source Install (Private Preview — `v0.1.0.dev0`)**  
-The `pemfrost` source repository (`github.com/JayWillow0/pemfrost`) is currently in private pre-release ahead of public open-source & PyPI launch. Authorized collaborators can clone over HTTPS/SSH with GitHub credentials today; once released publicly, the exact commands below will work without authentication (and `pip install pemfrost` will be enabled).
+**Open-Source Alpha (`v0.1.0.dev0`)**  
+The `pemfrost` source repository (`github.com/JayWillow0/pemfrost`) is now publicly open-source under the MIT license! PyPI packaging is coming soon; in the meantime, you can install directly from GitHub via `pip` or clone the source repository below without authentication.
 {{< /callout >}}
 
 ## Prerequisites
@@ -17,7 +17,19 @@ The `pemfrost` source repository (`github.com/JayWillow0/pemfrost`) is currently
 
 No local C/C++ compiler is required: every scientific dependency—including CasADi (SUNDIALS IDAS) and VTK/PyVista—is published as a prebuilt wheel.
 
-## Install from Source
+## Quick Install via `pip` (Direct from GitHub)
+
+```bash
+pip install "pemfrost[all] @ git+https://github.com/JayWillow0/pemfrost.git"
+```
+
+For lightweight macro-only or micro-only installs:
+
+```bash
+pip install "pemfrost[macro] @ git+https://github.com/JayWillow0/pemfrost.git"
+```
+
+## Install from Source (Development)
 
 ```bash
 git clone https://github.com/JayWillow0/pemfrost.git
@@ -34,7 +46,7 @@ Expected output:
 0.1.0.dev0
 ```
 
-*(Future PyPI release preview: `pip install "pemfrost[all]"`)*
+*(Upcoming PyPI release command: `pip install "pemfrost[all]"`)*
 
 ## Optional Install Extras
 

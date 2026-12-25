@@ -50,6 +50,7 @@
   },
   "notebook_download": "examples/10-coupling-convergence/10-coupling-convergence.ipynb",
   "script_download": "examples/10-coupling-convergence/10-coupling-convergence.py",
+  "colab_url": null,
   "thumbnail_src": "examples/10-coupling-convergence/fig13_offline_online_divergence.webp",
   "artifact_hashes": {
     "fig12_coupling_convergence.webp": "1a00388e9e662be6",

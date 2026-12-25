@@ -21,6 +21,9 @@
     {{- end -}}
   </div>
   <div class="pf-nb-downloads">
+    {{- with $data.colab_url -}}
+    <a class="pf-nb-dl-btn pf-nb-colab-btn" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if $isZh }}在 Colab 运行 ↗{{ else }}Open in Colab ↗{{ end }}</a>
+    {{- end -}}
     <a class="pf-nb-dl-btn" href="{{ $data.notebook_download | relURL }}" download>{{ if $isZh }}下载 .ipynb{{ else }}Download .ipynb{{ end }}</a>
     <a class="pf-nb-dl-btn" href="{{ $data.script_download | relURL }}" download>{{ if $isZh }}下载 .py{{ else }}Download .py{{ end }}</a>
   </div>

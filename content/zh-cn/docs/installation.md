@@ -4,8 +4,8 @@ weight: 10
 ---
 
 {{< callout type="info" >}}
-**Alpha / 源码安装（私仓预览阶段 — `v0.1.0.dev0`）**  
-`pemfrost` 源码仓库（`github.com/JayWillow0/pemfrost`）当前处于正式开源与 PyPI 发布前的私仓预览状态。已授权协作者可使用 GitHub 凭据直接通过 HTTPS/SSH 克隆安装；仓库正式开源后，下方命令将无需鉴权直接可用（并同步开放 `pip install pemfrost`）。
+**开源 Alpha 版本（`v0.1.0.dev0`）**  
+`pemfrost` 源码仓库（`github.com/JayWillow0/pemfrost`）已按 MIT 协议正式公开！PyPI 正式包即将发布，当前可直接通过下方 `pip` 命令从 GitHub 一键安装，或免鉴权克隆源码安装。
 {{< /callout >}}
 
 ## 前置依赖
@@ -17,7 +17,19 @@ weight: 10
 
 无需配置本地 C/C++ 编译器：包括 CasADi（SUNDIALS IDAS）与 VTK/PyVista 在内的全部科学计算依赖均提供预编译 wheel。
 
-## 从源码安装
+## 通过 `pip` 直接从 GitHub 安装
+
+```bash
+pip install "pemfrost[all] @ git+https://github.com/JayWillow0/pemfrost.git"
+```
+
+若仅需轻量级宏观或微观模块：
+
+```bash
+pip install "pemfrost[macro] @ git+https://github.com/JayWillow0/pemfrost.git"
+```
+
+## 从源码克隆安装（开发模式）
 
 ```bash
 git clone https://github.com/JayWillow0/pemfrost.git
@@ -34,7 +46,7 @@ python3.11 -m venv .venv
 0.1.0.dev0
 ```
 
-*（后续 PyPI 正式发布后将支持：`pip install "pemfrost[all]"`）*
+*（PyPI 正式发布后将支持简写：`pip install "pemfrost[all]"`）*
 
 ## 可选扩展依赖（Extras）
 

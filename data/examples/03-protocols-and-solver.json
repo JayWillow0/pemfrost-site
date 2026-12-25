@@ -20,6 +20,7 @@
   },
   "notebook_download": "examples/03-protocols-and-solver/03-protocols-and-solver.ipynb",
   "script_download": "examples/03-protocols-and-solver/03-protocols-and-solver.py",
+  "colab_url": "https://colab.research.google.com/github/JayWillow0/pemfrost-site/blob/main/static/examples/03-protocols-and-solver/03-protocols-and-solver.ipynb",
   "thumbnail_src": "examples/03-protocols-and-solver/fig_protocols_solver.webp",
   "artifact_hashes": {},
   "cells": {
