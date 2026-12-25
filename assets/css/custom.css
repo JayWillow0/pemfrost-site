@@ -103,6 +103,27 @@ main#content .content > table {
     var(--pf-surface);
 }
 
+.pf-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.pf-hero-mark {
+  width: 56px;
+  height: 56px;
+  margin: 0 !important;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgba(11, 92, 171, 0.18));
+}
+
+.dark .pf-hero-mark {
+  filter: drop-shadow(0 4px 14px rgba(56, 189, 248, 0.25));
+}
+
 .pf-hero-badge {
   display: inline-flex;
   align-items: center;
@@ -116,7 +137,7 @@ main#content .content > table {
   color: var(--pf-primary);
   background: var(--pf-primary-soft);
   border: 1px solid var(--pf-border);
-  margin-bottom: 1rem;
+  margin-bottom: 0;
 }
 
 .pf-hero h1 {

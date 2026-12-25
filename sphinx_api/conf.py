@@ -108,12 +108,16 @@ html_title = f"pemfrost {release} API"
 html_baseurl = "https://jaywillow0.github.io/pemfrost-site/api/"
 html_static_path = ["_static"]
 html_css_files = ["api_custom.css"]
+html_favicon = "_static/favicon.ico"
+html_logo = "_static/logo.png"
 html_show_sourcelink = False
 html_copy_source = False
 
 html_theme_options = {
     "logo": {
         "text": "pemfrost API",
+        "image_light": "_static/logo.png",
+        "image_dark": "_static/logo.png",
     },
     "navbar_start": ["navbar-logo"],
     "navbar_center": ["navbar-nav"],

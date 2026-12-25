@@ -5,7 +5,10 @@ hideTitle: true
 ---
 
 <div class="pf-hero">
-  <div class="pf-hero-badge">Open-Source Scientific Python · v0.1.0.dev0 (Alpha Preview)</div>
+  <div class="pf-hero-top">
+    <img class="pf-hero-mark" src="/pemfrost-site/images/logo.png" alt="pemfrost brand mark" width="60" height="60" />
+    <div class="pf-hero-badge">Open-Source Scientific Python · v0.1.0.dev0 (Alpha Preview)</div>
+  </div>
   <h1>Multiscale PEM Fuel Cell Cold-Start Modeling</h1>
   <p class="pf-hero-lead">
     <strong>pemfrost</strong> is an extensible, pure-SI Python framework for simulating sub-zero cold start of proton exchange membrane fuel cells (PEMFCs). It couples a 1D through-plane MEA stiff DAE solver with a 3D T2 catalyst-layer / MPL pore-network model sharing one inspectable, citable physics library.

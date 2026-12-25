@@ -5,7 +5,10 @@ hideTitle: true
 ---
 
 <div class="pf-hero">
-  <div class="pf-hero-badge">开源科学计算 Python 框架 · v0.1.0.dev0（Alpha 预览版）</div>
+  <div class="pf-hero-top">
+    <img class="pf-hero-mark" src="/pemfrost-site/images/logo.png" alt="pemfrost 品牌标识" width="60" height="60" />
+    <div class="pf-hero-badge">开源科学计算 Python 框架 · v0.1.0.dev0（Alpha 预览版）</div>
+  </div>
   <h1>PEM 燃料电池零下冷启动多尺度仿真框架</h1>
   <p class="pf-hero-lead">
     <strong>pemfrost</strong> 是面向质子交换膜燃料电池（PEMFC）零下冷启动模拟的开源可扩展 Python 框架。框架在同一套纯 SI 可溯源物理本构库之上，耦合 1D 穿平面 MEA 刚性 DAE 宏观模型与 3D T2 催化层/微孔层孔隙网络微观模型。
